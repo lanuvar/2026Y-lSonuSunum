@@ -32,42 +32,80 @@ Sizin önerdiğiniz fikirlerden kullanılanlar: ekosistem haritası, genelden si
 
 Değiştirmeyi önerdiğim nokta: web sitelerinin ve arayüzlerin ekranda sürekli hareket etmesi yerine her bölümde tek bir ekran, tek bir yakınlaşma. Yöneticiler sistemleri tanıyor; ekranı görmek değil, neyin değiştiğini görmek istiyorlar.
 
-## 3. Sahne sıralaması (tam sunum, yaklaşık 24 sahne)
+## 3. İkinci tur: geri bildirim sonrası ilkeler
+
+**Ekranlar merkeze.** Her bölümün ana sahnesi bir diyagram değil, sistemin kendi ekranı olacak. Aynı kompozisyon tekrarlanmasın diye altı ayrı ekran sahnesi tanımlıyorum; her bölüm bunlardan farklı birini kullanır:
+
+| Tür | Ne yapar | Nerede |
+|---|---|---|
+| **İçeri giriş** | Durak büyür, tarayıcı penceresine dönüşür, ekran tuvali kaplar; kamera ekranın bir bölgesine yaklaşır | Terminal, Stok Takip |
+| **Önce / sonra** | Aynı ekranın iki hali üst üste; ortadaki çizgi kayarak eskiyi yeniye çevirir | Araç Takip, kurumsal web, mesai planlama |
+| **İşaretli tur** | Tek ekran sabit kalır; sırayla 3–4 bölge aydınlanır, gerisi kararır, her bölgenin yanında tek cümle | Satın Alma admin paneli, Yönetim Paneli form oluşturucu |
+| **Ekran şeridi** | Bir işin 3–4 ekranı yan yana, film şeridi gibi kayar (başvuru → değerlendirme → sonuç) | Terminal başvuru süreci, Mentör Platformu |
+| **Pencere duvarı** | Birkaç site aynı anda, farklı boyutlarda pencerelerde; biri öne gelir | Web ve etkinlik siteleri |
+| **Belge** | Ekran değil, çıktı: puantaj, bordro, rapor PDF'i, A3 diyagram kâğıt gibi sahneye yerleşir | İnsan kaynakları, dokümantasyon, Faaliyet Raporu |
+
+Ekran görüntüsü gelmeyen sahne kurulmaz; yer tutucuyla sunuma çıkmayız.
+
+**Sayılar.** Üç ayrı sayım tutulur ve birbirine eklenmez:
+- 2025 sunumundaki **sistemler** (11 portal + 1 etkinlik sitesi = 12) ve **rutin sorumluluklar** (5).
+- Raporda **2026'da kurulduğu açıkça yazan** sistemler (12): Takım Kontrol Portalı, Terminal Yönetim Sistemi, Bütçe Yönetim Portalı, Stok Takip, Geçiş Takip Portalı, İK Mülakat Değerlendirme, Tarım İdeathonu sitesi, Mentör Platformu, KTP Yönetim Paneli, yeni kurumsal web sitesi, Faaliyet Raporu Portalı, Kapsül Kimlik.
+- 2025 sunumunda yer almayan ama **kuruluş yılı rapordan anlaşılmayan** sistemler (4): Engineer Hub, NextLevel, İSG Risk Analizi, Mesai Takip. Bunlar haritada ayrı renkte; siz doğrulayana kadar "yeni" sayılmıyor.
+
+Prototipteki harita bu ayrıma göre güncellendi (rutinler kare, kökeni belirsiz olanlar gri-mavi).
+
+**Yönetim perspektifi.** Her sistem sahnesi şu sırayla kurulur: çözülen sorun → bugün işin nasıl yürüdüğü → kanıt (ekran ya da sayı). Teknik terimler (test sayısı, mimari, kütüphane) ana sahnelerden çıkar; gerekiyorsa kapanıştaki "süreklilik" sahnesinde tek satır olur. Prototipteki Terminal sahnesinde test sayıları bu yüzden kaldırılacak ya da "yayına hatasız geçiş" gibi bir sonuca bağlanacak.
+
+Örnek çeviri:
+
+| Teknik ifade | Sunumdaki karşılığı |
+|---|---|
+| Kalem bazlı durum senkronizasyonu | Stoktan verilen malzeme artık "satın almada" bekliyor görünmüyor |
+| Toplu yazma, çift tıklama koruması | Aynı talep iki kez oluşmuyor |
+| Önbellekleme, akıllı veri yükleme | Asistan 30 saniye yerine 5–8 saniyede yanıt veriyor |
+| Denetim kaydı | Bir tarihi kimin, ne zaman değiştirdiği sorulduğunda cevap var |
+| Dinamik form modülü | Yeni bir başvuru formu için yazılım ekibini beklemek gerekmiyor |
+
+**İK ve dokümantasyon.** Tek bir bölüme sıkışmaz; kendi hattı olur ve sunumun ortasında, yazılım bölümlerinin arasında yer alır. Yaklaşık dağılım: yazılım sistemleri 10 sahne, insan kaynakları 4, dokümantasyon ve süreklilik 4, çerçeve (açılış, harita, kapanış) 5.
+
+## 3b. Sahne sıralaması (taslak, 23 sahne)
 
 Prototipte yer alanlar **kalın**.
 
-| # | Sahne | Biçim |
+| # | Sahne | Ekran türü |
 |---|---|---|
-| 1 | **Açılış** | Koyu, hareketli fon |
-| 2 | **Harita: 2025 → 2026** (3 adım) | Açık, hareketli |
-| 3 | Ne değişti: portaldan platforma (yukarıdaki tablo) | Açık, statik |
-| | **Hat A — Takımlar ve yarışmalar** | |
-| 4 | **Terminal Yönetim Sistemi: yeniden yazım** | Yakınlaşma, tablo + zaman çizgisi |
-| 5 | **Bir malzeme talebinin yolu** | Koyu, hareketli akış |
-| 6 | **"Şu malzeme neden gecikti?"** | Ekran + sayılar |
-| 7 | Başvurudan sonuca: ön başvuru, sıralı aşamalar, itiraz | Akış |
-| 8 | Geçiş ve karekod: 45 takım, 245 kişi; Takım Kontrol Portalı | Büyük sayı |
-| | **Hat B — Malzeme, satın alma, bütçe** | |
-| 9 | Talepten bütçeye zincir: Satın Alma → Bütçe → Stok | Diyagram |
-| 10 | Satın Alma Portalı: mükerrer kayıtların kök nedeni, aylık arşiv | Önce/sonra |
-| 11 | Stok Takip: sarf, demirbaş, emanet, QR | Ekran |
-| 12 | Engineer Hub ve NextLevel | Kısa, statik |
-| | **Hat C — Personel ve mesai** | |
-| 13 | Turnikeden rapora: Geçiş360 → Mesai Takip → haftalık e-posta | Akış |
-| 14 | Kısmi zamanlı mesai planlama, fazla mesai, araç takip | Önce/sonra |
-| 15 | İnsan kaynakları: bir personelin Kapsül'deki yaşam döngüsü | Zaman çizgisi |
-| 16 | İK'nın yılı sayılarla: görüşmeler, işe alımlar, puantaj döngüsü | Büyük sayılar |
-| | **Hat D — Web ve topluluk** | |
-| 17 | Kurumsal web: eski site, etkinlik siteleri, yeni site | Tarayıcı pencereleri |
-| 18 | Tek merkez, çok site: Yönetim Paneli ve Mentör Platformu | Diyagram |
-| 19 | Formlar artık panelden: dinamik form modülü | Ekran |
-| | **Hat E — Ortak katman** | |
-| 20 | Kapsül Portal ve asistan: 30 sn → 5–8 sn | Büyük sayı |
-| 21 | Faaliyet Raporu Portalı: rapordan sunuma | Meta sahne |
-| 22 | Kapsül Kimlik: tek hesap, tek yetki (geliştiriliyor) | Diyagram |
+| 1 | **Açılış** | — |
+| 2 | **Harita: 2025 → bugün** | — |
+| 3 | Ne değişti: dört cümlede portaldan platforma | statik |
+| | **Takımlar ve yarışmalar** | |
+| 4 | **Terminal: takım sistemini neden baştan kurduk** (sadeleştirilecek) | İçeri giriş |
+| 5 | Bir başvurunun yolu: ön başvuru → aşamalar → sonuç | Ekran şeridi |
+| 6 | **Bir malzeme talebinin yolu** | hareketli akış |
+| 7 | **"Şu malzeme neden gecikti?"** | İşaretli tur |
+| | **İnsan kaynakları** | |
+| 8 | Bir personelin Kapsül'deki bir yılı: başvuru, mülakat, işe giriş, oryantasyon, puantaj, izin, çıkış | yaşam döngüsü çizgisi |
+| 9 | İşe alım dönemleri: Mart, Haziran, Ağustos, Kasım (görüşme ve işe giriş sayıları) | büyük sayılar |
+| 10 | Her ay dönen işler: puantaj, bordro imzaları, izin ve rapor kayıtları, kart ve karekod tanımları | Belge |
+| 11 | İK'yı taşıyan araçlar: mülakat değerlendirme uygulaması, mesai planlama, fazla mesai | Önce / sonra |
+| | **Malzeme, satın alma, bütçe** | |
+| 12 | Talepten bütçeye: Satın Alma, Bütçe ve Stok birbirine nasıl bağlandı | İşaretli tur |
+| 13 | Stok Takip: demirbaş kimde, sarf nereye gitti | İçeri giriş |
+| | **Mesai ve geçiş** | |
+| 14 | Turnikeden haftalık rapora: Geçiş360 ve Mesai Takip | Ekran şeridi |
+| 15 | Araç Takip: imza dosyasından muayene hatırlatmasına | Önce / sonra |
+| | **Web ve topluluk** | |
+| 16 | Kurumsal web ve etkinlik siteleri | Pencere duvarı |
+| 17 | Formlar ve başvurular artık panelden yönetiliyor | İşaretli tur |
+| 18 | Mentör Platformu: başvurudan görüşmeye | Ekran şeridi |
+| | **Dokümantasyon ve ortak katman** | |
+| 19 | Kurumsal hafıza: Faaliyet Raporu Portalı, aylık raporlar, bu sunumun kaynağı | Belge |
+| 20 | Kayıt altındaki kurum: yazılım varlık envanteri, sistem diyagramı, resmî evrak ve arşiv | Belge |
+| 21 | Kapsül Portal, asistan ve Kapsül Kimlik (geliştiriliyor) | İçeri giriş |
 | | **Kapanış** | |
-| 23 | Süreklilik: yayın düzeni, alan adları, sertifikalar, arızalar | Statik liste |
-| 24 | Durum tablosu: yayında / test ortamında / planlanan; 2027'ye devredenler | Statik |
+| 22 | Süreklilik: yıl boyunca ayakta tutulan sistemler, çözülen kesintiler | statik |
+| 23 | Durum tablosu: tamamlanan / devam eden / planlanan | statik |
+
+Dokümantasyon sahneleri (19–20) için rapordaki malzeme sınırlı: Ocak–Haziran brifing raporu, aylık faaliyet raporlarının hazırlanması, yazılım varlık envanteri, sistem diyagramı, KBB evrak takibi (yalnızca 2025 sunumunda geçiyor). Bu bölümü doldurmak için sizden ek bilgi gerekiyor.
 
 ## 4. İçerik grupları ve doğrulanmış veriler
 
@@ -100,7 +138,7 @@ Rakamların tamamı rapordan alındı; sayfa numaraları rapor PDF'ine göredir.
 **Haritada varsayım yaptığım noktalar**
 - "Personel Yönetim Portalı" (2026) ile "Personel Bilgi Sistemi Portalı" (2025) aynı sistem kabul edildi.
 - "Eklem Topluluk Destek Portalı" (2026) ile "Topluluk Etkinlik Talep Portalı" (2025) aynı sistem kabul edildi.
-- Engineer Hub, NextLevel, İSG Risk Analizi ve Mesai Takip portalları 2025 sunumunda yok; 2026'da mı kuruldular, yoksa geçen yıl sunuma mı alınmadılar? Haritadaki "+16" sayısı buna bağlı.
+- Engineer Hub, NextLevel, İSG Risk Analizi ve Mesai Takip portalları 2025 sunumunda yok; 2026'da mı kuruldular, yoksa geçen yıl sunuma mı alınmadılar? Doğrulanana kadar haritada "yeni" sayılmıyorlar.
 - MT Doküman Gönderim, Takım Randevu Mail, Takım Değerlendirme ve Kiosk için 2026 raporunda kayıt yok. Kullanımda mı, Terminal ve Geçiş360 ile mi yer değiştirdiler?
 - Yeni kurumsal web sitesi ve Takım Kontrol Portalı'nın güncel durumu (yayında / test) rapordan kesin çıkmıyor.
 

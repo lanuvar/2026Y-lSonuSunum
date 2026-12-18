@@ -50,21 +50,23 @@
       <p class="ust-yazi rv" data-from="0">01 — Geçen yıldan bu yıla</p>
       <div class="h-basliklar">
         <h2 class="baslik rv" data-from="0" data-until="0" style="--d:.1s">2025’in sonunda harita buydu.</h2>
-        <h2 class="baslik rv" data-from="1" data-until="1">2026’da hatlar uzadı.</h2>
+        <h2 class="baslik rv" data-from="1" data-until="1">Bugün hatlar daha uzun.</h2>
         <h2 class="baslik rv" data-from="2">Eski duraklar da yerinde durmadı.</h2>
       </div>
     </header>
 
+    <!-- Sayılar: sistemler ve rutin sorumluluklar ayrı sayılır. Her adımın kendi çifti var. -->
     <ul class="h-sayilar">
-      <li class="rv" data-from="0" style="--d:.5s">
-        <b>17</b><span>sistem · 2025 sunumu<br>11 portal · 1 site · 5 rutin</span>
-      </li>
-      <li class="rv yeni" data-from="1" style="--d:.9s">
-        <b>+16</b><span>2025 sunumunda<br>yer almayan sistem</span>
-      </li>
-      <li class="rv" data-from="2" style="--d:.5s">
-        <b>13<i>/17</i></b><span>eski durakta<br>2026 geliştirme kaydı</span>
-      </li>
+      <li class="rv" data-from="0" data-until="0" style="--d:.5s"><b>12</b><span>sistem · 2025 sunumu<br>11 portal + 1 etkinlik sitesi</span></li>
+      <li class="rv" data-from="0" data-until="0" style="--d:.6s"><b>5</b><span>rutin sorumluluk<br>bakım, güncelleme, işletim</span></li>
+    </ul>
+    <ul class="h-sayilar">
+      <li class="rv yeni" data-from="1" data-until="1" style="--d:.9s"><b>12</b><span>sistem · raporda 2026’da<br>kurulduğu yazıyor</span></li>
+      <li class="rv" data-from="1" data-until="1" style="--d:1s"><b>4</b><span>sistem · 2025 sunumunda yoktu,<br>kuruluş yılı doğrulanacak</span></li>
+    </ul>
+    <ul class="h-sayilar">
+      <li class="rv" data-from="2" style="--d:.5s"><b>9<i>/12</i></b><span>sistemde<br>2026 geliştirme kaydı</span></li>
+      <li class="rv" data-from="2" style="--d:.6s"><b>4<i>/5</i></b><span>rutin sorumlulukta<br>2026 geliştirme kaydı</span></li>
     </ul>
 
     <span class="h-yil rv duz" data-from="0" style="left:380px">2025</span>
@@ -75,10 +77,12 @@
 
     <ul class="h-aciklama rv duz" data-from="0" style="--d:.8s">
       <li><i class="n d25"></i>2025 sunumundaki sistem</li>
-      <li class="rv duz" data-from="1"><i class="n d26"></i>2026 raporunda, yayında</li>
-      <li class="rv duz" data-from="1"><i class="n d26 test"></i>test ortamında / geliştiriliyor</li>
+      <li><i class="n d25 kare"></i>rutin sorumluluk</li>
+      <li class="rv duz" data-from="1"><i class="n d26"></i>2026’da kuruldu</li>
+      <li class="rv duz" data-from="1"><i class="n belirsiz"></i>kuruluş yılı doğrulanacak</li>
+      <li class="rv duz" data-from="1"><i class="n d26 test"></i>test ortamında</li>
       <li class="rv duz" data-from="2"><i class="n halka"></i>2026’da geliştirildi</li>
-      <li class="rv duz" data-from="2"><i class="n yok"></i>2026 raporunda kayıt yok</li>
+      <li class="rv duz" data-from="2"><i class="n yok"></i>2026 kaydı yok</li>
     </ul>
   </section>
 

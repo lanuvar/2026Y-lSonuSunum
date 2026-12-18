@@ -8,6 +8,9 @@
      x      : durağın yatay konumu (1920 genişlikte)
      yon    : etiket hattın 'ust'ünde mi 'alt'ında mı
      kayit  : (2025 durakları) 2026 raporunda bu sistemle ilgili kayıt var mı
+     rutin  : (2025 durakları) sistem değil, rutin sorumluluk (kare ile çizilir)
+     koken  : (2026 durakları) 'belirsiz' → 2025 sunumunda yoktu ama 2026'da kurulduğu
+              raporda yazmıyor; amber yerine gri-mavi çizilir
      durum  : (2026 durakları) 'yayinda' | 'test'
      not    : etiketin altındaki küçük açıklama
    ========================================================================== */
@@ -20,9 +23,9 @@
     hatlar: [
       { kod: 'A', ad: 'Takımlar', y: 320,
         d25: [
-          { x: 380,  yon: 'alt', ad: 'Takım Yönetim Sistemi', kayit: true,  not: '↻ Terminal olarak yeniden yazıldı' },
-          { x: 506,  yon: 'ust', ad: 'TYS Mobil Uygulama',    kayit: true },
-          { x: 632,  yon: 'alt', ad: 'QR ve Turnike Geçişleri', kayit: true },
+          { x: 380,  yon: 'alt', ad: 'Takım Yönetim Sistemi', rutin: true, kayit: true,  not: '↻ Terminal olarak yeniden yazıldı' },
+          { x: 506,  yon: 'ust', ad: 'TYS Mobil Uygulama',    rutin: true, kayit: true },
+          { x: 632,  yon: 'alt', ad: 'QR ve Turnike Geçişleri', rutin: true, kayit: true },
           { x: 758,  yon: 'ust', ad: 'MT Doküman Gönderim',   kayit: false },
           { x: 884,  yon: 'alt', ad: 'Takım Randevu Mail',    kayit: false },
           { x: 1010, yon: 'ust', ad: 'Takım Değerlendirme ve Mail', kayit: false }
@@ -37,28 +40,28 @@
           { x: 884,  yon: 'alt', ad: 'Satın Alma ve Talep Portalı', kayit: true }
         ],
         d26: [
-          { x: 1220, yon: 'alt', ad: 'Engineer Hub Portalı',  durum: 'yayinda' },
+          { x: 1220, yon: 'alt', ad: 'Engineer Hub Portalı',  durum: 'yayinda', koken: 'belirsiz' },
           { x: 1390, yon: 'ust', ad: 'Bütçe Yönetim Portalı', durum: 'yayinda' },
           { x: 1560, yon: 'alt', ad: 'Stok Takip',            durum: 'yayinda' },
-          { x: 1730, yon: 'ust', ad: 'NextLevel Talep',       durum: 'yayinda' }
+          { x: 1730, yon: 'ust', ad: 'NextLevel Talep',       durum: 'yayinda', koken: 'belirsiz' }
         ] },
       { kod: 'C', ad: 'Personel', y: 590,
         d25: [
           { x: 380,  yon: 'alt', ad: 'Personel Bilgi Sistemi', kayit: true },
           { x: 537,  yon: 'ust', ad: 'Kısmi Zamanlı Mesai Planlama', kayit: true },
           { x: 695,  yon: 'alt', ad: 'Fazla Mesai Talep',      kayit: true },
-          { x: 852,  yon: 'ust', ad: 'Mesai Giriş–Çıkış (Kiosk)', kayit: false },
+          { x: 852,  yon: 'ust', ad: 'Mesai Giriş–Çıkış (Kiosk)', rutin: true, kayit: false },
           { x: 1010, yon: 'alt', ad: 'Araç Takip',             kayit: true }
         ],
         d26: [
-          { x: 1220, yon: 'ust', ad: 'Mesai Takip Portalı',    durum: 'yayinda' },
+          { x: 1220, yon: 'ust', ad: 'Mesai Takip Portalı',    durum: 'yayinda', koken: 'belirsiz' },
           { x: 1390, yon: 'alt', ad: 'Geçiş Takip Portalı',    durum: 'test', not: 'test' },
-          { x: 1560, yon: 'ust', ad: 'İSG Risk Analizi Portalı', durum: 'yayinda' },
+          { x: 1560, yon: 'ust', ad: 'İSG Risk Analizi Portalı', durum: 'yayinda', koken: 'belirsiz' },
           { x: 1730, yon: 'alt', ad: 'İK Mülakat Değerlendirme', durum: 'yayinda' }
         ] },
       { kod: 'D', ad: 'Web · topluluk', y: 725,
         d25: [
-          { x: 380,  yon: 'alt', ad: 'Kurumsal Web Sitesi', kayit: true, not: '↻ yeniden kuruldu' },
+          { x: 380,  yon: 'alt', ad: 'Kurumsal Web Sitesi', rutin: true, kayit: true, not: '↻ yeniden kuruldu' },
           { x: 695,  yon: 'ust', ad: 'Su Hackathonu Sitesi', kayit: true },
           { x: 1010, yon: 'alt', ad: 'Topluluk Etkinlik Talep', kayit: true }
         ],
@@ -107,13 +110,16 @@
       var from = yeni ? 1 : 0;
       var gecikme = yeni ? 0.35 + i * 0.16 : 0.25 + i * 0.07;
       var r = d.buyuk ? 15 : 10;
-      var sinif = 'h-durak ' + (yeni ? 'd26 ' + d.durum : 'd25 ' + (d.kayit ? 'kayitli' : 'kayitsiz')) + (d.buyuk ? ' buyuk' : '');
+      var sinif = 'h-durak ' + (yeni ? 'd26 ' + d.durum : 'd25 ' + (d.kayit ? 'kayitli' : 'kayitsiz')) + (d.buyuk ? ' buyuk' : '') +
+        (d.rutin ? ' rutin' : '') + (d.koken === 'belirsiz' ? ' belirsiz' : '');
       if (!yeni && d.kayit) {       /* 3. adımda beliren amber halka */
         var halka = svg('circle', { cx: d.x, cy: h.y, r: 17, 'class': 'h-halka', 'data-from': 2 });
         halka.style.setProperty('--d', (0.1 + (sira % 14) * 0.06) + 's');
         cizim.appendChild(halka);
       }
-      var c = svg('circle', { cx: d.x, cy: h.y, r: r, 'class': sinif, 'data-from': from });
+      var c = d.rutin
+        ? svg('rect', { x: d.x - r, y: h.y - r, width: 2 * r, height: 2 * r, rx: 3, 'class': sinif, 'data-from': from })
+        : svg('circle', { cx: d.x, cy: h.y, r: r, 'class': sinif, 'data-from': from });
       c.style.setProperty('--d', gecikme + 's');
       cizim.appendChild(c);
       sira++;

@@ -36,6 +36,7 @@
 .h-durak.d26.yayinda { fill: var(--amber); stroke: var(--amber); }
 .h-durak.d26.test { fill: var(--kagit); stroke: var(--amber); }
 .h-durak.d26.buyuk { fill: var(--amber); stroke: var(--murekkep); }
+.h-durak.d26.belirsiz { fill: #7C8DB5; stroke: #7C8DB5; }
 .h-halka { fill: none; stroke: var(--amber); stroke-width: 3; }
 
 /* ==========================================================================
@@ -75,6 +76,7 @@
 #acilis .fon .h-durak.d25 { fill: var(--gece); stroke: rgba(255,255,255,.5); }
 #acilis .fon .h-durak.d26.test { fill: var(--gece); }
 #acilis .fon .h-durak.d26.buyuk { stroke: #fff; }
+#acilis .fon .h-durak.d26.belirsiz { fill: var(--amber); stroke: var(--amber); }
 #acilis.a0 .fon .h-kapsul { opacity: 1; transition: opacity .8s linear .3s; }
 #acilis.a0 .fon .h-hat {
   stroke-dashoffset: 0; opacity: 1;
@@ -161,6 +163,9 @@
 .h-aciklama .n.d26.test { background: var(--kagit); }
 .h-aciklama .n.halka { background: var(--lacivert); box-shadow: 0 0 0 3px var(--kagit), 0 0 0 5.5px var(--amber); margin: 0 5px; }
 .h-aciklama .n.yok { border-color: var(--gri); }
+.h-aciklama .n.kare { border-radius: 3px; }
+.h-aciklama .n.belirsiz { border-color: #7C8DB5; background: #7C8DB5; }
+.h-aciklama { gap: 28px; }
 
 /* Haritadan Terminal durağına yakınlaşma (02 → 03) ve geri uzaklaşma */
 #harita.cikis.ileri { transform-origin: 1560px 320px; animation: yaklas .9s var(--kararli) both; }
