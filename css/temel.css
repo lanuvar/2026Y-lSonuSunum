@@ -1,0 +1,235 @@
+/* ==========================================================================
+   TEMEL — fontlar, renkler, sahne iskeleti, gezinme arayüzü
+   Sahneye özel her şey css/sahneler.css içindedir.
+   ========================================================================== */
+
+/* --- Fontlar (çevrimdışı; fonts/ klasöründen) ----------------------------- */
+@font-face {
+  font-family: "Archivo";
+  font-style: normal; font-display: block;
+  font-weight: 100 900; font-stretch: 62% 125%;
+  src: url("../fonts/archivo-latin-ext-wdth-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: "Archivo";
+  font-style: normal; font-display: block;
+  font-weight: 100 900; font-stretch: 62% 125%;
+  src: url("../fonts/archivo-latin-wdth-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: "Plex Mono"; font-style: normal; font-display: block; font-weight: 400;
+  src: url("../fonts/ibm-plex-mono-latin-ext-400-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: "Plex Mono"; font-style: normal; font-display: block; font-weight: 400;
+  src: url("../fonts/ibm-plex-mono-latin-400-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: "Plex Mono"; font-style: normal; font-display: block; font-weight: 500;
+  src: url("../fonts/ibm-plex-mono-latin-ext-500-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: "Plex Mono"; font-style: normal; font-display: block; font-weight: 500;
+  src: url("../fonts/ibm-plex-mono-latin-500-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+/* --- Renkler ve ölçüler ---------------------------------------------------
+   Lacivert, amber ve açık zemin 2025 sunumundan birebir alındı.            */
+:root {
+  --lacivert: #1E3A8A;      /* kurumsal lacivert (2025 kapağı) */
+  --gece:     #0C1840;      /* koyu sahnelerin zemini */
+  --gece-2:   #142257;
+  --amber:    #F59E0B;      /* kurumsal vurgu; bu sunumda "2026" demek */
+  --kagit:    #F1F5F9;      /* açık sahnelerin zemini (2025 slayt zemini) */
+  --kagit-2:  #E2E8F0;
+  --murekkep: #0F1B3D;      /* açık zeminde metin */
+  --arduvaz:  #334155;
+  --soluk:    #64748B;
+  --gri:      #94A3B8;
+  --yesil:    #15803D;      /* 2025 "kazanım" yeşili; yalnızca "yayında" için */
+
+  --f-yazi: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --f-mono: "Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  --kenar: 96px;            /* sahne kenar boşluğu */
+  --yumusak: cubic-bezier(.2, .7, .2, 1);
+  --kararli: cubic-bezier(.65, 0, .3, 1);
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body {
+  background: #05070F;
+  color: var(--murekkep);
+  font-family: var(--f-yazi);
+  font-size: 28px; line-height: 1.35;
+  -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+  overflow: hidden;
+}
+h1, h2, h3, p, ol, ul, dl, dd, figure { margin: 0; padding: 0; }
+ol, ul { list-style: none; }
+
+/* --- Sahne iskeleti: 1920×1080 sabit tuval, pencereye sığacak şekilde ölçeklenir */
+#tuval {
+  position: absolute; left: 50%; top: 50%;
+  width: 1920px; height: 1080px;
+  transform: translate(-50%, -50%) scale(var(--olcek, 1));
+  transform-origin: center;
+  overflow: hidden;
+  background: var(--kagit);
+}
+.sahne {
+  position: absolute; inset: 0;
+  visibility: hidden; opacity: 0;
+  overflow: hidden;
+  background: var(--kagit); color: var(--murekkep);
+}
+.sahne[data-tema="koyu"] { background: var(--gece); color: #fff; }
+.sahne.aktif { visibility: visible; opacity: 1; z-index: 2; }
+
+/* Sahne geçişi (varsayılan): kısa, yön duygusu olan bir kayma */
+.sahne.cikis { visibility: visible; z-index: 3; animation: sahne-cik .5s var(--kararli) both; }
+.sahne.giris { animation: sahne-gir .7s var(--yumusak) both; }
+.sahne.cikis.geri { animation-name: sahne-cik-geri; }
+.sahne.giris.geri { animation-name: sahne-gir-geri; }
+@keyframes sahne-cik      { to   { opacity: 0; transform: translateX(-40px); } }
+@keyframes sahne-gir      { from { opacity: 0; transform: translateX(40px); } }
+@keyframes sahne-cik-geri { to   { opacity: 0; transform: translateX(40px); } }
+@keyframes sahne-gir-geri { from { opacity: 0; transform: translateX(-40px); } }
+
+/* --- Adım adım beliren öğeler ---------------------------------------------
+   data-from="n"  : n. adımdan itibaren görünür
+   data-until="m" : m. adımdan sonra kaybolur
+   .rv            : yumuşak beliriş; gecikme için style="--d:.2s"            */
+.rv {
+  opacity: 0; transform: translateY(18px);
+  transition: opacity .25s linear, transform .25s linear;
+}
+.rv.on {
+  opacity: 1; transform: none;
+  transition: opacity .6s var(--yumusak) var(--d, 0s), transform .8s var(--yumusak) var(--d, 0s);
+}
+.rv.sol    { transform: translateX(-24px); }
+.rv.sol.on { transform: none; }
+.rv.duz    { transform: none; }
+
+/* --- Ortak tipografi ------------------------------------------------------ */
+.ust-yazi {            /* küçük, mono üst başlık */
+  font-family: var(--f-mono); font-weight: 500;
+  font-size: 19px; letter-spacing: .14em; text-transform: uppercase;
+  color: var(--lacivert);
+}
+[data-tema="koyu"] .ust-yazi { color: var(--amber); }
+.baslik {
+  font-weight: 750; font-stretch: 72%;
+  font-size: 84px; line-height: .98; letter-spacing: -.012em;
+}
+.mono { font-family: var(--f-mono); }
+.vurgu { color: var(--amber); }
+.soluk { color: var(--soluk); }
+[data-tema="koyu"] .soluk { color: rgba(255,255,255,.62); }
+
+/* --- Kalıcı çerçeve: alt bilgi + ilerleme --------------------------------- */
+#cerceve {
+  position: absolute; left: 0; right: 0; bottom: 0; height: 64px; z-index: 6;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 var(--kenar) 6px;
+  font-family: var(--f-mono); font-size: 15px; letter-spacing: .1em; text-transform: uppercase;
+  color: rgba(15, 27, 61, .55);
+  pointer-events: none;
+  transition: color .5s linear;
+}
+#cerceve .konum b { font-weight: 500; color: var(--murekkep); transition: color .5s linear; }
+#cerceve .ilerleme {
+  position: absolute; left: 0; bottom: 0; height: 4px; width: 100%;
+  background: var(--amber); transform-origin: left center;
+  transform: scaleX(var(--ilerleme, 0)); transition: transform .6s var(--kararli);
+}
+body[data-tema="koyu"] #cerceve { color: rgba(255,255,255,.5); }
+body[data-tema="koyu"] #cerceve .konum b { color: #fff; }
+body.kapak #cerceve .yer { opacity: 0; }
+
+/* --- Gezinme düğmeleri (yalnızca fare hareket edince görünür) ------------- */
+#dugmeler {
+  position: fixed; right: 18px; top: 18px; z-index: 20;
+  display: flex; gap: 6px; opacity: 0; transition: opacity .3s linear;
+}
+body.fare #dugmeler { opacity: 1; }
+#dugmeler button {
+  font: 500 14px/1 var(--f-mono); letter-spacing: .04em;
+  color: #fff; background: rgba(12, 24, 64, .78);
+  border: 1px solid rgba(255,255,255,.22); border-radius: 4px;
+  padding: 10px 12px; cursor: pointer;
+}
+#dugmeler button:hover { background: var(--lacivert); }
+body:not(.fare) { cursor: none; }
+
+/* --- Genel bakış (O tuşu) ------------------------------------------------- */
+#genel {
+  position: fixed; inset: 0; z-index: 30; display: none;
+  background: rgba(8, 14, 38, .96); color: #fff;
+  padding: 7vh 8vw; overflow: auto;
+}
+body.genel #genel { display: block; }
+body.genel { cursor: auto; }
+#genel h2 { font: 500 14px/1 var(--f-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--amber); margin-bottom: 3vh; }
+#genel ol { display: grid; grid-template-columns: 1fr; gap: 0; max-width: 1100px; }
+#genel li button {
+  width: 100%; text-align: left; background: none; border: 0; border-top: 1px solid rgba(255,255,255,.16);
+  color: #fff; padding: 18px 4px; cursor: pointer;
+  display: grid; grid-template-columns: 70px 1fr auto; align-items: baseline; gap: 16px;
+  font: 600 26px/1.2 var(--f-yazi); font-stretch: 85%;
+}
+#genel li button .no { font: 400 15px/1 var(--f-mono); color: rgba(255,255,255,.55); }
+#genel li button .adim { font: 400 13px/1 var(--f-mono); color: rgba(255,255,255,.45); letter-spacing: .08em; }
+#genel li button:hover, #genel li button.simdi { color: var(--amber); }
+#genel .ipucu { margin-top: 4vh; font: 400 13px/1.7 var(--f-mono); color: rgba(255,255,255,.5); letter-spacing: .04em; }
+
+/* --- Küçük bildirim (slayt numarası yazarken) + karartma ------------------ */
+#bildirim {
+  position: fixed; left: 50%; bottom: 40px; transform: translateX(-50%); z-index: 25;
+  font: 500 16px/1 var(--f-mono); color: #fff; background: rgba(12, 24, 64, .9);
+  border: 1px solid rgba(255,255,255,.25); padding: 12px 16px; border-radius: 4px;
+  opacity: 0; transition: opacity .2s linear; pointer-events: none;
+}
+#bildirim.on { opacity: 1; }
+#karart { position: fixed; inset: 0; z-index: 40; background: #000; display: none; }
+body.karart #karart { display: block; }
+
+/* --- Hareketi azalt / sabit mod (?sabit) / yazdırma (?yazdir) -------------- */
+html.sabit *, html.sabit *::before, html.sabit *::after {
+  transition: none !important;
+  animation-duration: 0s !important; animation-delay: 0s !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: .01s !important; transition-delay: 0s !important;
+    animation-duration: .01s !important; animation-delay: 0s !important;
+  }
+}
+
+/* Yazdırma / PDF yedeği: her adım ayrı sayfa (index.html?yazdir) */
+html.yazdir, html.yazdir body { height: auto; overflow: visible; background: #fff; }
+html.yazdir body { cursor: auto; }
+html.yazdir #tuval { display: none; }
+html.yazdir .sayfa {
+  position: relative; width: 1920px; height: 1080px; overflow: hidden;
+  break-after: page; page-break-after: always;
+}
+html.yazdir .sayfa .sahne { visibility: visible; opacity: 1; }
+html.yazdir #dugmeler, html.yazdir #genel { display: none; }
+@page { size: 1920px 1080px; margin: 0; }
+@media print { * { -webkit-print-color-adjust: exact; print-color-adjust: exact; } }
+
+/* JavaScript hiç çalışmazsa: sahneler alt alta, tüm içerik görünür */
+html:not(.js) body { overflow: auto; height: auto; }
+html:not(.js) #tuval { position: static; transform: none; height: auto; overflow: visible; }
+html:not(.js) .sahne { position: relative; height: 1080px; visibility: visible; opacity: 1; }
+html:not(.js) .rv { opacity: 1; transform: none; }
+html:not(.js) #cerceve { display: none; }
