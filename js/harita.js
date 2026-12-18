@@ -49,7 +49,7 @@
       { kod: 'C', ad: 'Personel', y: 590,
         d25: [
           { x: 380,  yon: 'alt', ad: 'Personel Bilgi Sistemi', ozet: 'Telefon ve tablette kullanılır hale geldi.', kayit: true },
-          { x: 537,  yon: 'ust', ad: 'Kısmi Zamanlı Mesai Planlama', ozet: 'Onay ve teslim adımları hızlandı.', kayit: true },
+          { x: 537,  yon: 'ust', ad: 'Kısmi Zamanlı Mesai Planlama', ozet: 'Arayüz yenilendi; Aralık’ta giriş süresi yönetimi eklendi.', kayit: true },
           { x: 695,  yon: 'alt', ad: 'Fazla Mesai Talep', ozet: 'Telefon ve tablette kullanılır hale geldi.',      kayit: true },
           { x: 852,  yon: 'ust', ad: 'Mesai Giriş–Çıkış (Kiosk)', rutin: true, kayit: false },
           { x: 1010, yon: 'alt', ad: 'Araç Takip', ozet: 'Çoklu araç, kapatılan güvenlik açıkları, muayene hatırlatması.',             kayit: true }
