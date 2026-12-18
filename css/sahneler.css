@@ -167,11 +167,12 @@
 .h-aciklama .n.belirsiz { border-color: #7C8DB5; background: #7C8DB5; }
 .h-aciklama { gap: 28px; }
 
-/* Haritadan Terminal durağına yakınlaşma (02 → 03) ve geri uzaklaşma */
-#harita.cikis.ileri { transform-origin: 1560px 320px; animation: yaklas .9s var(--kararli) both; }
-#harita.giris.geri  { transform-origin: 1560px 320px; animation: uzaklas .9s var(--yumusak) both; }
-#terminal.giris.ileri { animation: yakin-gir .9s var(--yumusak) .25s both; }
-#terminal.cikis.geri  { animation: yakin-cik .45s var(--kararli) both; }
+/* Yakınlaşma geçişi: data-yaklas="x,y" olan sahneden bir sonrakine geçerken o noktaya
+   yaklaşılır, geri dönerken uzaklaşılır (js/sunum.js sınıfları ekler). */
+.sahne.cikis.ileri.yaklas { animation: yaklas .9s var(--kararli) both; }
+.sahne.giris.geri.yaklas  { animation: uzaklas .9s var(--yumusak) both; }
+.sahne.giris.ileri.yaklas { animation: yakin-gir .9s var(--yumusak) .25s both; }
+.sahne.cikis.geri.yaklas  { animation: yakin-cik .45s var(--kararli) both; }
 @keyframes yaklas    { to   { transform: scale(4.5); opacity: 0; } }
 @keyframes uzaklas   { from { transform: scale(4.5); opacity: 0; } }
 @keyframes yakin-gir { from { transform: scale(.93); opacity: 0; } }
@@ -181,7 +182,7 @@
    03 · TERMİNAL — sistem dosyası
    ========================================================================== */
 .t-sol { position: absolute; left: var(--kenar); top: 84px; width: 640px; }
-.t-sol .baslik { margin-top: 20px; font-size: 80px; }
+.t-sol .baslik { margin-top: 20px; font-size: 76px; }
 .t-giris { margin-top: 26px; font-size: 25px; line-height: 1.4; color: var(--arduvaz); }
 .t-giris .mono { font-size: .86em; color: var(--lacivert); white-space: nowrap; }
 
@@ -290,58 +291,6 @@
   color: var(--amber); border: 1.5px dashed var(--amber); border-radius: 3px;
 }
 
-/* ==========================================================================
-   05 · EKRAN + SAYILAR
-   ========================================================================== */
-.e-ust { position: absolute; left: var(--kenar); top: 84px; }
-.e-ust .baslik { margin-top: 18px; font-size: 84px; }
-.e-giris { margin-top: 20px; font-size: 28px; color: var(--arduvaz); }
-
-.pencere {
-  position: absolute; left: var(--kenar); top: 340px; width: 1040px; height: 640px;
-  background: var(--gece); border-radius: 10px; overflow: hidden;
-  box-shadow: 0 30px 60px -30px rgba(12, 24, 64, .55);
-  transform-origin: 30% 45%;
-}
-.pencere.rv { transform: translateY(40px) scale(.97); }
-.pencere.rv.on { transform: none; transition: opacity .6s var(--yumusak) var(--d,0s), transform .9s var(--yumusak) var(--d,0s); }
-#ekran.a1 .pencere.rv.on { transform: scale(1.035); transition: transform 1.1s var(--kararli); }
-.p-cubuk { height: 44px; display: flex; align-items: center; gap: 8px; padding: 0 16px; }
-.p-cubuk i { width: 11px; height: 11px; border-radius: 50%; background: rgba(255,255,255,.28); }
-.p-cubuk span {
-  margin-left: 18px; flex: 1; max-width: 560px; height: 26px; line-height: 26px; padding: 0 14px; border-radius: 13px;
-  background: rgba(255,255,255,.1); color: rgba(255,255,255,.7);
-  font-family: var(--f-mono); font-size: 13px; letter-spacing: .03em;
-}
-.p-govde { position: absolute; left: 0; right: 0; top: 44px; bottom: 0; background: #fff; }
-.p-govde img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top left; }
-.p-bos {
-  position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px;
-  text-align: center; color: var(--arduvaz);
-  background: repeating-linear-gradient(135deg, #F8FAFC 0 22px, #EEF2F7 22px 44px);
-}
-.p-bos::before { content: ""; position: absolute; inset: 22px; border: 2px dashed rgba(30,58,138,.35); border-radius: 4px; }
-.p-bos b { font-family: var(--f-mono); font-weight: 500; font-size: 16px; letter-spacing: .2em; text-transform: uppercase; color: var(--lacivert); }
-.p-bos span { font-size: 26px; line-height: 1.3; font-weight: 600; font-stretch: 88%; }
-.p-bos .kucuk { font-family: var(--f-mono); font-weight: 400; font-size: 13.5px; letter-spacing: .02em; color: var(--soluk); }
-
-.igne, .e-notlar b {
-  width: 38px; height: 38px; border-radius: 50%; background: var(--amber); color: var(--murekkep);
-  display: grid; place-items: center; font-family: var(--f-mono); font-weight: 500; font-size: 17px;
-}
-.igne { position: absolute; margin: -19px 0 0 -19px; box-shadow: 0 0 0 5px rgba(245,158,11,.28); transform: scale(0); }
-.igne.rv.on { transform: scale(1); transition: transform .5s cubic-bezier(.3,1.5,.5,1) var(--d,0s), opacity .2s linear var(--d,0s); }
-
-.e-notlar { position: absolute; left: 1220px; right: var(--kenar); top: 344px; }
-.e-notlar li { display: grid; grid-template-columns: 56px 1fr; padding: 18px 0; border-top: 1px solid rgba(15,27,61,.2); font-size: 24px; line-height: 1.34; }
-.e-notlar li:first-child { border-top: 2px solid var(--murekkep); }
-
-.e-sayilar { position: absolute; left: 1220px; right: var(--kenar); top: 640px; }
-.e-sayilar li { display: grid; grid-template-columns: 250px 1fr; align-items: end; gap: 6px; padding: 14px 0 18px; border-top: 1px solid rgba(15,27,61,.2); }
-.e-sayilar li:first-child { border-top: 2px solid var(--murekkep); }
-.e-sayilar b { font-weight: 800; font-stretch: 64%; font-size: 128px; line-height: .86; letter-spacing: -.015em; color: var(--lacivert); font-variant-numeric: tabular-nums; }
-.e-sayilar span { font-size: 20.5px; line-height: 1.32; color: var(--arduvaz); padding-bottom: 6px; }
-
-/* 03: liste ve zaman çizgisinin çizgileri de içerikle birlikte (3. adımda) belirir */
-#terminal .t-test, #terminal .t-zaman { border-top-color: transparent; transition: border-color .5s linear; }
-#terminal.a2 .t-test, #terminal.a2 .t-zaman { border-top-color: var(--murekkep); }
+/* Terminal sahnesi: zaman çizgisinin üst çizgisi içerikle birlikte belirir */
+#terminal .t-zaman { border-top-color: transparent; transition: border-color .5s linear; }
+#terminal.a2 .t-zaman { border-top-color: var(--murekkep); }

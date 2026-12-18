@@ -43,6 +43,41 @@
       if (acik && !el.classList.contains('on')) say(el);
       el.classList.toggle('on', acik);
     });
+    odakUygula(sahne, k);
+  }
+
+  /* --- Ekran görüntüsü kamerası ------------------------------------------------
+     <figure class="pencere" data-odak='{"1":[x,y,g,y],"2":"tam"}'>
+       <div class="p-govde"><div class="p-kamera"><img ...> <i class="isaret" data-kutu="x,y,g,y"></i></div></div>
+     Ölçüler ekran görüntüsünün kendi koordinatlarıdır (varsayılan 1600×1000).
+     Adım değişince kamera o bölgeyi pencereye sığdıracak kadar yaklaşır.       */
+  function kaynakOlcu(el) {
+    var m = /^(\d+)x(\d+)$/.exec(el.dataset.kaynak || '');
+    return m ? [parseInt(m[1], 10), parseInt(m[2], 10)] : [1600, 1000];
+  }
+  function hazirla(kok2) {
+    kok2.querySelectorAll('[data-kutu]').forEach(function (el) {
+      var kap = el.closest('[data-kaynak]') || el.closest('.pencere') || el.parentNode;
+      var o = kaynakOlcu(kap), v = el.dataset.kutu.split(',').map(parseFloat);
+      el.style.left = (v[0] / o[0] * 100) + '%'; el.style.top = (v[1] / o[1] * 100) + '%';
+      el.style.width = (v[2] / o[0] * 100) + '%'; el.style.height = (v[3] / o[1] * 100) + '%';
+    });
+  }
+  function odakUygula(sahne, k) {
+    sahne.querySelectorAll('[data-odak]').forEach(function (p) {
+      var kam = p.querySelector('.p-kamera'); if (!kam) return;
+      var harita; try { harita = JSON.parse(p.dataset.odak); } catch (e) { return; }
+      var secim = null;
+      for (var a = 0; a <= k; a++) if (harita[a] !== undefined) secim = harita[a];
+      if (!secim || secim === 'tam') { kam.style.transform = ''; p.classList.remove('yakin'); return; }
+      var o = kaynakOlcu(p);
+      var fx = secim[0] / o[0], fy = secim[1] / o[1], fg = secim[2] / o[0], fy2 = secim[3] / o[1];
+      var olcek = Math.min(1 / fg, 1 / fy2, 4);
+      var tx = 0.5 - (fx + fg / 2) * olcek, ty = 0.5 - (fy + fy2 / 2) * olcek;
+      tx = Math.min(0, Math.max(1 - olcek, tx)); ty = Math.min(0, Math.max(1 - olcek, ty));
+      kam.style.transform = 'translate(' + (tx * 100).toFixed(3) + '%,' + (ty * 100).toFixed(3) + '%) scale(' + olcek.toFixed(4) + ')';
+      p.classList.add('yakin');
+    });
   }
 
   /* Sayı sayacı: <span data-say="5858">5.858</span> */
@@ -78,6 +113,7 @@
         kopya.classList.add('aktif');
         sayfa.appendChild(kopya);
         document.body.appendChild(sayfa);
+        hazirla(kopya);
         adimUygula(kopya, k);
       }
     });
@@ -91,6 +127,7 @@
   }
   window.addEventListener('resize', sigdir);
   sigdir();
+  hazirla(tuval);
 
   /* --- Durum ve geçiş ----------------------------------------------------- */
   var simdi = { i: -1, k: 0 };
@@ -108,22 +145,27 @@
       if (temizlik) temizlik();
       var eski = simdi.i >= 0 ? sahneler[simdi.i] : null;
       var yonAdi = yon < 0 ? 'geri' : 'ileri';
+      /* data-yaklas="x,y": bu sahneden ileri çıkarken o noktaya yaklaşılır (ve geri dönerken uzaklaşılır) */
+      var komsu = eski && Math.abs(i - simdi.i) === 1;
+      var yk = komsu ? (yon < 0 ? hedef : eski) : null;
+      var yaklas = yk && yk.dataset.yaklas ? yk.dataset.yaklas.split(',') : null;
+      if (yaklas) yk.style.transformOrigin = yaklas[0].trim() + 'px ' + yaklas[1].trim() + 'px';
       if (eski) {
         eski.classList.remove('aktif', 'giris', 'ileri', 'geri');
-        if (!SABIT) eski.classList.add('cikis', yonAdi);
+        if (!SABIT) { eski.classList.add('cikis', yonAdi); if (yaklas) eski.classList.add('yaklas'); }
       }
       adimUygula(hedef, -1);
-      hedef.classList.remove('cikis', 'ileri', 'geri');
+      hedef.classList.remove('cikis', 'ileri', 'geri', 'yaklas');
       hedef.classList.add('aktif');
-      if (eski && !SABIT) hedef.classList.add('giris', yonAdi);
+      if (eski && !SABIT) { hedef.classList.add('giris', yonAdi); if (yaklas) hedef.classList.add('yaklas'); }
       document.body.dataset.tema = hedef.dataset.tema || 'acik';
       document.body.classList.toggle('kapak', i === 0);
 
       var zamanlayici = setTimeout(function () { temizlik && temizlik(); }, 1200);
       temizlik = function () {
         clearTimeout(zamanlayici); temizlik = null;
-        if (eski) { eski.classList.remove('cikis', 'ileri', 'geri'); adimUygula(eski, -1); }
-        hedef.classList.remove('giris', 'ileri', 'geri');
+        if (eski) { eski.classList.remove('cikis', 'ileri', 'geri', 'yaklas'); adimUygula(eski, -1); }
+        hedef.classList.remove('giris', 'ileri', 'geri', 'yaklas');
       };
       /* bir kare bekle: öğeler "kapalı" halden "açık" hale geçsin */
       void hedef.offsetWidth;

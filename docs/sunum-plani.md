@@ -151,7 +151,7 @@ Rakamların tamamı rapordan alındı; sayfa numaraları rapor PDF'ine göredir.
 
 ## 6. İhtiyaç duyulan ekran görüntüleri ve materyaller
 
-Hepsi 16:10, en az 1600×1000 piksel, PNG; `assets/screens/` klasörüne. Kişi, takım adı, e-posta, telefon ve T.C. kimlik numarası görünen yerlerde örnek veri ya da bulanıklaştırma.
+Hepsi 16:10, en az 1600×1000 piksel, PNG; `assets/screenshots/` klasörüne. Kişi, takım adı, e-posta, telefon ve T.C. kimlik numarası görünen yerlerde örnek veri ya da bulanıklaştırma.
 
 | Dosya adı | Ekran | Not |
 |---|---|---|
@@ -182,7 +182,7 @@ css/sahneler.css    her sahnenin yerleşimi ve hareketi
 js/sunum.js         gezinme, ölçekleme, adımlar, yazdırma
 js/harita.js        sistem haritasının verisi ve çizimi
 fonts/              Archivo ve IBM Plex Mono (açık lisanslı, klasörde gömülü)
-assets/screens/     ekran görüntüleri
+assets/screenshots/     ekran görüntüleri
 ```
 
 - Kurulum, sunucu ve internet gerekmez; klasör USB bellekle taşınabilir.

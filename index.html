@@ -6,11 +6,12 @@
 <title>Dokümantasyon ve İnsan Kaynakları Ofisi — 2026 Yıl Sonu Değerlendirmesi</title>
 <link rel="stylesheet" href="css/temel.css">
 <link rel="stylesheet" href="css/sahneler.css">
+<link rel="stylesheet" href="css/ekran.css">
+<link rel="stylesheet" href="css/bolumler.css">
 </head>
 <body data-tema="koyu">
 
 <!--
-  PROTOTİP — 5 sahne.
   Kullanım: bu dosyayı tarayıcıda açın. → / Boşluk ileri, ← geri, F tam ekran, O genel bakış.
   Her <section class="sahne"> bir sahnedir. Metinleri doğrudan burada düzenleyebilirsiniz.
   data-from="n" olan öğeler sahnenin n. adımında belirir.
@@ -47,7 +48,7 @@
            data-baslik="Sistem haritası: 2025 → 2026" data-bolum="Geçen yıldan bu yıla">
 
     <header class="h-ust">
-      <p class="ust-yazi rv" data-from="0">01 — Geçen yıldan bu yıla</p>
+      <p class="ust-yazi rv" data-from="0">Geçen yıldan bu yıla</p>
       <div class="h-basliklar">
         <h2 class="baslik rv" data-from="0" data-until="0" style="--d:.1s">2025’in sonunda harita buydu.</h2>
         <h2 class="baslik rv" data-from="1" data-until="1">Bugün hatlar daha uzun.</h2>
@@ -87,24 +88,71 @@
   </section>
 
   <!-- =====================================================================
-       03 · TERMİNAL — sistem dosyası (haritadan yakınlaşma, 3 adım)
+       TEZ — bu yıl ne değişti (2 adım)
+       ===================================================================== -->
+  <section class="sahne" id="tez" data-tema="acik"
+           data-baslik="Bu yıl ne değişti" data-bolum="Geçen yıldan bu yıla">
+    <p class="ust-yazi rv" data-from="0">Portaldan platforma</p>
+    <h2 class="baslik rv" data-from="0" style="--d:.1s">Bu yıl portal eklemekten çok,<br>altyapının niteliği değişti.</h2>
+
+    <div class="z-tablo">
+      <div class="z-satir bas rv duz" data-from="0" style="--d:.3s">
+        <span></span><span>2025</span><span></span><span class="rv duz" data-from="1">2026</span>
+      </div>
+      <div class="z-satir rv" data-from="0" style="--d:.35s">
+        <span class="konu">Altyapı</span>
+        <span class="eski">Google Workspace üzerinde çalışan portallar</span><i class="rv duz" data-from="1" style="--d:.05s">→</i>
+        <span class="yeni rv sol" data-from="1" style="--d:.05s">Kendi sunucumuzda servisler. Her yayın aynı düzenle çıkıyor; sorun olursa önceki sürüme dönülüyor.</span>
+      </div>
+      <div class="z-satir rv" data-from="0" style="--d:.42s">
+        <span class="konu">Yetki</span>
+        <span class="eski">Kodun içine yazılmış isimler ve e-postalar</span><i class="rv duz" data-from="1" style="--d:.15s">→</i>
+        <span class="yeni rv sol" data-from="1" style="--d:.15s">Roller ve izinler panelden yönetiliyor. Kimin neyi değiştirdiği kayıtta.</span>
+      </div>
+      <div class="z-satir rv" data-from="0" style="--d:.49s">
+        <span class="konu">Kalite</span>
+        <span class="eski">Elle deneme</span><i class="rv duz" data-from="1" style="--d:.25s">→</i>
+        <span class="yeni rv sol" data-from="1" style="--d:.25s">Yayın öncesi otomatik testler ve güvenlik incelemesi.</span>
+      </div>
+      <div class="z-satir rv" data-from="0" style="--d:.56s">
+        <span class="konu">Hesap</span>
+        <span class="eski">Her sistemde ayrı hesap ve ayrı yetki listesi</span><i class="rv duz" data-from="1" style="--d:.35s">→</i>
+        <span class="yeni rv sol" data-from="1" style="--d:.35s">Kapsül Kimlik: kişi, birim ve yetkiler tek yerde. <em class="rozet">Test yayınında</em></span>
+      </div>
+      <div class="z-satir rv" data-from="0" style="--d:.63s">
+        <span class="konu">Hafıza</span>
+        <span class="eski">E-posta ve kâğıtla toplanan raporlar</span><i class="rv duz" data-from="1" style="--d:.45s">→</i>
+        <span class="yeni rv sol" data-from="1" style="--d:.45s">Faaliyet Raporu Portalı. Bu sunumun kaynağı olan yıllık rapor oradan alındı.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       HAT A — bölüm açılışı (2 adım). Duraklar js/harita.js içinden gelir.
+       ===================================================================== -->
+  <section class="sahne hat-sahne" id="hat-a" data-tema="koyu" data-yaklas="1670,610"
+           data-baslik="Hat A · Takımlar ve yarışmalar" data-bolum="Hat A · Takımlar ve yarışmalar">
+    <p class="ust-yazi rv" data-from="0">Hat A</p>
+    <h2 class="baslik rv" data-from="0" style="--d:.1s">Takımlar ve yarışmalar</h2>
+    <p class="hat-giris rv" data-from="0" style="--d:.25s">Yarışma takımlarının kaydı, başvurusu, malzemesi ve yerleşkeye girişi bu hat üzerinde yürüyor.</p>
+    <div class="hat" data-hat="A"></div>
+  </section>
+
+<!--EKRAN:terminal-ekran-->
+
+  <!-- =====================================================================
+       TERMİNAL — neden baştan kuruldu (3 adım)
        ===================================================================== -->
   <section class="sahne" id="terminal" data-tema="acik"
-           data-baslik="Terminal Yönetim Sistemi: yeniden yazım" data-bolum="Hat A · Terminal Yönetim Sistemi">
+           data-baslik="Terminal: neden baştan kuruldu" data-bolum="Hat A · Terminal Yönetim Sistemi">
 
     <div class="t-sol">
-      <p class="ust-yazi rv" data-from="0" style="--d:.3s">Hat A — Takımlar ve yarışmalar</p>
-      <h2 class="baslik rv" data-from="0" style="--d:.4s">Takım Yönetim Sistemi’ni baştan yazdık.</h2>
-      <p class="t-giris rv" data-from="0" style="--d:.6s">
-        Servis, web paneli ve mobil uygulama birlikte yeniden kuruldu.
-        Web paneli Ekim’de <span class="mono">terminal.kapsul.org.tr</span> adresinde açıldı;
-        eski adres yeni sisteme yönlendiriyor.
+      <p class="ust-yazi rv" data-from="0" style="--d:.1s">Terminal Yönetim Sistemi</p>
+      <h2 class="baslik rv" data-from="0" style="--d:.2s">Eski sistemin taşıyamadığı dört şey.</h2>
+      <p class="t-giris rv" data-from="0" style="--d:.4s">
+        Takım Yönetim Sistemi yamayla ilerlemedi; servis, web paneli ve mobil uygulama birlikte yeniden kuruldu.
+        Eski adres bugün <span class="mono">terminal.kapsul.org.tr</span> adresine yönlendiriyor.
       </p>
-      <ul class="t-test">
-        <li class="rv sol" data-from="2" style="--d:.5s"><b>63</b><span>otomatik test: kayıt ve giriş akışı</span></li>
-        <li class="rv sol" data-from="2" style="--d:.6s"><b>24</b><span>otomatik test: malzeme akışı, üç farklı yol</span></li>
-        <li class="rv sol" data-from="2" style="--d:.7s"><b>214<i>/214</i></b><span>arayüz testi, dal birleştirmesi sonrası başarılı</span></li>
-      </ul>
     </div>
 
     <div class="t-tablo">
@@ -114,7 +162,7 @@
       <div class="t-satir rv" data-from="1" style="--d:.10s">
         <span class="konu">Hesap</span>
         <span class="eski">Takıma ait</span><i>→</i>
-        <span class="yeni">Kişiye ait. Takım ve üyelik ayrı kayıt; aynı kişi bir takımda kaptan, diğerinde üye olabiliyor.</span>
+        <span class="yeni">Kişiye ait. Aynı kişi bir takımda kaptan, diğerinde üye olabiliyor.</span>
       </div>
       <div class="t-satir rv" data-from="1" style="--d:.20s">
         <span class="konu">Değişiklik izi</span>
@@ -124,7 +172,7 @@
       <div class="t-satir rv" data-from="1" style="--d:.30s">
         <span class="konu">Malzeme takibi</span>
         <span class="eski">Google tabloları üzerinde ayrı bir portal</span><i>→</i>
-        <span class="yeni">Sistemin içinde, kalem bazında.</span>
+        <span class="yeni">Sistemin içinde, ürün ürün.</span>
       </div>
       <div class="t-satir rv" data-from="1" style="--d:.40s">
         <span class="konu">Talep düzeltme</span>
@@ -137,16 +185,18 @@
       <li class="rv" data-from="2" style="--d:.00s"><b>Ağu</b><span>Servis ve arayüz sıfırdan kuruldu; test ortamı açıldı.</span></li>
       <li class="rv" data-from="2" style="--d:.08s"><b>Eyl</b><span>Katalog, talepler, başvurular, malzeme takibi.</span></li>
       <li class="rv yayin" data-from="2" style="--d:.16s"><b>Eki</b><span>Güvenlik incelemesi, eski sistem arşivi, <em>canlı yayın</em>.</span></li>
-      <li class="rv" data-from="2" style="--d:.24s"><b>Kas</b><span>Ön inceleme, sıralı aşamalar, mail gönderim raporu.</span></li>
+      <li class="rv" data-from="2" style="--d:.24s"><b>Kas</b><span>Başvurulara ön inceleme, sıralı aşamalar, gönderilen e-postaların raporu.</span></li>
       <li class="rv test" data-from="2" style="--d:.32s"><b>Ara</b><span>Kısmi teslimat ve kısmi satın alma: test ortamında.</span></li>
     </ol>
   </section>
 
+<!--EKRAN:basvuru-->
+
   <!-- =====================================================================
-       04 · MALZEME TALEBİNİN YOLU — hareketli akış (3 adım)
+       MALZEME TALEBİNİN YOLU — hareketli akış (3 adım)
        ===================================================================== -->
   <section class="sahne" id="akis" data-tema="koyu"
-           data-baslik="Bir malzeme talebinin yolu" data-bolum="Terminal · Malzeme takibi">
+           data-baslik="Bir malzeme talebinin yolu" data-bolum="Hat A · Terminal · Malzeme takibi">
 
     <header class="a-ust">
       <p class="ust-yazi rv" data-from="0">Terminal — Malzeme takibi</p>
@@ -199,51 +249,383 @@
     </p>
   </section>
 
+
+<!--EKRAN:gecikme-->
+
   <!-- =====================================================================
-       05 · EKRAN + SAYILAR — gerçek arayüz alanı (3 adım)
+       İNSAN KAYNAKLARI 1 — işe alım dönemleri (2 adım)
+       Sayılar yıllık raporun haftalık özetlerinden alındı.
        ===================================================================== -->
-  <section class="sahne" id="ekran" data-tema="acik"
-           data-baslik="“Şu malzeme neden gecikti?”" data-bolum="Terminal · Malzeme raporu">
+  <section class="sahne" id="ik-yil" data-tema="acik"
+           data-baslik="İnsan kaynakları: işe alım dönemleri" data-bolum="İnsan kaynakları">
+    <p class="ust-yazi rv" data-from="0">İnsan kaynakları</p>
+    <h2 class="baslik rv" data-from="0" style="--d:.1s">İşe alım, yılın dört<br>döneminde yoğunlaştı.</h2>
 
-    <header class="e-ust">
-      <p class="ust-yazi rv" data-from="0">Terminal — Malzeme takibi › Raporlar</p>
-      <h2 class="baslik rv" data-from="0" style="--d:.1s">“Şu malzeme neden gecikti?”</h2>
-      <p class="e-giris rv" data-from="0" style="--d:.25s">Cevap artık tek ekranda: her ürünün hangi adımda kaç gün beklediği.</p>
-    </header>
+    <div class="iy-eksen rv duz" data-from="0" style="--d:.3s"></div>
+    <span class="iy-yok rv duz" data-from="0" style="--d:.5s">rapor yok</span>
+    <ol class="iy-aylar rv duz" data-from="0" style="--d:.4s"><li style="left:168px" class="yok">Oca</li><li style="left:312px" class="yok">Şub</li><li style="left:456px">Mar</li><li style="left:600px">Nis</li><li style="left:744px">May</li><li style="left:888px">Haz</li><li style="left:1032px">Tem</li><li style="left:1176px">Ağu</li><li style="left:1320px">Eyl</li><li style="left:1464px">Eki</li><li style="left:1608px">Kas</li><li style="left:1752px">Ara</li></ol>
 
-    <!-- EKRAN GÖRÜNTÜSÜ ALANI
-         Dosya: assets/screens/terminal-malzeme-rapor.png (16:10, en az 1600×1000)
-         Dosya klasöre konduğunda yer tutucu kendiliğinden kapanır.
-         İğnelerin (1, 2) konumu style="left/top" yüzdeleriyle ayarlanır. -->
-    <figure class="pencere rv" data-from="0" style="--d:.4s">
-      <div class="p-cubuk"><i></i><i></i><i></i><span>terminal.kapsul.org.tr</span></div>
-      <div class="p-govde">
-        <div class="p-bos">
-          <b>Ekran görüntüsü alanı</b>
-          <span>Terminal › Malzeme takibi › Raporlar<br>bir takım seçili, ürün ve adım süreleri açık</span>
-          <span class="kucuk">assets/screens/terminal-malzeme-rapor.png · 1600×1000 · takım ve kişi adları anonim</span>
-        </div>
-        <img src="assets/screens/terminal-malzeme-rapor.png" alt="" onerror="this.remove()">
-        <span class="igne rv duz" data-from="1" style="left:20%;top:26%;--d:.3s">1</span>
-        <span class="igne rv duz" data-from="1" style="left:72%;top:76%;--d:.6s">2</span>
-      </div>
-    </figure>
+    <div class="iy-donem rv" data-from="1" style="left:456px;--d:.0s">
+      <b>6</b><p><strong>Mart</strong>personelin işe girişi; evrak, İSG işlemleri ve oryantasyon</p>
+    </div>
+    <div class="iy-donem asagi rv" data-from="1" style="left:888px;--d:.2s">
+      <b>9</b><p><strong>Haziran</strong>Bilim Konya alımı: 9 ön görüşme, 9 mülakat</p>
+    </div>
+    <div class="iy-donem rv" data-from="1" style="left:1176px;--d:.4s">
+      <b><i>~</i>25</b><p><strong>Ağustos</strong>ön mülakat; görüşme takvimi hazırlandı</p>
+    </div>
+    <div class="iy-donem asagi sola rv" data-from="1" style="left:1608px;--d:.6s">
+      <b>27<i class="ok">→</i>21</b><p><strong>Kasım</strong>27 kişiyle görüşme, 21 kişinin işe alım işlemleri</p>
+    </div>
 
-    <ol class="e-notlar">
-      <li class="rv sol" data-from="1" style="--d:.3s"><b>1</b><span>Takım özetinden bir takıma tıklanınca o takımın ürünleri açılır.</span></li>
-      <li class="rv sol" data-from="1" style="--d:.6s"><b>2</b><span>Her adımda geçen süre, takım ortalamaları ve gecikenler. Ekrandaki her şey Excel’e iner.</span></li>
+    <p class="iy-alt rv" data-from="1" style="left:1464px;--d:.9s"><b>Ekim</b>Mülakat değerlendirme uygulaması yayına alındı.</p>
+    <p class="iy-alt rv" data-from="1" style="left:1752px;--d:1s"><b>Aralık</b>Üç aday için işe giriş hazırlığı.</p>
+  </section>
+
+  <!-- =====================================================================
+       İNSAN KAYNAKLARI 2 — bir personelin yolu (2 adım)
+       Düz hat: işe giriş. Halka: her ay tekrarlanan işler. Sağ uç: ayrılış.
+       ===================================================================== -->
+  <section class="sahne" id="ik-dongu" data-tema="koyu"
+           data-baslik="İnsan kaynakları: bir personelin yolu" data-bolum="İnsan kaynakları">
+    <p class="ust-yazi rv" data-from="0">İnsan kaynakları</p>
+    <h2 class="baslik rv" data-from="0" style="--d:.1s">Bir personelin Kapsül’deki yolu</h2>
+    <p class="id-giris rv" data-from="0" style="--d:.25s">İşe giriş bir kez yaşanır. Ortadaki halka her ay yeniden döner.</p>
+
+    <svg class="id-cizim" viewBox="0 0 1920 1080" aria-hidden="true">
+      <path class="a-yol rv duz" data-from="0" pathLength="1" d="M140 660 H1020" style="--d:.3s"/>
+      <path class="a-yol halka rv duz" data-from="0" pathLength="1" d="M1020 660 A190 190 0 1 1 1400 660 A190 190 0 1 1 1020 660" style="--d:.9s"/>
+      <path class="a-yol rv duz" data-from="0" pathLength="1" d="M1400 660 H1790" style="--d:1.5s"/>
+      <g class="a-dugumler">
+        <circle class="rv duz" data-from="0" style="--d:.4s" cx="200" cy="660" r="12"/>
+        <circle class="rv duz" data-from="0" style="--d:.5s" cx="420" cy="660" r="12"/>
+        <circle class="rv duz" data-from="0" style="--d:.6s" cx="640" cy="660" r="12"/>
+        <circle class="rv duz" data-from="0" style="--d:.7s" cx="860" cy="660" r="12"/>
+        <circle class="rv duz ay" data-from="0" style="--d:1.1s" cx="1076" cy="526" r="12"/>
+        <circle class="rv duz ay" data-from="0" style="--d:1.2s" cx="1344" cy="526" r="12"/>
+        <circle class="rv duz ay" data-from="0" style="--d:1.3s" cx="1210" cy="850" r="12"/>
+        <circle class="rv duz son" data-from="0" style="--d:1.7s" cx="1640" cy="660" r="12"/>
+      </g>
+    </svg>
+    <span class="id-ay rv duz" data-from="0" style="--d:1.2s">her ay</span>
+
+    <div class="id-d ust rv duz" data-from="0" style="left:200px;top:660px;--d:.4s"><b>Ön görüşme ve mülakat</b><span>Yüz yüze ve çevrim içi. Ekim’den beri değerlendirme uygulamasıyla.</span></div>
+    <div class="id-d alt rv duz" data-from="0" style="left:420px;top:660px;--d:.5s"><b>İşe giriş evrakı</b><span>Evrak listesi gönderilir, İSG işlemleri tamamlanır.</span></div>
+    <div class="id-d ust rv duz" data-from="0" style="left:640px;top:660px;--d:.6s"><b>Oryantasyon</b><span>İşe başlayan personele uygulanır.</span></div>
+    <div class="id-d alt rv duz" data-from="0" style="left:860px;top:660px;--d:.7s"><b>Elkart ve karekod</b><span>Kart başvurusu yapılır; karekod telefona tanımlanır.</span></div>
+    <div class="id-d sola rv duz" data-from="0" style="left:1054px;top:500px;--d:1.1s"><b>Puantaj</b><span>Aylık girişler yapılır.</span></div>
+    <div class="id-d saga rv duz" data-from="0" style="left:1366px;top:500px;--d:1.2s"><b>Bordro imzası</b><span>Bordro ve pusulalar imzalatılır.</span></div>
+    <div class="id-d alt rv duz" data-from="0" style="left:1210px;top:850px;--d:1.3s"><b>İzin ve rapor</b><span>Belgeler düzenlenir, sisteme işlenir.</span></div>
+    <div class="id-d ust rv duz" data-from="0" style="left:1640px;top:660px;--d:1.7s"><b>İşten ayrılış</b><span>Çıkış evrakı hazırlanır, Elkart iptal edilir.</span></div>
+
+    <i class="jeton id-jeton"></i>
+  </section>
+
+  <!-- =====================================================================
+       İNSAN KAYNAKLARI 3 — her ay dönen işler (tek adım)
+       Dolu daire: o ay yıllık raporda bu işle ilgili kayıt var.
+       ===================================================================== -->
+  <section class="sahne" id="ik-rutin" data-tema="acik"
+           data-baslik="İnsan kaynakları: her ay dönen işler" data-bolum="İnsan kaynakları">
+    <p class="ust-yazi rv" data-from="0">İnsan kaynakları</p>
+    <h2 class="baslik rv" data-from="0" style="--d:.1s">Her ay dönen işler</h2>
+    <p class="ir-giris rv" data-from="0" style="--d:.25s">Dolu daire, o ay yıllık rapora bu işle ilgili kayıt girildiğini gösterir.</p>
+
+    <div class="ir-tablo">
+      <div class="rv duz" data-from="0" style="--d:.3s"><div class="ir-satir bas"><span></span><span>Mar</span><span>Nis</span><span>May</span><span>Haz</span><span>Tem</span><span>Ağu</span><span>Eyl</span><span>Eki</span><span>Kas</span><span>Ara</span></div></div>
+      <div class="ir-satir rv sol" data-from="0" style="--d:0.35s"><span>Puantaj girişi</span><i class="v"></i><i class="v"></i><i></i><i class="v"></i><i></i><i class="v"></i><i></i><i class="v"></i><i></i><i class="v"></i></div>
+      <div class="ir-satir rv sol" data-from="0" style="--d:0.42s"><span>Bordro ve puantaj imzaları</span><i class="v"></i><i class="v"></i><i></i><i class="v"></i><i></i><i></i><i></i><i></i><i></i><i class="v"></i></div>
+      <div class="ir-satir rv sol" data-from="0" style="--d:0.49s"><span>İzin ve rapor kayıtları</span><i class="v"></i><i class="v"></i><i></i><i class="v"></i><i></i><i></i><i></i><i></i><i></i><i class="v"></i></div>
+      <div class="ir-satir rv sol" data-from="0" style="--d:0.56s"><span>Ön görüşme ve mülakat</span><i class="v"></i><i></i><i></i><i class="v"></i><i></i><i class="v"></i><i></i><i class="v"></i><i class="v"></i><i></i></div>
+      <div class="ir-satir rv sol" data-from="0" style="--d:0.63s"><span>İşe giriş işlemleri</span><i class="v"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="v"></i><i class="v"></i></div>
+      <div class="ir-satir rv sol" data-from="0" style="--d:0.70s"><span>İşten ayrılış işlemleri</span><i class="v"></i><i></i><i></i><i></i><i></i><i class="v"></i><i></i><i></i><i class="v"></i><i class="v"></i></div>
+      <div class="ir-satir rv sol" data-from="0" style="--d:0.77s"><span>Kart, karekod ve geçiş tanımları</span><i class="v"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="v"></i><i class="v"></i></div>
+      <div class="ir-satir rv sol" data-from="0" style="--d:0.84s"><span>Brifing ve faaliyet raporu</span><i></i><i></i><i></i><i class="v"></i><i></i><i></i><i></i><i></i><i class="v"></i><i class="v"></i></div>
+    </div>
+
+    <p class="ir-not rv duz" data-from="0" style="--d:1.1s">Mayıs, Temmuz ve Eylül’de rapora İK kaydı girilmedi; bu, işlerin yapılmadığı anlamına gelmez. Ocak ve Şubat için rapor yok.</p>
+  </section>
+
+  <!-- =====================================================================
+       HAT C — bölüm açılışı (2 adım)
+       ===================================================================== -->
+  <section class="sahne hat-sahne" id="hat-c" data-tema="koyu"
+           data-baslik="Hat C · Personel sistemleri" data-bolum="Hat C · Personel sistemleri">
+    <p class="ust-yazi rv" data-from="0">Hat C</p>
+    <h2 class="baslik rv" data-from="0" style="--d:.1s">Personel sistemleri</h2>
+    <p class="hat-giris rv" data-from="0" style="--d:.25s">İnsan kaynakları işlerini taşıyan araçlar: mesai, geçiş, araç, mülakat.</p>
+    <div class="hat" data-hat="C"></div>
+  </section>
+
+<!--EKRAN:ik-araclar-->
+
+  <!-- =====================================================================
+       GEÇİŞ — bir turnike geçişi, dört sistem (3 adım)
+       ===================================================================== -->
+  <section class="sahne" id="gecis" data-tema="koyu"
+           data-baslik="Bir turnike geçişi, dört sistem" data-bolum="Hat C · Mesai ve geçiş">
+    <p class="ust-yazi rv" data-from="0">Mesai ve geçiş</p>
+    <h2 class="baslik rv" data-from="0" style="--d:.1s">Bir turnike geçişi,<br>dört yerde iş görüyor.</h2>
+
+    <svg class="g-cizim" viewBox="0 0 1920 1080" aria-hidden="true">
+      <path class="a-yol rv duz" data-from="1" pathLength="1" style="--d:.0s" d="M330 640 C640 640 700 370 1000 370"/>
+      <path class="a-yol rv duz" data-from="1" pathLength="1" style="--d:.15s" d="M330 640 C640 640 700 550 1000 550"/>
+      <path class="a-yol rv duz" data-from="1" pathLength="1" style="--d:.3s" d="M330 640 C640 640 700 730 1000 730"/>
+      <path class="a-yol rv duz" data-from="1" pathLength="1" style="--d:.45s" d="M330 640 C640 640 700 910 1000 910"/>
+      <g class="a-dugumler">
+        <circle class="rv duz son" data-from="0" style="--d:.4s" cx="330" cy="640" r="20"/>
+        <circle class="rv duz" data-from="1" style="--d:.9s" cx="1000" cy="370" r="12"/>
+        <circle class="rv duz" data-from="1" style="--d:1.05s" cx="1000" cy="550" r="12"/>
+        <circle class="rv duz" data-from="1" style="--d:1.2s" cx="1000" cy="730" r="12"/>
+        <circle class="rv duz" data-from="1" style="--d:1.35s" cx="1000" cy="910" r="12"/>
+      </g>
+    </svg>
+    <i class="jeton g-j g1"></i><i class="jeton g-j g2"></i><i class="jeton g-j g3"></i><i class="jeton g-j g4"></i>
+
+    <div class="g-kaynak rv" data-from="0" style="--d:.4s"><b>Geçiş360</b><span>turnike · karekod · Elkart</span></div>
+
+    <div class="g-hedef rv sol" data-from="1" style="top:370px;--d:.9s"><b>Mesai Takip Portalı</b><span>Personel turnikesinden çıkış iş, ana girişten çıkış mola sayılıyor. Karekod okutmadan çıkanlar aylık özette listeleniyor.</span></div>
+    <div class="g-hedef rv sol" data-from="1" style="top:550px;--d:1.05s"><b>Takım Kontrol Portalı</b><span>Takımların yerleşkeye giriş ve çıkışı izleniyor.</span></div>
+    <div class="g-hedef rv sol" data-from="1" style="top:730px;--d:1.2s"><b>Engineer Hub</b><span>Atölyenin kullanımı saat saat kayda geçiyor.</span></div>
+    <div class="g-hedef rv sol" data-from="1" style="top:910px;--d:1.35s"><b>Kapsül Portal asistanı</b><span>Mesaiyle ilgili soruları güncel geçiş kayıtlarından yanıtlıyor.</span></div>
+
+    <p class="g-not rv" data-from="2">
+      <b>Temmuz</b>Geçiş360’ın altyapısı değişti; giriş ve çıkış ayrı kayıtlar olarak gelmeye başladı.
+      Sistemler yeni kaynağa taşındı, kayıtlar eşleştirilerek eskisi gibi gösteriliyor.
+    </p>
+  </section>
+
+  <!-- =====================================================================
+       HAT B — bölüm açılışı (2 adım)
+       ===================================================================== -->
+  <section class="sahne hat-sahne" id="hat-b" data-tema="koyu"
+           data-baslik="Hat B · Malzeme, satın alma, bütçe" data-bolum="Hat B · Malzeme, satın alma, bütçe">
+    <p class="ust-yazi rv" data-from="0">Hat B</p>
+    <h2 class="baslik rv" data-from="0" style="--d:.1s">Malzeme, satın alma, bütçe</h2>
+    <p class="hat-giris rv" data-from="0" style="--d:.25s">Bir ihtiyacın talep edilmesinden bütçeye işlenmesine ve depoya girmesine kadar olan yol.</p>
+    <div class="hat" data-hat="B"></div>
+  </section>
+
+<!--EKRAN:satinalma-->
+
+  <!-- =====================================================================
+       HAT B'NİN DİĞER DURAKLARI — dört portal (4 adım; her adım bir portal)
+       ===================================================================== -->
+  <section class="sahne" id="dort" data-tema="acik"
+           data-baslik="Bütçe, Stok, Engineer Hub, NextLevel" data-bolum="Hat B · Malzeme, satın alma, bütçe">
+    <p class="ust-yazi rv" data-from="0">Hat B’nin diğer durakları</p>
+    <h2 class="baslik rv" data-from="0" style="--d:.1s">Aynı hatta dört portal daha</h2>
+
+    <ol class="dp-liste rv duz" data-from="0" style="--d:.3s">
+      <li class="n0"><b>Bütçe Yönetim Portalı</b><span>Ağustos · canlıda</span></li>
+      <li class="n1"><b>Stok Takip</b><span>Temmuz · yayında</span></li>
+      <li class="n2"><b>Engineer Hub</b><span>yıl boyunca geliştirildi</span></li>
+      <li class="n3"><b>NextLevel Talep</b><span>ikinci revize bekliyor</span></li>
     </ol>
 
-    <ul class="e-sayilar">
-      <li class="rv" data-from="2" style="--d:.0s">
-        <b data-say="5858">5.858</b>
-        <span>satırlık gerçek malzeme verisi incelenerek kurallar çıkarıldı</span>
-      </li>
-      <li class="rv" data-from="2" style="--d:.15s">
-        <b data-say="99" data-gecikme=".15">99</b>
-        <span>kayıt eski portalda düzeltildi; iki aktif listedeki 325 malzeme çapraz kontrolden geçti</span>
-      </li>
+    <div class="dp-govde">
+      <article class="rv" data-from="0" data-until="0" style="--d:.4s">
+        <h3>Bir işin bütçesi, maliyeti ve harcaması aynı sayfada.</h3>
+        <ul>
+          <li>İstenen gereksinimlere göre Ağustos’ta sıfırdan yazıldı ve canlıya alındı.</li>
+          <li>Her işe ayrı harcama girilebiliyor: firma, belge numarası, kategori, KDV, tarih.</li>
+          <li>Bütçe sayfasının başında dört gösterge var: bütçe, iş maliyeti, gerçek harcama, kalan.</li>
+          <li>Satın alma usulleri artık kodda değil, ayarlar sayfasında.</li>
+        </ul>
+        <p class="dp-acik"><em class="rozet">Açık konu</em>Satın Alma ile eşitleme sırasında durumu geri dönen 18 talep yeniden “Tamamlandı” yapılacak.</p>
+      </article>
+      <article class="rv" data-from="1" data-until="1">
+        <h3>Demirbaş kimde, sarf malzeme nereye gitti?</h3>
+        <ul>
+          <li>Kurum içi stok, sarf ve demirbaş takibi için geliştirildi; <span class="mono">stock.kapsul.org.tr</span> adresinde.</li>
+          <li>Emanet verme ve iade kayda geçiyor; Kasım’dan beri sarf ürünlerde de.</li>
+          <li>Ürünler raf görünümünde izlenebiliyor, kategoriler arasında taşınabiliyor.</li>
+          <li>Her liste ekranından Excel alınabiliyor.</li>
+        </ul>
+      </article>
+      <article class="rv" data-from="2" data-until="2">
+        <h3>3D baskı talebi kendi sürecine ayrıldı.</h3>
+        <ul>
+          <li>3D baskı talepleri normal taleplerden ayrıldı; kendi formu ve kendi kaydı var.</li>
+          <li>Atölyenin kullanımı Geçiş360 kayıtlarından saatlik olarak tabloya yazılıyor.</li>
+          <li>Portalın hızı için iyileştirme yapıldı; yeni kullanıcı ve yetki tanımları işlendi.</li>
+        </ul>
+      </article>
+      <article class="rv" data-from="3">
+        <h3>Talep artık doğru takıma yazılıyor.</h3>
+        <ul>
+          <li>Birden fazla takımı olan kişi, talebi hangi takım için açtığını seçiyor. Önceden hepsi ilk takımına yazılıyordu.</li>
+          <li>Atölye, satın almaya giden ürünleri görüyor; sebep yazarak reddedebiliyor, not ekleyebiliyor.</li>
+          <li>Gezi talebi ve yürütücülerle toplantı talebi açılabiliyor.</li>
+          <li>Talepler Excel olarak indirilebiliyor: tümü ya da tek takım.</li>
+        </ul>
+        <p class="dp-acik"><em class="rozet">Bekliyor</em>İkinci revize kodlandı, yüklenmeyi bekliyor.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       HAT D — bölüm açılışı (2 adım)
+       ===================================================================== -->
+  <section class="sahne hat-sahne" id="hat-d" data-tema="koyu"
+           data-baslik="Hat D · Web ve topluluk" data-bolum="Hat D · Web ve topluluk">
+    <p class="ust-yazi rv" data-from="0">Hat D</p>
+    <h2 class="baslik rv" data-from="0" style="--d:.1s">Web ve topluluk</h2>
+    <p class="hat-giris rv" data-from="0" style="--d:.25s">Kapsül’ün dışarıya açılan yüzü: kurumsal site, etkinlik siteleri, başvurular, mentörlük.</p>
+    <div class="hat" data-hat="D"></div>
+  </section>
+
+<!--EKRAN:web-->
+
+<!--EKRAN:panel-->
+
+<!--EKRAN:mentor-->
+
+  <!-- =====================================================================
+       HAT E — bölüm açılışı (2 adım)
+       ===================================================================== -->
+  <section class="sahne hat-sahne" id="hat-e" data-tema="koyu"
+           data-baslik="Hat E · Ortak katman ve dokümantasyon" data-bolum="Hat E · Ortak katman">
+    <p class="ust-yazi rv" data-from="0">Hat E · bu yıl açıldı</p>
+    <h2 class="baslik rv" data-from="0" style="--d:.1s">Ortak katman ve dokümantasyon</h2>
+    <p class="hat-giris rv" data-from="0" style="--d:.25s">Tek bir işe değil, bütün sistemlere ve bütün birimlere hizmet eden üç yapı.</p>
+    <div class="hat" data-hat="E"></div>
+  </section>
+
+<!--EKRAN:faaliyet-->
+
+  <!-- =====================================================================
+       DOKÜMANTASYON — kayıt altındaki kurum (2 adım)
+       Soldaki kâğıt, haritanın küçültülmüş hali (A3 basılan sistem diyagramına gönderme).
+       ===================================================================== -->
+  <section class="sahne" id="kayit" data-tema="acik"
+           data-baslik="Dokümantasyon: kayıt altındaki kurum" data-bolum="Hat E · Dokümantasyon">
+    <p class="ust-yazi rv" data-from="0">Dokümantasyon</p>
+    <h2 class="baslik rv" data-from="0" style="--d:.1s">Kayıt altındaki kurum</h2>
+
+    <figure class="ky-kagit rv" data-from="0" style="--d:.3s">
+      <div class="ky-ic" data-harita="fon"></div>
+      <figcaption>Sistem akış diyagramı · A3 · Kasım 2026</figcaption>
+    </figure>
+    <p class="ky-kagit-not rv" data-from="0" style="--d:.5s">Kapsül’deki bütün sistemlerin arayüz, sunucu ve veritabanlarını gösteren diyagram hazırlandı ve A3 olarak basıldı. Bu sunumdaki harita aynı fikrin devamı.</p>
+
+    <ol class="ky-defter">
+      <li class="rv" data-from="1" style="--d:.00s"><i>Haz</i><b>Ocak–Haziran brifing raporu</b><span>Yılın ilk yarısı tek belgede toplandı.</span></li>
+      <li class="rv" data-from="1" style="--d:.07s"><i>Haz</i><b>Yazılım Varlık Envanteri</b><span>Ofisin yürüttüğü yazılımların dökümü hazırlandı.</span></li>
+      <li class="rv" data-from="1" style="--d:.14s"><i>Eki</i><b>Eski sistem arşivi</b><span>2025 ve 2026 sezonlarının verisi salt okunur duruyor; Excel’e aktarılabiliyor.</span></li>
+      <li class="rv" data-from="1" style="--d:.21s"><i>Kas</i><b>Aylık faaliyet raporu</b><span>Eğitim, etkinlik, yarışma, teknik gezi ve lansman içerikleri derlendi.</span></li>
+      <li class="rv" data-from="1" style="--d:.28s"><i>Ara</i><b>İzin ve rapor kayıtları</b><span>Portal taşınmadan önce yıl içindeki kayıtlar gözden geçirildi.</span></li>
+      <li class="rv" data-from="1" style="--d:.35s"><i>Her ay</i><b>Satın alma arşivi</b><span>Her ayın 1’inde önceki ayın talepleri kendiliğinden arşivleniyor.</span></li>
+    </ol>
+  </section>
+
+  <!-- =====================================================================
+       KAPSÜL KİMLİK — tek hesap, tek yetki kaynağı (3 adım)
+       ===================================================================== -->
+  <section class="sahne" id="kimlik" data-tema="koyu"
+           data-baslik="Kapsül Kimlik" data-bolum="Hat E · Kapsül Kimlik">
+    <p class="ust-yazi rv" data-from="0">Kapsül Kimlik · test yayınında</p>
+    <h2 class="baslik rv" data-from="0" style="--d:.1s">Yetki bir kez verilir,<br>her sisteme ulaşır.</h2>
+
+    <svg class="k-cizim" viewBox="0 0 1920 1080" aria-hidden="true">
+      <path class="a-yol rv duz" data-from="0" pathLength="1" style="--d:.5s" d="M430 500 C560 500 600 660 760 660"/>
+      <path class="a-yol rv duz" data-from="0" pathLength="1" style="--d:.6s" d="M430 660 H760"/>
+      <path class="a-yol rv duz" data-from="0" pathLength="1" style="--d:.7s" d="M430 820 C560 820 600 660 760 660"/>
+      <path class="a-yol cift rv duz" data-from="1" pathLength="1" style="--d:.1s" d="M1160 660 C1290 660 1310 540 1440 540"/>
+      <path class="a-yol cift rv duz" data-from="1" pathLength="1" style="--d:.25s" d="M1160 660 C1290 660 1310 780 1440 780"/>
+    </svg>
+
+    <div class="k-giris rv duz" data-from="0" style="top:500px;--d:.5s"><b>Kişi</b><span>ad, e-posta, durum</span></div>
+    <div class="k-giris rv duz" data-from="0" style="top:660px;--d:.6s"><b>Birim</b><span>ağaçta yeri</span></div>
+    <div class="k-giris rv duz" data-from="0" style="top:820px;--d:.7s"><b>Rol ve izin</b><span>izin matrisi</span></div>
+
+    <div class="k-merkez rv" data-from="0" style="--d:.8s"><b>Kapsül Kimlik</b><span>Birime verilen rol,<br>altındaki herkese geçer.</span></div>
+
+    <div class="k-cikis rv sol" data-from="1" style="top:540px;--d:.5s"><b>Terminal</b><span>personel rolleri ve izinleri</span></div>
+    <div class="k-cikis rv sol" data-from="1" style="top:780px;--d:.65s"><b>Stok Takip</b><span>kişiye doğrudan izin</span></div>
+    <span class="k-yon rv duz" data-from="1" style="--d:.9s">iki yönlü eşitleme</span>
+
+    <p class="k-not rv" data-from="2">
+      <b>Durum</b>Kasım’da başladı. Test yayını hazır; Terminal ve Stok Takip bağlantısı test dalında.
+      Kişinin rolü, adı ya da durumu değişince uygulamaya gidiyor; uygulamada yapılan değişiklik de Kimlik’e dönüyor.
+    </p>
+  </section>
+
+  <!-- =====================================================================
+       SÜREKLİLİK — ayakta tutulan sistemler (2 adım)
+       ===================================================================== -->
+  <section class="sahne" id="sureklilik" data-tema="acik"
+           data-baslik="Süreklilik" data-bolum="Süreklilik">
+    <p class="ust-yazi rv" data-from="0">Süreklilik</p>
+    <h2 class="baslik rv" data-from="0" style="--d:.1s">Kurmak kadar, ayakta tutmak</h2>
+
+    <div class="s-yayin rv" data-from="0" style="--d:.3s">
+      <p class="s-etiket">Bütün siteler için tek yayın düzeni</p>
+      <ol>
+        <li>derle</li><li>aktar</li><li>yerine koy</li><li>yeniden başlat</li>
+      </ol>
+      <p class="s-geri"><i>↺</i>Önceki sürüm yedekte durur; sorun çıkarsa hemen geri dönülür.</p>
+    </div>
+
+    <ul class="s-liste">
+      <li class="rv" data-from="1" style="--d:.00s"><b>Güvenlik</b><span>Araç Takip’teki yetkisiz erişim açıkları ve bir yönetici kayıt ekranındaki açık kapatıldı. Terminal canlıya çıkmadan önce güvenlik incelemesinden geçti; bulgular giderildi.</span></li>
+      <li class="rv" data-from="1" style="--d:.08s"><b>Veri düzeltme</b><span>Eski malzeme portalındaki durum hatasında 99 kayıt düzeltildi; iki aktif listedeki 325 malzeme tek tek karşılaştırıldı.</span></li>
+      <li class="rv" data-from="1" style="--d:.16s"><b>Dış değişikliklere uyum</b><span>Geçiş360’ın altyapısı yıl içinde değişti; Mesai Takip ve Portal asistanı yeni kaynağa taşındı.</span></li>
+      <li class="rv" data-from="1" style="--d:.24s"><b>Hız</b><span>Kapsül Portal asistanının yanıt süresi ortalama 30 saniyeden 5–8 saniyeye indi.</span></li>
+      <li class="rv" data-from="1" style="--d:.32s"><b>Yedek</b><span>Satın Alma’da üç ayda bir alınan arşiv aylığa çevrildi.</span></li>
     </ul>
+  </section>
+
+  <!-- =====================================================================
+       DURUM — tamamlanan / süren / sıradaki (3 adım)
+       ===================================================================== -->
+  <section class="sahne" id="durum" data-tema="acik"
+           data-baslik="Yıl sonu durumu" data-bolum="Yıl sonu durumu">
+    <p class="ust-yazi rv" data-from="0">Yıl sonu durumu</p>
+    <h2 class="baslik rv" data-from="0" style="--d:.1s">Nerede duruyoruz</h2>
+
+    <div class="du-kolon k1 rv" data-from="0" style="--d:.3s">
+      <h3><i></i>Tamamlandı, kullanımda</h3>
+      <ul>
+        <li>Terminal Yönetim Sistemi <span>Ekim</span></li>
+        <li>Bütçe Yönetim Portalı <span>Ağustos</span></li>
+        <li>Stok Takip <span>Temmuz</span></li>
+        <li>KTP Yönetim Paneli ve Mentör Platformu <span>Haziran</span></li>
+        <li>Faaliyet Raporu Portalı, yıllık PDF çıktısı <span>Mart · Aralık</span></li>
+        <li>Araç Takip’in yenilenmesi <span>Nisan</span></li>
+        <li>İK mülakat değerlendirme uygulaması <span>Ekim</span></li>
+        <li>Tarım İdeathonu sitesi <span>Mart</span></li>
+      </ul>
+    </div>
+    <div class="du-kolon k2 rv" data-from="1">
+      <h3><i></i>Sürüyor, testte ya da yüklenmeyi bekliyor</h3>
+      <ul>
+        <li>Kapsül Kimlik <span>test yayınında</span></li>
+        <li>Terminal’de kısmi teslimat ve kısmi satın alma <span>test ortamında</span></li>
+        <li>NextLevel ikinci revize <span>yüklenmeyi bekliyor</span></li>
+        <li>Geçiş Takip Portalı <span>gerçek veriyle deneme bekliyor</span></li>
+        <li>Satın Alma–Bütçe eşitlemesi <span>18 talep düzeltilecek</span></li>
+      </ul>
+    </div>
+    <div class="du-kolon k3 rv" data-from="2">
+      <h3><i></i>Sırada</h3>
+      <ul>
+        <li>Terminal 2027 sezonu <span>destek sözleşmesi hazır</span></li>
+        <li>Üç yeni personelin işe girişi <span>evrak ve eğitim planlandı</span></li>
+        <li>İzin ve rapor kayıtlarının tutulduğu portalın taşınması <span>kayıtlar kontrol edildi</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       KAPANIŞ
+       ===================================================================== -->
+  <section class="sahne" id="kapanis" data-tema="koyu" data-adimlar="0"
+           data-baslik="Kapanış" data-bolum="">
+    <div class="fon" data-harita="fon"></div>
+    <p class="ust-yazi rv" data-from="0" style="--d:.2s">Dokümantasyon ve İnsan Kaynakları Ofisi</p>
+    <h2 class="kp-baslik rv" data-from="0" style="--d:.4s">Sorular ve<br>değerlendirme</h2>
+    <p class="kp-alt rv" data-from="0" style="--d:.8s">Kaynak: 2026 yıllık faaliyet raporu (Mart–Aralık) ve 2025 yıl sonu sunumu.</p>
   </section>
 
   <!-- Kalıcı alt bilgi -->
