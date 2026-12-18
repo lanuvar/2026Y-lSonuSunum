@@ -1,0 +1,1243 @@
+[
+ {
+  "file": "web-ana-sayfa.png",
+  "system": "Kurumsal web sitesi (ktpwebsite-ui)",
+  "route": "/",
+  "title": "Yeni kurumsal web sitesi — ana sayfa açılışı",
+  "what_it_shows": "Ana sayfanın açılış sahnesi: üst menü, dil seçimi ve 2027 yarışma başvuruları bağlantısı.",
+  "data": "yerel ortam; kamuya açık içerik kopyası",
+  "regions": [
+   {
+    "name": "Üst menü",
+    "x": 0,
+    "y": 0,
+    "w": 1600,
+    "h": 80
+   },
+   {
+    "name": "Dil seçimi",
+    "x": 1082,
+    "y": 28,
+    "w": 92,
+    "h": 36
+   },
+   {
+    "name": "2027 Yarışma Başvuruları bağlantısı",
+    "x": 1186,
+    "y": 28,
+    "w": 158,
+    "h": 37
+   }
+  ],
+  "viewport": "1600x1000@1.5"
+ },
+ {
+  "file": "web-ana-sayfa-baslik.png",
+  "system": "Kurumsal web sitesi (ktpwebsite-ui)",
+  "route": "/",
+  "title": "Ana sayfa — kaydırmayla açılan başlık",
+  "what_it_shows": "Kaydırmaya bağlı açılış sahnesinde site başlığı: \"Geleceği gençler ile inşa eden teknoloji ekosistemi\".",
+  "data": "yerel ortam; kamuya açık içerik kopyası",
+  "regions": [
+   {
+    "name": "Başlık",
+    "x": 354,
+    "y": 728,
+    "w": 892,
+    "h": 144
+   }
+  ],
+  "viewport": "1600x1000@1.5"
+ },
+ {
+  "file": "web-ana-sayfa-destek-programlari.png",
+  "system": "Kurumsal web sitesi (ktpwebsite-ui)",
+  "route": "/",
+  "title": "Ana sayfa — Kapsül Destek Programları",
+  "what_it_shows": "Destek programlarının kaydırmayla değişen tanıtım kartı (Eklem Topluluk Destek Programı).",
+  "data": "yerel ortam; kamuya açık içerik kopyası",
+  "regions": [
+   {
+    "name": "Bölüm başlığı",
+    "x": 0,
+    "y": 96,
+    "w": 1600,
+    "h": 48
+   },
+   {
+    "name": "Program adı ve açıklaması",
+    "x": 192,
+    "y": 511,
+    "w": 576,
+    "h": 122
+   },
+   {
+    "name": "Program kartı",
+    "x": 828,
+    "y": 222,
+    "w": 580,
+    "h": 700
+   }
+  ],
+  "viewport": "1600x1000@1.5"
+ },
+ {
+  "file": "web-ana-sayfa-nextlevel.png",
+  "system": "Kurumsal web sitesi (ktpwebsite-ui)",
+  "route": "/",
+  "title": "Ana sayfa — Next Level kartı",
+  "what_it_shows": "Destek programları sahnesinde Next Level / Sürdürülebilirlik Programı kartı.",
+  "data": "yerel ortam; kamuya açık içerik kopyası",
+  "regions": [
+   {
+    "name": "Bölüm başlığı",
+    "x": 0,
+    "y": 96,
+    "w": 1600,
+    "h": 48
+   },
+   {
+    "name": "Program adı ve açıklaması",
+    "x": 192,
+    "y": 494,
+    "w": 576,
+    "h": 156
+   },
+   {
+    "name": "Program kartı",
+    "x": 828,
+    "y": 222,
+    "w": 580,
+    "h": 700
+   }
+  ],
+  "viewport": "1600x1000@1.5",
+  "note": "Sol kenarda Duyurular sekmesi görünür (2 örnek duyuru yayında iken çekildi)."
+ },
+ {
+  "file": "web-ana-sayfa-gelisim-programlari.png",
+  "system": "Kurumsal web sitesi (ktpwebsite-ui)",
+  "route": "/",
+  "title": "Ana sayfa — Kapsül Gelişim Programları",
+  "what_it_shows": "Gelişim programları sahnesi: ROTA ve Tadımlık Atölyeler kartları.",
+  "data": "yerel ortam; kamuya açık içerik kopyası",
+  "regions": [
+   {
+    "name": "Bölüm başlığı",
+    "x": 16,
+    "y": 130,
+    "w": 1568,
+    "h": 48
+   },
+   {
+    "name": "ROTA kartı",
+    "x": 192,
+    "y": 309,
+    "w": 408,
+    "h": 510
+   },
+   {
+    "name": "Tadımlık Atölyeler kartı",
+    "x": 1000,
+    "y": 309,
+    "w": 408,
+    "h": 510
+   }
+  ],
+  "viewport": "1600x1000@1.5"
+ },
+ {
+  "file": "web-ana-sayfa-paydaslar.png",
+  "system": "Kurumsal web sitesi (ktpwebsite-ui)",
+  "route": "/",
+  "title": "Ana sayfa — Paydaşlarımız",
+  "what_it_shows": "Paydaş kurum logolarının yer aldığı bölüm.",
+  "data": "yerel ortam; kamuya açık içerik kopyası",
+  "regions": [
+   {
+    "name": "Bölüm başlığı",
+    "x": 16,
+    "y": 150,
+    "w": 1568,
+    "h": 48
+   }
+  ],
+  "viewport": "1600x1000@1.5"
+ },
+ {
+  "file": "web-kurumsal.png",
+  "system": "Kurumsal web sitesi (ktpwebsite-ui)",
+  "route": "/institutional",
+  "title": "Kurumsal sayfası",
+  "what_it_shows": "Kurumsal sayfanın açılış bölümü.",
+  "data": "yerel ortam; kamuya açık içerik kopyası",
+  "regions": [
+   {
+    "name": "Üst menü",
+    "x": 0,
+    "y": 0,
+    "w": 1600,
+    "h": 80
+   },
+   {
+    "name": "Slogan",
+    "x": 908,
+    "y": 294,
+    "w": 344,
+    "h": 48
+   },
+   {
+    "name": "Tanıtım metni",
+    "x": 656,
+    "y": 541,
+    "w": 768,
+    "h": 192
+   }
+  ],
+  "viewport": "1600x1000@1.5"
+ },
+ {
+  "file": "web-kurumsal-belgeler.png",
+  "system": "Kurumsal web sitesi (ktpwebsite-ui)",
+  "route": "/institutional",
+  "title": "Kurumsal sayfası — Kurumsal Belgeler",
+  "what_it_shows": "Kurumsal belgeler bölümü; belgeler kart olarak listelenir.",
+  "data": "yerel ortam; kamuya açık içerik kopyası",
+  "regions": [
+   {
+    "name": "Bölüm başlığı",
+    "x": 256,
+    "y": 113,
+    "w": 1088,
+    "h": 40
+   },
+   {
+    "name": "Belge kartı: İnovasyon Politikası",
+    "x": 288,
+    "y": 278,
+    "w": 1024,
+    "h": 249
+   },
+   {
+    "name": "Belge kartı: KVKK",
+    "x": 636,
+    "y": 278,
+    "w": 328,
+    "h": 249
+   },
+   {
+    "name": "Belge kartı: Kurumsal Kimlik Kılavuzu",
+    "x": 984,
+    "y": 278,
+    "w": 328,
+    "h": 249
+   }
+  ],
+  "viewport": "1600x1000@1.5"
+ },
+ {
+  "file": "web-programlar-odak-alanlari.png",
+  "system": "Kurumsal web sitesi (ktpwebsite-ui)",
+  "route": "/programs/focus",
+  "title": "Programlar — Odak Alanları",
+  "what_it_shows": "Odak alanı programlarının kartları ve başvuru durumu etiketleri (BistLab, EngineerHub, Tarım Teknolojileri).",
+  "data": "yerel ortam; kamuya açık içerik kopyası",
+  "regions": [
+   {
+    "name": "Başlık",
+    "x": 416,
+    "y": 208,
+    "w": 768,
+    "h": 48
+   },
+   {
+    "name": "BistLab kartı",
+    "x": 184,
+    "y": 371,
+    "w": 397,
+    "h": 422
+   },
+   {
+    "name": "EngineerHub kartı",
+    "x": 601,
+    "y": 371,
+    "w": 397,
+    "h": 422
+   },
+   {
+    "name": "Tarım Teknolojileri kartı",
+    "x": 1019,
+    "y": 371,
+    "w": 397,
+    "h": 422
+   }
+  ],
+  "viewport": "1600x1000@1.5"
+ },
+ {
+  "file": "web-program-bistlab.png",
+  "system": "Kurumsal web sitesi (ktpwebsite-ui)",
+  "route": "/program/bistlab",
+  "title": "Program sayfası — BistLab",
+  "what_it_shows": "BistLab program sayfasının açılış bölümü ve başvuru butonu.",
+  "data": "yerel ortam; kamuya açık içerik kopyası",
+  "regions": [
+   {
+    "name": "Program logosu",
+    "x": 487,
+    "y": 296,
+    "w": 627,
+    "h": 80
+   },
+   {
+    "name": "Başlık",
+    "x": 536,
+    "y": 408,
+    "w": 529,
+    "h": 60
+   },
+   {
+    "name": "Başvuru butonu",
+    "x": 695,
+    "y": 736,
+    "w": 210,
+    "h": 48
+   }
+  ],
+  "viewport": "1600x1000@1.5"
+ },
+ {
+  "file": "web-bistlab-basvuru-secimi.png",
+  "system": "Kurumsal web sitesi (ktpwebsite-ui)",
+  "route": "/program/bistlab/basvuru",
+  "title": "BistLab — başvuru seçimi",
+  "what_it_shows": "Yönetim panelinde BistLab için yayınlanan her başvuru formu bu sayfada ayrı bir buton olarak görünür. Form adları sunum ortamı için oluşturulmuş örneklerdir.",
+  "data": "yerel ortam; örnek veri",
+  "regions": [
+   {
+    "name": "Başlık",
+    "x": 639,
+    "y": 416,
+    "w": 323,
+    "h": 48
+   },
+   {
+    "name": "Başvuru butonu 1",
+    "x": 576,
+    "y": 576,
+    "w": 448,
+    "h": 72
+   },
+   {
+    "name": "Başvuru butonu 2",
+    "x": 576,
+    "y": 660,
+    "w": 448,
+    "h": 48
+   }
+  ],
+  "viewport": "1600x1000@1.5"
+ },
+ {
+  "file": "web-program-engineerhub.png",
+  "system": "Kurumsal web sitesi (ktpwebsite-ui)",
+  "route": "/program/engineerhub",
+  "title": "Program sayfası — EngineerHub",
+  "what_it_shows": "EngineerHub program sayfasının açılış bölümü.",
+  "data": "yerel ortam; kamuya açık içerik kopyası",
+  "regions": [
+   {
+    "name": "Başlık",
+    "x": 224,
+    "y": 450,
+    "w": 1152,
+    "h": 120
+   },
+   {
+    "name": "Tanıtım metni",
+    "x": 288,
+    "y": 602,
+    "w": 1024,
+    "h": 168
+   }
+  ],
+  "viewport": "1600x1000@1.5"
+ },
+ {
+  "file": "web-program-engineerhub-istatistik.png",
+  "system": "Kurumsal web sitesi (ktpwebsite-ui)",
+  "route": "/program/engineerhub",
+  "title": "EngineerHub — Program İstatistikleri",
+  "what_it_shows": "EngineerHub sayfasındaki dönem bazlı istatistik sahnesi. Sayılar sitenin kendi kamuya açık içeriğidir; sunumda sayı olarak kullanılacaksa kaynağından doğrulanmalıdır.",
+  "data": "yerel ortam; kamuya açık içerik kopyası",
+  "regions": [
+   {
+    "name": "Bölüm başlığı",
+    "x": 680,
+    "y": 263,
+    "w": 240,
+    "h": 75
+   }
+  ],
+  "viewport": "1600x1000@1.5"
+ },
+ {
+  "file": "web-program-engineerhub-isleyis.png",
+  "system": "Kurumsal web sitesi (ktpwebsite-ui)",
+  "route": "/program/engineerhub",
+  "title": "EngineerHub — Programın İşleyişi",
+  "what_it_shows": "EngineerHub sayfasında program işleyişini adım adım çizen kaydırma sahnesi.",
+  "data": "yerel ortam; kamuya açık içerik kopyası",
+  "regions": [
+   {
+    "name": "Bölüm başlığı",
+    "x": 256,
+    "y": 114,
+    "w": 1088,
+    "h": 40
+   }
+  ],
+  "viewport": "1600x1000@1.5"
+ },
+ {
+  "file": "web-program-nextlevel.png",
+  "system": "Kurumsal web sitesi (ktpwebsite-ui)",
+  "route": "/program/next-level",
+  "title": "Program sayfası — Next Level",
+  "what_it_shows": "Next Level program sayfasının açılış bölümü.",
+  "data": "yerel ortam; kamuya açık içerik kopyası",
+  "regions": [
+   {
+    "name": "Başlık",
+    "x": 333,
+    "y": 411,
+    "w": 934,
+    "h": 60
+   },
+   {
+    "name": "Kategori şartnamesi butonu",
+    "x": 670,
+    "y": 711,
+    "w": 261,
+    "h": 50
+   }
+  ],
+  "viewport": "1600x1000@1.5"
+ },
+ {
+  "file": "web-program-nextlevel-surec.png",
+  "system": "Kurumsal web sitesi (ktpwebsite-ui)",
+  "route": "/program/next-level",
+  "title": "Next Level — Süreç Akışı",
+  "what_it_shows": "Next Level sayfasında süreç akışını çizen kaydırma sahnesi.",
+  "data": "yerel ortam; kamuya açık içerik kopyası",
+  "regions": [
+   {
+    "name": "Bölüm başlığı",
+    "x": 256,
+    "y": 144,
+    "w": 1088,
+    "h": 40
+   }
+  ],
+  "viewport": "1600x1000@1.5"
+ },
+ {
+  "file": "web-mentor-havuzu.png",
+  "system": "Kurumsal web sitesi (ktpwebsite-ui)",
+  "route": "/program/mentor-pool",
+  "title": "Mentör Havuzu tanıtım sayfası",
+  "what_it_shows": "Kamuya açık sitede Mentör Havuzu programının tanıtım sayfası ve mentörlük başvurusu butonu.",
+  "data": "yerel ortam; kamuya açık içerik kopyası",
+  "regions": [
+   {
+    "name": "Başlık",
+    "x": 224,
+    "y": 365,
+    "w": 1152,
+    "h": 120
+   },
+   {
+    "name": "Başvuru butonu",
+    "x": 681,
+    "y": 725,
+    "w": 239,
+    "h": 48
+   }
+  ],
+  "viewport": "1600x1000@1.5"
+ },
+ {
+  "file": "web-mentor-havuzu-surec.png",
+  "system": "Kurumsal web sitesi (ktpwebsite-ui)",
+  "route": "/program/mentor-pool",
+  "title": "Mentör Havuzu — Mentörlük Süreci",
+  "what_it_shows": "Mentörlük sürecinin adımları: talep oluşturma, ön değerlendirme, mentör eşleştirmesi, görüşme planlama, uzman desteği.",
+  "data": "yerel ortam; kamuya açık içerik kopyası",
+  "regions": [
+   {
+    "name": "Bölüm başlığı",
+    "x": 256,
+    "y": 124,
+    "w": 1088,
+    "h": 40
+   },
+   {
+    "name": "Adım: Talep oluşturma",
+    "x": 87,
+    "y": 629,
+    "w": 160,
+    "h": 81
+   },
+   {
+    "name": "Adım: Mentör eşleştirmesi",
+    "x": 720,
+    "y": 595,
+    "w": 160,
+    "h": 101
+   }
+  ],
+  "viewport": "1600x1000@1.5",
+  "note": "Sol kenarda Duyurular sekmesi görünür (2 örnek duyuru yayında iken çekildi)."
+ },
+ {
+  "file": "mentor-basvuru-formu.png",
+  "system": "Mentörlük (web sitesi)",
+  "route": "/mentorship",
+  "title": "Mentörlük başvuru formu (web sitesi)",
+  "what_it_shows": "Takımların mentör desteği talep ettiği üç adımlı başvuru formu.",
+  "data": "yerel ortam; kamuya açık içerik kopyası",
+  "regions": [
+   {
+    "name": "Başlık",
+    "x": 32,
+    "y": 246,
+    "w": 1536,
+    "h": 48
+   },
+   {
+    "name": "Form alanları",
+    "x": 457,
+    "y": 471,
+    "w": 335,
+    "h": 30
+   },
+   {
+    "name": "İleri butonu",
+    "x": 1073,
+    "y": 680,
+    "w": 87,
+    "h": 46
+   }
+  ],
+  "viewport": "1600x1000@1.5"
+ },
+ {
+  "file": "web-form-teknik-gezi.png",
+  "system": "Kurumsal web sitesi (ktpwebsite-ui)",
+  "route": "/form/6b25302fe5f35fafdd606937",
+  "title": "Dinamik form — Teknik Gezi Başvurusu (web sitesi)",
+  "what_it_shows": "Yönetim panelindeki form oluşturucuda tanımlanan formun sitede adım adım doldurulan görünümü.",
+  "data": "yerel ortam; kamuya açık içerik kopyası",
+  "regions": [
+   {
+    "name": "Başlık",
+    "x": 32,
+    "y": 112,
+    "w": 1536,
+    "h": 48
+   },
+   {
+    "name": "Bölüm adımları",
+    "x": 376,
+    "y": 244,
+    "w": 848,
+    "h": 662
+   },
+   {
+    "name": "Alanlar",
+    "x": 376,
+    "y": 320,
+    "w": 848,
+    "h": 508
+   },
+   {
+    "name": "İleri butonu",
+    "x": 1137,
+    "y": 860,
+    "w": 87,
+    "h": 46
+   }
+  ],
+  "viewport": "1600x1000@1.5"
+ },
+ {
+  "file": "web-ana-sayfa-mobil.png",
+  "system": "Kurumsal web sitesi (ktpwebsite-ui)",
+  "route": "/",
+  "title": "Ana sayfa — mobil görünüm",
+  "what_it_shows": "Ana sayfanın 390 px genişlikte mobil görünümü.",
+  "data": "yerel ortam; kamuya açık içerik kopyası",
+  "viewport": "390x844@3",
+  "regions": []
+ },
+ {
+  "file": "web-form-teknik-gezi-mobil.png",
+  "system": "Kurumsal web sitesi (ktpwebsite-ui)",
+  "route": "/form/6b25302fe5f35fafdd606937",
+  "title": "Dinamik form — mobil görünüm",
+  "what_it_shows": "Teknik Gezi başvuru formunun mobil görünümü.",
+  "data": "yerel ortam; kamuya açık içerik kopyası",
+  "viewport": "390x844@3",
+  "regions": []
+ },
+ {
+  "file": "web-bistlab-basvuru-secimi-mobil.png",
+  "system": "Kurumsal web sitesi (ktpwebsite-ui)",
+  "route": "/program/bistlab/basvuru",
+  "title": "BistLab başvuru seçimi — mobil görünüm",
+  "what_it_shows": "BistLab başvuru seçimi sayfasının mobil görünümü; form adları örnektir.",
+  "data": "yerel ortam; örnek veri",
+  "viewport": "390x844@3",
+  "regions": []
+ },
+ {
+  "file": "web-popup.png",
+  "system": "Kurumsal web sitesi (ktpwebsite-ui)",
+  "route": "/",
+  "title": "Site popup'ı — ilk ziyarette gösterim",
+  "what_it_shows": "Yönetim panelinde zamanlanan popup, sitenin ilk açılışında gösterilir. Popup metni sunum ortamı için yazılmış örnektir; görselsizdir.",
+  "data": "yerel ortam; örnek veri",
+  "regions": [
+   {
+    "name": "Popup penceresi",
+    "x": 581,
+    "y": 404,
+    "w": 438,
+    "h": 192
+   },
+   {
+    "name": "Popup başlığı",
+    "x": 601,
+    "y": 460,
+    "w": 398,
+    "h": 26
+   },
+   {
+    "name": "Popup butonu",
+    "x": 601,
+    "y": 539,
+    "w": 163,
+    "h": 37
+   }
+  ],
+  "viewport": "1600x1000@1.5"
+ },
+ {
+  "file": "web-canli-ana-sayfa.png",
+  "system": "Kurumsal web sitesi (canlı)",
+  "route": "https://kapsul.org.tr/",
+  "title": "Canlı site — ana sayfa (kapsul.org.tr)",
+  "what_it_shows": "Yayındaki kamuya açık sitenin ana sayfası. Yerel yeni sürümle aynı tasarımdır; canlı site eski sürüm değildir.",
+  "data": "canlı site, kamuya açık sayfa",
+  "regions": [
+   {
+    "name": "Üst menü",
+    "x": 0,
+    "y": 0,
+    "w": 1600,
+    "h": 80
+   }
+  ],
+  "viewport": "1600x1000@1.5"
+ },
+ {
+  "file": "ktpadmin-giris.png",
+  "system": "KTP Yönetim Paneli (admin-ui)",
+  "route": "/login",
+  "title": "Yönetim Paneli — giriş ekranı",
+  "what_it_shows": "Yönetici girişi: kurum e-posta uzantısı sabit, yalnızca kullanıcı adı girilir.",
+  "data": "yerel ortam; kişisel veri yok",
+  "regions": [
+   {
+    "name": "Giriş kartı",
+    "x": 544,
+    "y": 199,
+    "w": 512,
+    "h": 558
+   },
+   {
+    "name": "E-posta alanı (sabit kurum uzantısı)",
+    "x": 585,
+    "y": 432,
+    "w": 430,
+    "h": 40
+   },
+   {
+    "name": "Giriş butonu",
+    "x": 585,
+    "y": 632,
+    "w": 430,
+    "h": 40
+   }
+  ],
+  "viewport": "1600x1000@1.5",
+  "note": "Sol altta oturum sahibi olarak sunum için açılmış örnek yönetici hesabı görünür."
+ },
+ {
+  "file": "ktpadmin-gosterge-paneli.png",
+  "system": "KTP Yönetim Paneli (admin-ui)",
+  "route": "/",
+  "title": "Yönetim Paneli — gösterge paneli",
+  "what_it_shows": "Modül bazında kayıt sayıları, bekleyen işler, form yanıtı özeti ve hızlı işlemler. Sayılar örnek veriden gelir.",
+  "data": "yerel ortam; örnek veri",
+  "regions": [
+   {
+    "name": "Sol menü",
+    "x": 0,
+    "y": 0,
+    "w": 264,
+    "h": 1000
+   },
+   {
+    "name": "Bekleyen işler",
+    "x": 301,
+    "y": 93,
+    "w": 1262,
+    "h": 907
+   },
+   {
+    "name": "Genel bakış kartları",
+    "x": 277,
+    "y": 77,
+    "w": 1310,
+    "h": 910
+   },
+   {
+    "name": "Form yanıtları özeti",
+    "x": 301,
+    "y": 93,
+    "w": 1262,
+    "h": 907
+   }
+  ],
+  "viewport": "1600x1000@1.5",
+  "note": "Sol altta oturum sahibi olarak sunum için açılmış örnek yönetici hesabı görünür."
+ },
+ {
+  "file": "ktpadmin-formlar.png",
+  "system": "KTP Yönetim Paneli (admin-ui)",
+  "route": "/forms",
+  "title": "Formlar — liste",
+  "what_it_shows": "Tüm formlar; alan sayısı, yayın durumu, yanıt sayısı ve işlemler. Eklem ve Teknik Gezi formları sistemin kendi tanımlarıdır; BistLab formları örnektir.",
+  "data": "yerel ortam; örnek veri",
+  "regions": [
+   {
+    "name": "Özet kartları",
+    "x": 301,
+    "y": 93,
+    "w": 1262,
+    "h": 587
+   },
+   {
+    "name": "Form tablosu",
+    "x": 302,
+    "y": 236,
+    "w": 1260,
+    "h": 443
+   },
+   {
+    "name": "Yeni Form",
+    "x": 1445,
+    "y": 187,
+    "w": 118,
+    "h": 32
+   }
+  ],
+  "viewport": "1600x1000@1.5",
+  "note": "Sol altta oturum sahibi olarak sunum için açılmış örnek yönetici hesabı görünür."
+ },
+ {
+  "file": "ktpadmin-form-olusturucu.png",
+  "system": "KTP Yönetim Paneli (admin-ui)",
+  "route": "/forms (Düzenle)",
+  "title": "Form oluşturucu — Teknik Gezi Başvurusu",
+  "what_it_shows": "Form başlığı, açıklama, yayın anahtarı ve bölüm adımları. Alanlar bölümlere ayrılır; bölümler sürüklenerek sıralanır.",
+  "data": "yerel ortam; örnek veri",
+  "regions": [
+   {
+    "name": "Araç çubuğu (Ayarlar, Önizleme, Kaydet)",
+    "x": 1190,
+    "y": 96,
+    "w": 373,
+    "h": 32
+   },
+   {
+    "name": "Form başlığı kartı",
+    "x": 277,
+    "y": 77,
+    "w": 1310,
+    "h": 910
+   },
+   {
+    "name": "Yayın anahtarı",
+    "x": 441,
+    "y": 533,
+    "w": 982,
+    "h": 45
+   },
+   {
+    "name": "Bölüm adımları",
+    "x": 420,
+    "y": 663,
+    "w": 1024,
+    "h": 94
+   },
+   {
+    "name": "İlk alan kartı",
+    "x": 437,
+    "y": 827,
+    "w": 774,
+    "h": 40
+   }
+  ],
+  "viewport": "1600x1000@1.5",
+  "note": "Sol altta oturum sahibi olarak sunum için açılmış örnek yönetici hesabı görünür."
+ },
+ {
+  "file": "ktpadmin-form-olusturucu-alanlar.png",
+  "system": "KTP Yönetim Paneli (admin-ui)",
+  "route": "/forms (Düzenle)",
+  "title": "Form oluşturucu — alan kartları",
+  "what_it_shows": "Başlık kartı daraltılmış halde alan kartları: soru metni, alan türü, seçenekler ve zorunluluk ayarı.",
+  "data": "yerel ortam; örnek veri",
+  "regions": [
+   {
+    "name": "Bölüm adımları",
+    "x": 420,
+    "y": 426,
+    "w": 1024,
+    "h": 94
+   },
+   {
+    "name": "Alan kartı: Kurum türü",
+    "x": 437,
+    "y": 590,
+    "w": 774,
+    "h": 40
+   },
+   {
+    "name": "Alan türü seçici",
+    "x": 1227,
+    "y": 590,
+    "w": 200,
+    "h": 40
+   }
+  ],
+  "viewport": "1600x1000@1.5",
+  "note": "Sol altta oturum sahibi olarak sunum için açılmış örnek yönetici hesabı görünür."
+ },
+ {
+  "file": "ktpadmin-form-olusturucu-alan-turleri.png",
+  "system": "KTP Yönetim Paneli (admin-ui)",
+  "route": "/forms (Düzenle)",
+  "title": "Form oluşturucu — alan türleri",
+  "what_it_shows": "Alan türü listesi açık: kısa/uzun metin, seçimler, e-posta, telefon, tarih, dosya, onay, T.C. kimlik, tekrarlı grup vb.",
+  "data": "yerel ortam; örnek veri",
+  "regions": [
+   {
+    "name": "Alan türü listesi",
+    "x": 1227,
+    "y": 634,
+    "w": 200,
+    "h": 264
+   },
+   {
+    "name": "Alan kartı: Kurum türü",
+    "x": 437,
+    "y": 590,
+    "w": 774,
+    "h": 40
+   }
+  ],
+  "viewport": "1600x1000@1.5",
+  "note": "Sol altta oturum sahibi olarak sunum için açılmış örnek yönetici hesabı görünür."
+ },
+ {
+  "file": "ktpadmin-form-ayarlar.png",
+  "system": "KTP Yönetim Paneli (admin-ui)",
+  "route": "/forms (Düzenle → Ayarlar)",
+  "title": "Form oluşturucu — form ayarları",
+  "what_it_shows": "Form düzeyindeki ayarlar (yanıt sınırı, tarih aralığı, kişi başı tek yanıt, bildirimler vb.).",
+  "data": "yerel ortam; örnek veri",
+  "regions": [
+   {
+    "name": "Ayarlar paneli",
+    "x": 1140,
+    "y": 0,
+    "w": 460,
+    "h": 1000
+   },
+   {
+    "name": "Yanıt kabulü ve Google ile giriş",
+    "x": 1164,
+    "y": 81,
+    "w": 412,
+    "h": 338
+   },
+   {
+    "name": "Bildirim ve sonrası",
+    "x": 1164,
+    "y": 624,
+    "w": 412,
+    "h": 62
+   }
+  ],
+  "viewport": "1600x1000@1.5",
+  "note": "Sol altta oturum sahibi olarak sunum için açılmış örnek yönetici hesabı görünür."
+ },
+ {
+  "file": "ktpadmin-form-yanitlari.png",
+  "system": "KTP Yönetim Paneli (admin-ui)",
+  "route": "/programs/bistlab",
+  "title": "BistLab — başvuru formları ve yanıt tablosu",
+  "what_it_shows": "Program sayfasında birden fazla başvuru formu, 14 günlük yanıt eğrisi, durum sekmeleri ve yanıt tablosu. Tüm satırlar örnek kayıttır.",
+  "data": "yerel ortam; örnek veri",
+  "regions": [
+   {
+    "name": "Program başvuru formları",
+    "x": 301,
+    "y": 93,
+    "w": 1262,
+    "h": 907
+   },
+   {
+    "name": "Buton ayarları / formu düzenle",
+    "x": 301,
+    "y": 259,
+    "w": 1262,
+    "h": 32
+   },
+   {
+    "name": "Yanıt eğrisi (son 14 gün)",
+    "x": 301,
+    "y": 357,
+    "w": 1262,
+    "h": 61
+   },
+   {
+    "name": "Durum sekmeleri",
+    "x": 301,
+    "y": 430,
+    "w": 1262,
+    "h": 40
+   },
+   {
+    "name": "Yanıt tablosu",
+    "x": 302,
+    "y": 531,
+    "w": 1260,
+    "h": 469
+   }
+  ],
+  "viewport": "1600x1000@1.5",
+  "note": "Sol altta oturum sahibi olarak sunum için açılmış örnek yönetici hesabı görünür."
+ },
+ {
+  "file": "ktpadmin-teknik-gezi.png",
+  "system": "KTP Yönetim Paneli (admin-ui)",
+  "route": "/technical-visit",
+  "title": "Teknik Gezi başvuruları",
+  "what_it_shows": "Form modülünden beslenen Teknik Gezi başvuru kartları: kurum, tarih, katılımcı sayısı, durum ve personel ataması. Kayıtlar örnektir.",
+  "data": "yerel ortam; örnek veri",
+  "regions": [
+   {
+    "name": "Durum sayaçları",
+    "x": 301,
+    "y": 93,
+    "w": 1262,
+    "h": 673
+   },
+   {
+    "name": "Başvuru kartları",
+    "x": 301,
+    "y": 93,
+    "w": 1262,
+    "h": 673
+   },
+   {
+    "name": "Başvuru formunu düzenle",
+    "x": 1339,
+    "y": 93,
+    "w": 224,
+    "h": 32
+   }
+  ],
+  "viewport": "1600x1000@1.5",
+  "note": "Sol altta oturum sahibi olarak sunum için açılmış örnek yönetici hesabı görünür."
+ },
+ {
+  "file": "ktpadmin-basvuru-ayarlari.png",
+  "system": "KTP Yönetim Paneli (admin-ui)",
+  "route": "/application-settings",
+  "title": "Başvuru Ayarları",
+  "what_it_shows": "Tüm programların başvurularının tek ekrandan açılıp kapatıldığı özet.",
+  "data": "yerel ortam; örnek veri",
+  "regions": [
+   {
+    "name": "Sayfa başlığı",
+    "x": 357,
+    "y": 95,
+    "w": 352,
+    "h": 40
+   },
+   {
+    "name": "Teknik Gezi satırı",
+    "x": 378,
+    "y": 264,
+    "w": 432,
+    "h": 44
+   },
+   {
+    "name": "BistLab satırları (iki form)",
+    "x": 378,
+    "y": 354,
+    "w": 432,
+    "h": 44
+   },
+   {
+    "name": "Aç/kapat anahtarı",
+    "x": 912,
+    "y": 185,
+    "w": 44,
+    "h": 22
+   }
+  ],
+  "viewport": "1600x1000@1.5",
+  "note": "Sol altta oturum sahibi olarak sunum için açılmış örnek yönetici hesabı görünür."
+ },
+ {
+  "file": "ktpadmin-etkinlikler.png",
+  "system": "KTP Yönetim Paneli (admin-ui)",
+  "route": "/events",
+  "title": "Etkinlikler yönetimi",
+  "what_it_shows": "Etkinlik kayıtları: TR/EN içerik, yayın durumu, Google Takvim bağlantısı. Etkinlik adları örnek olarak elle girilmiştir (kamuya açık program adları); yerel ortamda görsel yüklenemediği için küçük resimler boştur.",
+  "data": "yerel ortam; örnek veri",
+  "regions": [
+   {
+    "name": "Dil ve görünüm seçimi",
+    "x": 301,
+    "y": 93,
+    "w": 488,
+    "h": 74
+   },
+   {
+    "name": "Etkinlik listesi",
+    "x": 302,
+    "y": 184,
+    "w": 1260,
+    "h": 539
+   },
+   {
+    "name": "Google Takvim / Yeni Etkinlik",
+    "x": 1235,
+    "y": 114,
+    "w": 328,
+    "h": 32
+   }
+  ],
+  "viewport": "1600x1000@1.5",
+  "note": "Sol altta oturum sahibi olarak sunum için açılmış örnek yönetici hesabı görünür."
+ },
+ {
+  "file": "ktpadmin-popuplar.png",
+  "system": "KTP Yönetim Paneli (admin-ui)",
+  "route": "/popups",
+  "title": "Popup'lar yönetimi",
+  "what_it_shows": "Sitede ilk ziyarette gösterilen zamanlanmış popup kayıtları: başlangıç-bitiş tarihi, sıra ve yayın durumu. Kayıtlar örnektir.",
+  "data": "yerel ortam; örnek veri",
+  "regions": [
+   {
+    "name": "Popup listesi",
+    "x": 302,
+    "y": 184,
+    "w": 1260,
+    "h": 308
+   },
+   {
+    "name": "Yeni Popup",
+    "x": 1437,
+    "y": 114,
+    "w": 126,
+    "h": 32
+   }
+  ],
+  "viewport": "1600x1000@1.5",
+  "note": "Sol altta oturum sahibi olarak sunum için açılmış örnek yönetici hesabı görünür."
+ },
+ {
+  "file": "ktpadmin-duyurular.png",
+  "system": "KTP Yönetim Paneli (admin-ui)",
+  "route": "/announcements",
+  "title": "Duyurular yönetimi",
+  "what_it_shows": "Site duyuruları. Kayıtlar örnektir.",
+  "data": "yerel ortam; örnek veri",
+  "regions": [
+   {
+    "name": "Duyuru listesi",
+    "x": 302,
+    "y": 184,
+    "w": 1260,
+    "h": 308
+   },
+   {
+    "name": "Yeni Duyuru",
+    "x": 1431,
+    "y": 114,
+    "w": 132,
+    "h": 32
+   }
+  ],
+  "viewport": "1600x1000@1.5",
+  "note": "Sol altta oturum sahibi olarak sunum için açılmış örnek yönetici hesabı görünür."
+ },
+ {
+  "file": "ktpadmin-yetki-matrisi.png",
+  "system": "KTP Yönetim Paneli (admin-ui)",
+  "route": "/access-matrix",
+  "title": "Yetki Matrisi",
+  "what_it_shows": "Yönetici × modül matrisi: her modül için Görüntüle / Oluştur / Güncelle / Sil yetkileri. Yöneticiler örnek hesaplardır.",
+  "data": "yerel ortam; örnek veri",
+  "regions": [
+   {
+    "name": "Yetki türü göstergesi",
+    "x": 301,
+    "y": 149,
+    "w": 1262,
+    "h": 16
+   },
+   {
+    "name": "Modül başlıkları",
+    "x": 302,
+    "y": 178,
+    "w": 1298,
+    "h": 69
+   },
+   {
+    "name": "Yönetici satırları",
+    "x": 302,
+    "y": 247,
+    "w": 1298,
+    "h": 403
+   },
+   {
+    "name": "Karşılaştır",
+    "x": 1181,
+    "y": 97,
+    "w": 118,
+    "h": 32
+   }
+  ],
+  "viewport": "1600x1000@1.5",
+  "note": "Sol altta oturum sahibi olarak sunum için açılmış örnek yönetici hesabı görünür."
+ },
+ {
+  "file": "ktpadmin-kullanicilar.png",
+  "system": "KTP Yönetim Paneli (admin-ui)",
+  "route": "/users",
+  "title": "Kullanıcı Yönetimi",
+  "what_it_shows": "Yönetici ve mentör hesapları, onay bekleyenler ve durumları. Hesaplar örnektir.",
+  "data": "yerel ortam; örnek veri",
+  "regions": [
+   {
+    "name": "Sekmeler (Yöneticiler / Mentörler / Onay Bekleyen)",
+    "x": 301,
+    "y": 143,
+    "w": 1262,
+    "h": 46
+   },
+   {
+    "name": "Kullanıcı listesi",
+    "x": 302,
+    "y": 206,
+    "w": 1260,
+    "h": 552
+   },
+   {
+    "name": "Yönetici Ekle",
+    "x": 1427,
+    "y": 94,
+    "w": 136,
+    "h": 32
+   }
+  ],
+  "viewport": "1600x1000@1.5",
+  "note": "Sol altta oturum sahibi olarak sunum için açılmış örnek yönetici hesabı görünür."
+ },
+ {
+  "file": "mentor-yonetim-mentorler.png",
+  "system": "Mentörlük (Yönetim Paneli modülü)",
+  "route": "/mentors",
+  "title": "Mentörlük — mentör listesi (Yönetim Paneli)",
+  "what_it_shows": "Mentörler, danışmanlık kategorileri, atanan ve tamamlanan başvuru sayıları. Kayıtlar örnektir.",
+  "data": "yerel ortam; örnek veri",
+  "regions": [
+   {
+    "name": "Özet kartları",
+    "x": 301,
+    "y": 93,
+    "w": 1262,
+    "h": 402
+   },
+   {
+    "name": "Mentör tablosu",
+    "x": 302,
+    "y": 234,
+    "w": 1260,
+    "h": 260
+   },
+   {
+    "name": "Görünüm seçimi",
+    "x": 536,
+    "y": 186,
+    "w": 144,
+    "h": 28
+   }
+  ],
+  "viewport": "1600x1000@1.5",
+  "note": "Sol altta oturum sahibi olarak sunum için açılmış örnek yönetici hesabı görünür."
+ },
+ {
+  "file": "mentor-yonetim-takim-basvurulari.png",
+  "system": "Mentörlük (Yönetim Paneli modülü)",
+  "route": "/applications",
+  "title": "Mentörlük — takım başvuruları (Yönetim Paneli)",
+  "what_it_shows": "Takım başvurularının akışı: onay bekliyor → mentör atanacak → mentör kabulü bekliyor; reddedilenler ayrı görünür. Kayıtlar örnektir.",
+  "data": "yerel ortam; örnek veri",
+  "regions": [
+   {
+    "name": "Başvuru tablosu",
+    "x": 302,
+    "y": 144,
+    "w": 1260,
+    "h": 577
+   },
+   {
+    "name": "Durum sütunu",
+    "x": 842,
+    "y": 144,
+    "w": 180,
+    "h": 55
+   },
+   {
+    "name": "Atanan mentör sütunu",
+    "x": 1022,
+    "y": 144,
+    "w": 270,
+    "h": 55
+   }
+  ],
+  "viewport": "1600x1000@1.5",
+  "note": "Sol altta oturum sahibi olarak sunum için açılmış örnek yönetici hesabı görünür."
+ }
+]

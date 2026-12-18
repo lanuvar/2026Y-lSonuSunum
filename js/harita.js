@@ -70,7 +70,7 @@
           { x: 1220, yon: 'ust', ad: 'Tarım İdeathonu Sitesi', ozet: 'Sıfırdan kuruldu; kendi alt alan adında.', durum: 'yayinda' },
           { x: 1390, yon: 'alt', ad: 'Mentör Platformu', ozet: 'Başvuru, mentör atama, çevrim içi görüşme.',       durum: 'yayinda' },
           { x: 1560, yon: 'ust', ad: 'KTP Yönetim Paneli', ozet: 'Formlar ve başvurular panelden yönetiliyor.',     durum: 'yayinda' },
-          { x: 1730, yon: 'alt', ad: 'Yeni Kurumsal Web Sitesi', ozet: 'Ortak servis üzerine kuruldu.', durum: 'test', not: 'test' }
+          { x: 1730, yon: 'alt', ad: 'Yeni Kurumsal Web Sitesi', ozet: 'Ortak servis üzerine kuruldu; yayında.', durum: 'yayinda' }
         ] },
       { kod: 'E', ad: 'Ortak katman', y: 860, yeni: true,
         d25: [],

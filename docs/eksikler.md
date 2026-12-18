@@ -18,6 +18,7 @@ Bu sistemlerin kaynak kodu bu bilgisayarda yok; canlı sistemlere girmedim. Ekra
 | Kapsül Kimlik | Birim ağacı, izin matrisi | 27 · Kapsül Kimlik | Şema |
 | Kapsül Portal | Ana sayfa ve asistan penceresi | 23 · Hat E | Tek cümle |
 | Geçiş Takip, İSG Risk Analizi, Personel Yönetim, Fazla Mesai | Birer genel görünüm | 13 · Hat C | Tek cümle |
+| Mentör Platformu (mentörün kendi ekranları) | Başvurularım, kabul/ret, görüşme planlama | 22 · Mentör | Arayüz kodu bu bilgisayarda yok; sahnede web sitesindeki başvuru formu ve Yönetim Paneli'nin mentörlük bölümü kullanıldı |
 | Tarım İdeathonu ve Su Hackathonu siteleri | Ana sayfa | 20 · Kurumsal web | Metin |
 | Eski Takım Yönetim Sistemi | Herhangi bir ekran (eski–yeni karşılaştırması için) | 6 · Terminal: neden baştan kuruldu | Tablo |
 | Terminal eski sistem arşivi | Arşiv ekranı (yerelde eski veritabanı bağlanmadan açılmıyor) | 26 · Dokümantasyon | Metin |
@@ -32,6 +33,8 @@ Kişi, takım adı, e-posta, telefon, plaka ve T.C. kimlik numarası görünen g
 - Görüntülerdeki sayılar (takım sayısı, tutarlar, yanıt sayıları) **gerçek değil**. Sunum metninde bu sayılara atıf yapılmadı.
 - Terminal raporlarındaki "ortalama gün" değerleri örnek veri aynı gün üretildiği için 0 görünüyor; kamera bu bölgelere yaklaşmıyor.
 - Terminal görüntülerinde sağ üstte yerel test hesabının e-postası (`sunum.admin@…`) küçük olarak görünüyor; gerçek bir kişiye ait değil.
+- Yönetim Paneli görüntülerinde sol altta yerel örnek hesabın adı ("Sunum Yönetici") görünüyor; gerçek bir kişi değil. Kullanıcı listesi ve yetki matrisi görüntüleri (örnek hesaplar kurum alan adıyla göründüğü için) sunumda kullanılmadı.
+- Kurumsal sitenin canlı ana sayfası yalnızca karşılaştırma için bir kez, giriş yapmadan açıldı (`web-canli-ana-sayfa.png`); sunumda kullanılmadı.
 - Satın Alma'nın "önceki tasarım" görüntüleri (`satinalma-eski-*.png`) klasörde duruyor ama sunumda kullanılmadı: iki kopyanın hangisinin daha eski olduğu koddan kesinleşmiyor.
 - Canlı sistemlerden gerçek veriyle, anonimleştirilmiş görüntü alınırsa aynı dosya adıyla `assets/screenshots/` klasörüne konması yeterli (1600×1000 oranında, 16:10).
 
@@ -53,7 +56,7 @@ Kişi, takım adı, e-posta, telefon, plaka ve T.C. kimlik numarası görünen g
 1. **Dört sistemin kuruluş yılı.** Engineer Hub, NextLevel Talep, İSG Risk Analizi ve Mesai Takip 2025 sunumunda yok; raporda 2026'da kuruldukları da yazmıyor. Haritada "kuruluş yılı doğrulanacak" olarak gri-mavi duruyorlar ve "2026'da kurulan 12 sistem" sayısına dahil değiller. Yanıtınıza göre `js/harita.js` içinde `koken: 'belirsiz'` satırları silinir ya da duraklar 2025 tarafına taşınır.
 2. **İsim eşleştirmeleri.** "Personel Yönetim Portalı" (2026) = "Personel Bilgi Sistemi" (2025); "Eklem Topluluk Destek Portalı" (2026) = "Topluluk Etkinlik Talep Portalı" (2025) kabul edildi.
 3. **2026 kaydı olmayan dört sistem.** MT Doküman Gönderim, Takım Randevu Mail, Takım Değerlendirme ve Mail, Mesai Giriş–Çıkış (Kiosk) için raporda kayıt yok; haritada soluk gösteriliyorlar. Kullanımdan kalktılarsa bunu söylemek daha doğru olur.
-4. **Yeni kurumsal web sitesinin durumu.** Haritada "test" olarak işaretli. Canlıya alındıysa `js/harita.js` içinde `durum: 'yayinda'` yapılmalı.
+4. **Yeni kurumsal web sitesinin durumu.** 18 Aralık'ta kamuya açık ana sayfa (yalnızca okuma) yerel yeni sürümle karşılaştırıldı; tasarım aynı. Haritada bu yüzden "yayında" olarak işaretlendi. Yayına alınma tarihi raporda yazmıyor; eski sitenin görüntüsü olmadığı için eski–yeni karşılaştırması sunumda yok.
 5. **Asistanın yanıt süresi (30 sn → 5–8 sn).** Raporda ortalama olarak geçiyor; ölçüm yöntemi yazmıyor. Sunumda "ortalama" sözüyle verildi.
 6. **Engineer Hub'daki "%50–80 hızlanma".** Raporda geçiyor ama ölçüme dayanmadığı için sunuma alınmadı.
 7. **Geçiş Takip Portalı.** "Gerçek veriyle deneme bekliyor" ifadesi Kasım raporundaki cümleye dayanıyor; cümlenin öznesi açık değil.
