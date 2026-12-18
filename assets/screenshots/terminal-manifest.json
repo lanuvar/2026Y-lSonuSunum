@@ -1,0 +1,1252 @@
+[
+  {
+    "file": "terminal-giris.png",
+    "route": "/login",
+    "role": "anonim",
+    "title": "Giriş ekranı",
+    "what_it_shows": "Terminal Yönetim Sistemi giriş formu; e-posta ve şifre ile oturum açılır.",
+    "data": "yerel ortam, örnek (seed) veri",
+    "viewport": "1600x1000@1.5x",
+    "regions": [
+      {
+        "name": "Giriş kartı",
+        "x": 954,
+        "y": 209,
+        "w": 492,
+        "h": 582
+      },
+      {
+        "name": "Giriş formu",
+        "x": 991,
+        "y": 316,
+        "w": 418,
+        "h": 438
+      },
+      {
+        "name": "Giriş düğmesi",
+        "x": 991,
+        "y": 668,
+        "w": 418,
+        "h": 46
+      },
+      {
+        "name": "Tanıtım alanı",
+        "x": 51,
+        "y": 817,
+        "w": 698,
+        "h": 101
+      }
+    ]
+  },
+  {
+    "file": "terminal-genel-bakis-malzeme.png",
+    "route": "/panel?alan=malzeme",
+    "role": "süper yönetici",
+    "title": "Genel bakış — Malzeme süreci",
+    "what_it_shows": "Yönetici açılış panelinin malzeme süreci sekmesi: ürünlerin MT listesi, atölye ve satın alma aşamalarına dağılımı ile liste ve teslim sayıları.",
+    "data": "yerel ortam, örnek (seed) veri",
+    "viewport": "1600x1000@1.5x",
+    "regions": [
+      {
+        "name": "Üst menü",
+        "x": 536,
+        "y": 16,
+        "w": 528,
+        "h": 52
+      },
+      {
+        "name": "Genel bakış sekmeleri",
+        "x": 30,
+        "y": 82,
+        "w": 721,
+        "h": 44
+      },
+      {
+        "name": "Ürün durumu kartları",
+        "x": 30,
+        "y": 275,
+        "w": 1540,
+        "h": 117
+      },
+      {
+        "name": "Liste analizi kartları",
+        "x": 30,
+        "y": 462,
+        "w": 1540,
+        "h": 122
+      },
+      {
+        "name": "Performans kartları",
+        "x": 30,
+        "y": 654,
+        "w": 1540,
+        "h": 144
+      }
+    ]
+  },
+  {
+    "file": "terminal-genel-bakis-talepler.png",
+    "route": "/panel?alan=talepler",
+    "role": "süper yönetici",
+    "title": "Genel bakış — Talepler ve maliyet",
+    "what_it_shows": "Sezonun talep sayıları, karar bekleyen/onaylanan/teslim edilen kalemler, talep türü dağılımı ve kalem durumları.",
+    "data": "yerel ortam, örnek (seed) veri",
+    "viewport": "1600x1000@1.5x",
+    "regions": [
+      {
+        "name": "Sezon manşeti kartları",
+        "x": 30,
+        "y": 263,
+        "w": 1540,
+        "h": 150
+      },
+      {
+        "name": "Öne çıkanlar",
+        "x": 30,
+        "y": 437,
+        "w": 1540,
+        "h": 126
+      },
+      {
+        "name": "Talep türü dağılımı",
+        "x": 30,
+        "y": 587,
+        "w": 367,
+        "h": 381
+      },
+      {
+        "name": "Kalem durumları",
+        "x": 421,
+        "y": 587,
+        "w": 367,
+        "h": 381
+      }
+    ],
+    "notes": "Tutarlar ve yüzdeler seed verisinden türemiştir; gerçek rakam değildir."
+  },
+  {
+    "file": "terminal-genel-bakis-takimlar.png",
+    "route": "/panel?alan=takimlar",
+    "role": "süper yönetici",
+    "title": "Genel bakış — Takımlar",
+    "what_it_shows": "Yönetici açılış panelinin takımlar sekmesi: takım, üye ve kurum sayıları, profilini tamamlayan üyeler, eğitim seviyesi dağılımı.",
+    "data": "yerel ortam, örnek (seed) veri",
+    "viewport": "1600x1000@1.5x",
+    "regions": [
+      {
+        "name": "Üst menü",
+        "x": 536,
+        "y": 16,
+        "w": 528,
+        "h": 52
+      },
+      {
+        "name": "Sezon manşeti kartları",
+        "x": 30,
+        "y": 263,
+        "w": 1540,
+        "h": 156
+      },
+      {
+        "name": "Öne çıkanlar",
+        "x": 30,
+        "y": 443,
+        "w": 1540,
+        "h": 107
+      },
+      {
+        "name": "En aktif takımlar",
+        "x": 812,
+        "y": 574,
+        "w": 367,
+        "h": 382
+      }
+    ]
+  },
+  {
+    "file": "terminal-takimlar.png",
+    "route": "/panel/teams",
+    "role": "süper yönetici",
+    "title": "Takımlar listesi",
+    "what_it_shows": "Sezondaki bütün takımlar: takım kodu, kaptan, ilçe, seviye, üye sayısı; başvuran/başvurmayan süzgeci ve Excel dışa aktarma.",
+    "data": "yerel ortam, örnek (seed) veri",
+    "viewport": "1600x1000@1.5x",
+    "regions": [
+      {
+        "name": "Üst menü",
+        "x": 536,
+        "y": 16,
+        "w": 528,
+        "h": 52
+      },
+      {
+        "name": "Başvuru süzgeci",
+        "x": 22,
+        "y": 147,
+        "w": 375,
+        "h": 40
+      },
+      {
+        "name": "Takım adı sütunu",
+        "x": 195,
+        "y": 220,
+        "w": 256,
+        "h": 780
+      },
+      {
+        "name": "Kaptan sütunu",
+        "x": 579,
+        "y": 220,
+        "w": 116,
+        "h": 745
+      },
+      {
+        "name": "Üye sayısı sütunu",
+        "x": 1313,
+        "y": 222,
+        "w": 60,
+        "h": 743
+      }
+    ]
+  },
+  {
+    "file": "terminal-takim-detay.png",
+    "route": "/panel/teams/:teamId",
+    "role": "süper yönetici",
+    "title": "Takım detayı",
+    "what_it_shows": "Bir takımın künyesi (kod, ilçe, seviye, kuruluş) ve üyeleri; talepler, başvurular ve davetler sekmeleri.",
+    "data": "yerel ortam, örnek (seed) veri",
+    "viewport": "1600x1000@1.5x",
+    "regions": [
+      {
+        "name": "Takım künyesi",
+        "x": 23,
+        "y": 295,
+        "w": 511,
+        "h": 212
+      },
+      {
+        "name": "Takım eylemleri",
+        "x": 974,
+        "y": 120,
+        "w": 590,
+        "h": 32
+      },
+      {
+        "name": "Sekmeler",
+        "x": 548,
+        "y": 111,
+        "w": 346,
+        "h": 34
+      },
+      {
+        "name": "Üye listesi",
+        "x": 553,
+        "y": 176,
+        "w": 1017,
+        "h": 610
+      }
+    ]
+  },
+  {
+    "file": "terminal-basvurular.png",
+    "route": "/panel/applications",
+    "role": "süper yönetici",
+    "title": "Başvurular listesi",
+    "what_it_shows": "Yarışma başvuruları: durum süzgeçleri (ön inceleme, değerlendirme, onay, ret), onay durumu ve devam durumu sütunları.",
+    "data": "yerel ortam, örnek (seed) veri",
+    "viewport": "1600x1000@1.5x",
+    "regions": [
+      {
+        "name": "Durum süzgeçleri",
+        "x": 22,
+        "y": 147,
+        "w": 1223,
+        "h": 40
+      },
+      {
+        "name": "Onay durumu sütunu",
+        "x": 1147,
+        "y": 220,
+        "w": 150,
+        "h": 752
+      },
+      {
+        "name": "Devam durumu sütunu",
+        "x": 1309,
+        "y": 214,
+        "w": 128,
+        "h": 758
+      },
+      {
+        "name": "Yarışma sütunu",
+        "x": 581,
+        "y": 220,
+        "w": 176,
+        "h": 760
+      }
+    ]
+  },
+  {
+    "file": "terminal-basvuru-detay.png",
+    "route": "/panel/applications/:id",
+    "role": "süper yönetici",
+    "title": "Başvuru detayı",
+    "what_it_shows": "Tek bir başvurunun ön başvuru aşamaları ve sonuçları, durum geçmişi, proje açıklaması ve yarışma aşaması cevabı/sonucu.",
+    "data": "yerel ortam, örnek (seed) veri",
+    "viewport": "1600x1000@1.5x",
+    "regions": [
+      {
+        "name": "Ön başvuru aşamaları ve sonuçları",
+        "x": 631,
+        "y": 169,
+        "w": 924,
+        "h": 191
+      },
+      {
+        "name": "Durum geçmişi",
+        "x": 575,
+        "y": 460,
+        "w": 317,
+        "h": 120
+      },
+      {
+        "name": "Aşama cevabı ve sonucu",
+        "x": 554,
+        "y": 683,
+        "w": 1020,
+        "h": 51
+      },
+      {
+        "name": "Takım kartı",
+        "x": 23,
+        "y": 107,
+        "w": 510,
+        "h": 414
+      }
+    ]
+  },
+  {
+    "file": "terminal-on-basvurular.png",
+    "route": "/panel/pre-applications",
+    "role": "süper yönetici",
+    "title": "Ön başvurular",
+    "what_it_shows": "Ön başvuru aşamalarının tanımı, puan aralıkları ve her takımın aşama puanları ile sonucu.",
+    "data": "yerel ortam, örnek (seed) veri",
+    "viewport": "1600x1000@1.5x",
+    "regions": [
+      {
+        "name": "Aşama tanımları ve puan aralıkları",
+        "x": 22,
+        "y": 163,
+        "w": 1556,
+        "h": 435
+      },
+      {
+        "name": "Durum süzgeçleri",
+        "x": 22,
+        "y": 614,
+        "w": 739,
+        "h": 40
+      },
+      {
+        "name": "Aşama puanları",
+        "x": 905,
+        "y": 705,
+        "w": 564,
+        "h": 289
+      },
+      {
+        "name": "Ön başvuru durumu sütunu",
+        "x": 717,
+        "y": 704,
+        "w": 176,
+        "h": 290
+      }
+    ]
+  },
+  {
+    "file": "terminal-urun-talepleri.png",
+    "route": "/panel/requests/product",
+    "role": "süper yönetici",
+    "title": "Ürün talepleri (yönetici)",
+    "what_it_shows": "Takımlardan gelen ürün talepleri; her talebin kalem durumları, tarihleri ve yönetici mesajı.",
+    "data": "yerel ortam, örnek (seed) veri",
+    "viewport": "1600x1000@1.5x",
+    "regions": [
+      {
+        "name": "Üst menü",
+        "x": 536,
+        "y": 16,
+        "w": 528,
+        "h": 52
+      },
+      {
+        "name": "Durum sütunu",
+        "x": 756,
+        "y": 226,
+        "w": 233,
+        "h": 748
+      },
+      {
+        "name": "Takım sütunu",
+        "x": 227,
+        "y": 226,
+        "w": 272,
+        "h": 757
+      },
+      {
+        "name": "Üst eylemler",
+        "x": 1070,
+        "y": 82,
+        "w": 508,
+        "h": 40
+      }
+    ]
+  },
+  {
+    "file": "terminal-talep-karar.png",
+    "route": "/panel/requests/:id",
+    "role": "süper yönetici",
+    "title": "Talep onay / karar ekranı",
+    "what_it_shows": "Bir ürün talebinin kalemleri tek tek karara bağlanır: ürün bilgisi, takıma mesaj, personel notu ve durum değiştirme düğmeleri.",
+    "data": "yerel ortam, örnek (seed) veri",
+    "viewport": "1600x1000@1.5x",
+    "regions": [
+      {
+        "name": "Birinci kalem",
+        "x": 39,
+        "y": 245,
+        "w": 1522,
+        "h": 384
+      },
+      {
+        "name": "Karar alanı",
+        "x": 31,
+        "y": 431,
+        "w": 1538,
+        "h": 211
+      },
+      {
+        "name": "Kalem durumu",
+        "x": 1419,
+        "y": 245,
+        "w": 142,
+        "h": 24
+      },
+      {
+        "name": "Karar düğmeleri",
+        "x": 986,
+        "y": 589,
+        "w": 570,
+        "h": 40
+      }
+    ]
+  },
+  {
+    "file": "terminal-talep-edilen-urunler.png",
+    "route": "/panel/requests/product/items",
+    "role": "süper yönetici",
+    "title": "Talep edilen ürünler — listeye alma",
+    "what_it_shows": "Onaylanmış ürün kalemleri tek tabloda; seçilen kalemlerden yeni malzeme listesi oluşturulur ya da mevcut listeye eklenir.",
+    "data": "yerel ortam, örnek (seed) veri",
+    "viewport": "1600x1000@1.5x",
+    "regions": [
+      {
+        "name": "Liste oluşturma eylemleri",
+        "x": 1279,
+        "y": 147,
+        "w": 299,
+        "h": 40
+      },
+      {
+        "name": "Onay durumu sütunu",
+        "x": 1289,
+        "y": 218,
+        "w": 176,
+        "h": 772
+      },
+      {
+        "name": "Listede sütunu",
+        "x": 1473,
+        "y": 219,
+        "w": 96,
+        "h": 763
+      },
+      {
+        "name": "Özet",
+        "x": 22,
+        "y": 156,
+        "w": 256,
+        "h": 21
+      }
+    ]
+  },
+  {
+    "file": "terminal-mt-listeler.png",
+    "route": "/panel/material-lists",
+    "role": "süper yönetici",
+    "title": "MT listeler",
+    "what_it_shows": "Milli Teknoloji ofisinin malzeme listeleri; her listenin bulunduğu aşama (MT, atölye, satın alma) ve kalemlerin ofislere dağılımı.",
+    "data": "yerel ortam, örnek (seed) veri",
+    "viewport": "1600x1000@1.5x",
+    "regions": [
+      {
+        "name": "Üst menü",
+        "x": 536,
+        "y": 16,
+        "w": 528,
+        "h": 52
+      },
+      {
+        "name": "Aşama sütunu",
+        "x": 680,
+        "y": 256,
+        "w": 176,
+        "h": 379
+      },
+      {
+        "name": "Kalem dağılımı sütunu",
+        "x": 868,
+        "y": 256,
+        "w": 325,
+        "h": 362
+      },
+      {
+        "name": "Görünüm sekmeleri",
+        "x": 22,
+        "y": 147,
+        "w": 273,
+        "h": 44
+      }
+    ]
+  },
+  {
+    "file": "terminal-mt-liste-detay.png",
+    "route": "/panel/material-lists/:id",
+    "role": "süper yönetici",
+    "title": "Malzeme listesi içeriği",
+    "what_it_shows": "Bir malzeme listesindeki ürün kartları: talep kodu, fiyat, adet, atölye stoğundan ve satın almadan karşılanan miktar, teslim durumu.",
+    "data": "yerel ortam, örnek (seed) veri",
+    "viewport": "1600x1000@1.5x",
+    "regions": [
+      {
+        "name": "Süzgeçler",
+        "x": 708,
+        "y": 147,
+        "w": 870,
+        "h": 91
+      },
+      {
+        "name": "Ürün kartı",
+        "x": 23,
+        "y": 315,
+        "w": 506,
+        "h": 469
+      },
+      {
+        "name": "Atölye / satın alma dağılımı",
+        "x": 39,
+        "y": 617,
+        "w": 474,
+        "h": 60
+      },
+      {
+        "name": "Liste aşaması",
+        "x": 474,
+        "y": 90,
+        "w": 98,
+        "h": 24
+      }
+    ]
+  },
+  {
+    "file": "terminal-mt-takima-teslim.png",
+    "route": "/panel/material-lists?tab=items",
+    "role": "süper yönetici",
+    "title": "MT — Takıma teslim",
+    "what_it_shows": "Atölyeden kutusu gelen ürünlerin takıma teslim edildiği bölüm; teslim edilenler işaretli kalır, bekleyenler seçilip teslim edilir.",
+    "data": "yerel ortam, örnek (seed) veri",
+    "viewport": "1600x1000@1.5x",
+    "regions": [
+      {
+        "name": "Takıma teslim başlığı",
+        "x": 22,
+        "y": 131,
+        "w": 340,
+        "h": 29
+      },
+      {
+        "name": "Bildirim",
+        "x": 22,
+        "y": 177,
+        "w": 1556,
+        "h": 46
+      },
+      {
+        "name": "Teslim eylemleri",
+        "x": 325,
+        "y": 235,
+        "w": 354,
+        "h": 40
+      },
+      {
+        "name": "Takıma teslim sütunu",
+        "x": 1154,
+        "y": 346,
+        "w": 416,
+        "h": 588
+      },
+      {
+        "name": "Kutu teslim sütunu",
+        "x": 935,
+        "y": 346,
+        "w": 219,
+        "h": 588
+      }
+    ]
+  },
+  {
+    "file": "terminal-atolye.png",
+    "route": "/panel/material/workshop",
+    "role": "süper yönetici",
+    "title": "Atölye tablosu",
+    "what_it_shows": "Atölyenin MT'den gelen listeyi işlediği tablo: her ürün için stok miktarı girilir; stoğu eksik ürünler uyarıyla gösterilir, liste satın almaya gönderilir.",
+    "data": "yerel ortam, örnek (seed) veri",
+    "viewport": "1600x1000@1.5x",
+    "regions": [
+      {
+        "name": "Liste seçimi",
+        "x": 22,
+        "y": 147,
+        "w": 427,
+        "h": 40
+      },
+      {
+        "name": "Eksik stok uyarısı",
+        "x": 78,
+        "y": 217,
+        "w": 1482,
+        "h": 57
+      },
+      {
+        "name": "Stok sütunu",
+        "x": 1434,
+        "y": 292,
+        "w": 80,
+        "h": 696
+      },
+      {
+        "name": "Ürün sütunu",
+        "x": 534,
+        "y": 292,
+        "w": 200,
+        "h": 696
+      },
+      {
+        "name": "Atölye eylemleri",
+        "x": 1217,
+        "y": 147,
+        "w": 361,
+        "h": 40
+      }
+    ]
+  },
+  {
+    "file": "terminal-satin-alma.png",
+    "route": "/panel/material/purchase",
+    "role": "süper yönetici",
+    "title": "Satın alma tablosu",
+    "what_it_shows": "Satın alma biriminin tablosu: atölye stoğundan karşılanan ve alınacak miktarlar, her ürünün satın alma durumu (işlem başladı, tedarik sürecinde, satın alındı).",
+    "data": "yerel ortam, örnek (seed) veri",
+    "viewport": "1600x1000@1.5x",
+    "regions": [
+      {
+        "name": "Süreç özeti",
+        "x": 22,
+        "y": 203,
+        "w": 1556,
+        "h": 45
+      },
+      {
+        "name": "Satın alma durumu sütunu",
+        "x": 1182,
+        "y": 252,
+        "w": 112,
+        "h": 696
+      },
+      {
+        "name": "Stok / alınacak sütunları",
+        "x": 701,
+        "y": 252,
+        "w": 246,
+        "h": 696
+      },
+      {
+        "name": "Ürün sütunu",
+        "x": 113,
+        "y": 252,
+        "w": 331,
+        "h": 696
+      },
+      {
+        "name": "Atölyeye gönder",
+        "x": 1430,
+        "y": 147,
+        "w": 148,
+        "h": 40
+      }
+    ],
+    "notes": "Sağ kenardaki tarih girişleri başsız tarayıcının ABD biçiminde (12/18/202…) ve kırpık görünür; o alana yakınlaşmayın."
+  },
+  {
+    "file": "terminal-malzeme-raporlar.png",
+    "route": "/panel/material/reports",
+    "role": "süper yönetici",
+    "title": "Malzeme takip raporları",
+    "what_it_shows": "Bütün takımların malzeme takibi: toplam, teslim edilen, devam eden ve reddedilen kalem sayıları; takım bazında döküm.",
+    "data": "yerel ortam, örnek (seed) veri",
+    "viewport": "1600x1000@1.5x",
+    "regions": [
+      {
+        "name": "Üst menü",
+        "x": 536,
+        "y": 16,
+        "w": 528,
+        "h": 52
+      },
+      {
+        "name": "Özet kartları",
+        "x": 42,
+        "y": 163,
+        "w": 1261,
+        "h": 117
+      },
+      {
+        "name": "Teslim / devam / red sütunları",
+        "x": 685,
+        "y": 478,
+        "w": 319,
+        "h": 522
+      },
+      {
+        "name": "Takım sütunu",
+        "x": 22,
+        "y": 478,
+        "w": 348,
+        "h": 522
+      },
+      {
+        "name": "Takım seçimi",
+        "x": 61,
+        "y": 404,
+        "w": 516,
+        "h": 38
+      }
+    ],
+    "notes": "Ortalama süreler 0 gün: örnek veri aynı gün içinde üretildi."
+  },
+  {
+    "file": "terminal-malzeme-rapor-takim.png",
+    "route": "/panel/material/reports",
+    "role": "süper yönetici",
+    "title": "Malzeme takip raporu — takım dökümü",
+    "what_it_shows": "Tek bir takımın bütün ürünleri: her ürünün son aşaması (takıma teslim edildi, tedarik sürecinde, kutu bekliyor, stoktan karşılandı) ve aşamalar arası gün sayıları.",
+    "data": "yerel ortam, örnek (seed) veri",
+    "viewport": "1600x1000@1.5x",
+    "regions": [
+      {
+        "name": "Son aşama sütunu",
+        "x": 696,
+        "y": 503,
+        "w": 170,
+        "h": 457
+      },
+      {
+        "name": "Aşama süreleri (gün)",
+        "x": 866,
+        "y": 503,
+        "w": 491,
+        "h": 457
+      },
+      {
+        "name": "Takım özeti kartları",
+        "x": 42,
+        "y": 163,
+        "w": 1007,
+        "h": 117
+      },
+      {
+        "name": "Seçili takım",
+        "x": 22,
+        "y": 459,
+        "w": 1556,
+        "h": 32
+      },
+      {
+        "name": "Ürün sütunu",
+        "x": 122,
+        "y": 503,
+        "w": 231,
+        "h": 457
+      }
+    ],
+    "notes": "Aşama süreleri 0 gün: örnek veri aynı gün içinde üretildi."
+  },
+  {
+    "file": "terminal-yarisma-detay.png",
+    "route": "/panel/competitions/:id",
+    "role": "süper yönetici",
+    "title": "Yarışma detayı (katalog)",
+    "what_it_shows": "Katalogdaki bir yarışmanın sayfası: kategori, başvuru penceresi, eğitim seviyeleri, aşamalar ve başvuru sayısı.",
+    "data": "yerel ortam, örnek (seed) veri",
+    "viewport": "1600x1000@1.5x",
+    "regions": [
+      {
+        "name": "Üst menü",
+        "x": 536,
+        "y": 16,
+        "w": 528,
+        "h": 52
+      },
+      {
+        "name": "Aşamalar",
+        "x": 554,
+        "y": 156,
+        "w": 1020,
+        "h": 72
+      },
+      {
+        "name": "Temel bilgiler",
+        "x": 39,
+        "y": 413,
+        "w": 478,
+        "h": 176
+      },
+      {
+        "name": "Başvuru istatistiği",
+        "x": 39,
+        "y": 817,
+        "w": 478,
+        "h": 106
+      }
+    ]
+  },
+  {
+    "file": "terminal-izinler.png",
+    "route": "/panel/permissions",
+    "role": "süper yönetici",
+    "title": "İzin demetleri (rol–yetki matrisi)",
+    "what_it_shows": "Takım paneli rollerinin (takımsız, kaptan, danışman, üye) kaynak bazında görüntüleme/oluşturma/düzenleme/silme izinleri.",
+    "data": "yerel ortam, örnek (seed) veri",
+    "viewport": "1600x1000@1.5x",
+    "regions": [
+      {
+        "name": "İzin türleri (lejant)",
+        "x": 872,
+        "y": 221,
+        "w": 388,
+        "h": 19
+      },
+      {
+        "name": "Kapsam sekmeleri",
+        "x": 557,
+        "y": 147,
+        "w": 486,
+        "h": 44
+      },
+      {
+        "name": "Kaptan sütunu",
+        "x": 842,
+        "y": 266,
+        "w": 139,
+        "h": 592
+      },
+      {
+        "name": "Üye sütunu",
+        "x": 1120,
+        "y": 266,
+        "w": 139,
+        "h": 592
+      },
+      {
+        "name": "Takımsız / Danışman sütunları",
+        "x": 703,
+        "y": 266,
+        "w": 417,
+        "h": 592
+      },
+      {
+        "name": "Kaynak sütunu",
+        "x": 341,
+        "y": 266,
+        "w": 274,
+        "h": 592
+      }
+    ]
+  },
+  {
+    "file": "terminal-denetim-kaydi.png",
+    "route": "/panel/audit-log",
+    "role": "süper yönetici",
+    "title": "Denetim kaydı",
+    "what_it_shows": "Sistemde yapılan işlemlerin zaman, kullanıcı, işlem ve değişiklik bilgisiyle tutulan kaydı; kişi, işlem, kayıt türü ve tarih süzgeçleri.",
+    "data": "yerel ortam, örnek (seed) veri",
+    "viewport": "1600x1000@1.5x",
+    "regions": [
+      {
+        "name": "Süzgeçler",
+        "x": 39,
+        "y": 147,
+        "w": 968,
+        "h": 40
+      },
+      {
+        "name": "İşlem sütunu",
+        "x": 556,
+        "y": 298,
+        "w": 439,
+        "h": 687
+      },
+      {
+        "name": "Değişiklik sütunu",
+        "x": 1007,
+        "y": 298,
+        "w": 502,
+        "h": 677
+      },
+      {
+        "name": "Zaman sütunu",
+        "x": 83,
+        "y": 298,
+        "w": 104,
+        "h": 687
+      }
+    ]
+  },
+  {
+    "file": "terminal-kullanicilar.png",
+    "route": "/panel/users",
+    "role": "süper yönetici",
+    "title": "Kullanıcılar",
+    "what_it_shows": "Kullanıcı hesapları: hesap türü, rol, durum ve yetki; durum/hesap türü/rol süzgeçleri.",
+    "data": "yerel ortam, örnek (seed) veri",
+    "viewport": "1600x1000@1.5x",
+    "regions": [
+      {
+        "name": "Rol sütunu",
+        "x": 818,
+        "y": 214,
+        "w": 261,
+        "h": 786
+      },
+      {
+        "name": "Durum sütunu",
+        "x": 1091,
+        "y": 214,
+        "w": 124,
+        "h": 786
+      },
+      {
+        "name": "Yetki sütunu",
+        "x": 1227,
+        "y": 214,
+        "w": 174,
+        "h": 786
+      }
+    ]
+  },
+  {
+    "file": "terminal-duyurular.png",
+    "route": "/panel/announcements",
+    "role": "süper yönetici",
+    "title": "Duyurular",
+    "what_it_shows": "Sistem duyuruları ve malzeme sürecinin ürettiği bildirimler (liste atölyeye gönderildi, satın almadan ürün döndü, kutu geldi).",
+    "data": "yerel ortam, örnek (seed) veri",
+    "viewport": "1600x1000@1.5x",
+    "regions": [
+      {
+        "name": "Genel duyuru düğmesi",
+        "x": 1421,
+        "y": 147,
+        "w": 157,
+        "h": 40
+      },
+      {
+        "name": "İlk duyuru kartı",
+        "x": 22,
+        "y": 203,
+        "w": 377,
+        "h": 282
+      },
+      {
+        "name": "Süzgeçler",
+        "x": 39,
+        "y": 148,
+        "w": 442,
+        "h": 38
+      }
+    ]
+  },
+  {
+    "file": "terminal-istatistikler.png",
+    "route": "/panel/statistics",
+    "role": "süper yönetici",
+    "title": "İstatistikler",
+    "what_it_shows": "Sezon toplamları (takım, üye, başvuru, talep) ve takım başına ortalamalar; talep türü dağılımı.",
+    "data": "yerel ortam, örnek (seed) veri",
+    "viewport": "1600x1000@1.5x",
+    "regions": [
+      {
+        "name": "Sezon toplamları",
+        "x": 22,
+        "y": 147,
+        "w": 1556,
+        "h": 239
+      },
+      {
+        "name": "Takım başına ortalamalar",
+        "x": 43,
+        "y": 488,
+        "w": 1514,
+        "h": 144
+      },
+      {
+        "name": "Talep türü dağılımı",
+        "x": 22,
+        "y": 673,
+        "w": 371,
+        "h": 327
+      }
+    ],
+    "notes": "Tutarlar seed verisinden türemiştir; gerçek rakam değildir."
+  },
+  {
+    "file": "terminal-kaptan-takim.png",
+    "route": "/panel/my-teams/:teamId",
+    "role": "takım kaptanı",
+    "title": "Kaptan görünümü — Takımım",
+    "what_it_shows": "Takım kaptanının kendi takım sayfası: takım kimliği, üyeler, başvurular ve talepler sekmeleri.",
+    "data": "yerel ortam, örnek (seed) veri",
+    "viewport": "1600x1000@1.5x",
+    "regions": [
+      {
+        "name": "Kaptan menüsü",
+        "x": 652,
+        "y": 16,
+        "w": 296,
+        "h": 52
+      },
+      {
+        "name": "Takım kimliği",
+        "x": 23,
+        "y": 295,
+        "w": 511,
+        "h": 295
+      },
+      {
+        "name": "Sekmeler",
+        "x": 543,
+        "y": 106,
+        "w": 1027,
+        "h": 46
+      },
+      {
+        "name": "Üye listesi",
+        "x": 553,
+        "y": 176,
+        "w": 1017,
+        "h": 610
+      }
+    ]
+  },
+  {
+    "file": "terminal-kaptan-urun-talepleri.png",
+    "route": "/panel/my-requests/product",
+    "role": "takım kaptanı",
+    "title": "Kaptan görünümü — Ürün talepleri",
+    "what_it_shows": "Kaptanın takımı adına açtığı ürün talepleri; her kalemin miktarı, tutarı ve güncel durumu (inceleme, revizyon, tedarikte, teslim alınabilir, teslim edildi).",
+    "data": "yerel ortam, örnek (seed) veri",
+    "viewport": "1600x1000@1.5x",
+    "regions": [
+      {
+        "name": "Durum sütunu",
+        "x": 1157,
+        "y": 214,
+        "w": 140,
+        "h": 745
+      },
+      {
+        "name": "Kalem sütunu",
+        "x": 427,
+        "y": 214,
+        "w": 494,
+        "h": 786
+      },
+      {
+        "name": "Yeni talep düğmesi",
+        "x": 1248,
+        "y": 82,
+        "w": 142,
+        "h": 40
+      },
+      {
+        "name": "Toplam",
+        "x": 1255,
+        "y": 156,
+        "w": 135,
+        "h": 21
+      }
+    ]
+  },
+  {
+    "file": "terminal-kaptan-yeni-talep.png",
+    "route": "/panel/my-requests/product",
+    "role": "takım kaptanı",
+    "title": "Kaptan görünümü — Yeni ürün talebi formu",
+    "what_it_shows": "Kaptanın yeni ürün talebi açtığı form: takım ve başvuru seçimi, kalem adı ve açıklaması. Form gönderilmeden görüntülenmiştir.",
+    "data": "yerel ortam, örnek (seed) veri",
+    "viewport": "1600x1000@1.5x",
+    "regions": [
+      {
+        "name": "Talep formu",
+        "x": 360,
+        "y": 100,
+        "w": 880,
+        "h": 754
+      },
+      {
+        "name": "Takım ve başvuru seçimi",
+        "x": 385,
+        "y": 264,
+        "w": 830,
+        "h": 163
+      },
+      {
+        "name": "Kalem alanları",
+        "x": 385,
+        "y": 496,
+        "w": 830,
+        "h": 286
+      },
+      {
+        "name": "Gönder düğmesi",
+        "x": 1086,
+        "y": 797,
+        "w": 129,
+        "h": 40
+      }
+    ],
+    "notes": "Form doldurulmuş ama gönderilmemiştir."
+  },
+  {
+    "file": "terminal-giris-mobil.png",
+    "route": "/login",
+    "role": "anonim",
+    "title": "Giriş ekranı (mobil)",
+    "what_it_shows": "Giriş formunun telefon genişliğindeki görünümü.",
+    "data": "yerel ortam, örnek (seed) veri",
+    "viewport": "390x844@3x",
+    "regions": [
+      {
+        "name": "Giriş kartı",
+        "x": 16,
+        "y": 125,
+        "w": 358,
+        "h": 594
+      },
+      {
+        "name": "Giriş formu",
+        "x": 41,
+        "y": 208,
+        "w": 308,
+        "h": 486
+      },
+      {
+        "name": "Giriş düğmesi",
+        "x": 41,
+        "y": 608,
+        "w": 308,
+        "h": 46
+      }
+    ]
+  },
+  {
+    "file": "terminal-kaptan-takim-mobil.png",
+    "route": "/panel/my-teams/:teamId",
+    "role": "takım kaptanı",
+    "title": "Takım sayfası (mobil)",
+    "what_it_shows": "Kaptanın takım sayfasının telefon genişliğindeki görünümü.",
+    "data": "yerel ortam, örnek (seed) veri",
+    "viewport": "390x844@3x",
+    "regions": [
+      {
+        "name": "Üst çubuk",
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 84
+      },
+      {
+        "name": "Takım kimliği",
+        "x": 15,
+        "y": 281,
+        "w": 360,
+        "h": 295
+      },
+      {
+        "name": "Sekmeler",
+        "x": 22,
+        "y": 595,
+        "w": 346,
+        "h": 44
+      },
+      {
+        "name": "Takım eylemleri",
+        "x": 22,
+        "y": 649,
+        "w": 237,
+        "h": 72
+      }
+    ]
+  },
+  {
+    "file": "terminal-kaptan-urun-talepleri-mobil.png",
+    "route": "/panel/my-requests/product",
+    "role": "takım kaptanı",
+    "title": "Ürün talepleri (mobil)",
+    "what_it_shows": "Kaptanın ürün talepleri listesinin telefon genişliğindeki görünümü; kalem durumları kart/satır olarak görünür.",
+    "data": "yerel ortam, örnek (seed) veri",
+    "viewport": "390x844@3x",
+    "regions": [
+      {
+        "name": "Üst çubuk",
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 84
+      },
+      {
+        "name": "Yeni talep düğmesi",
+        "x": 234,
+        "y": 74,
+        "w": 142,
+        "h": 40
+      },
+      {
+        "name": "Toplam",
+        "x": 14,
+        "y": 180,
+        "w": 362,
+        "h": 21
+      },
+      {
+        "name": "Kalem sütunu",
+        "x": 231,
+        "y": 228,
+        "w": 149,
+        "h": 616
+      }
+    ]
+  }
+]

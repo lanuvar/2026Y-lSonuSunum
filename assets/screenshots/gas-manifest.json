@@ -1,0 +1,884 @@
+[
+  {
+    "file": "faaliyet-aylik-ofis-raporlari.png",
+    "system": "Faaliyet Raporu Portalı",
+    "source_file": "FaaliyetRaporPortalı/WebApp.html",
+    "title": "Yönetim – aylık ofis raporları panosu",
+    "what_it_shows": "Yönetim görünümü: seçili ay için hangi ofislerin rapor gönderdiği, hangilerinin beklediği iki sütunda izlenir. Üstteki sayaçlar görünen kartlarla tutarlıdır; bekleyen ofisler için “Hatırlat” düğmesi vardır.",
+    "data": "gerçek arayüz kodu, yerel ortam, örnek veri",
+    "regions": [
+      {
+        "name": "sayaclar",
+        "x": 254,
+        "y": 132,
+        "w": 1346,
+        "h": 90
+      },
+      {
+        "name": "yil-ay-secimi",
+        "x": 1266,
+        "y": 78,
+        "w": 302,
+        "h": 34
+      },
+      {
+        "name": "donem-ve-gorunum",
+        "x": 254,
+        "y": 222,
+        "w": 1346,
+        "h": 55
+      },
+      {
+        "name": "gonderildi-sutunu",
+        "x": 286,
+        "y": 297,
+        "w": 635,
+        "h": 665
+      },
+      {
+        "name": "bekleyen-sutunu",
+        "x": 933,
+        "y": 297,
+        "w": 635,
+        "h": 654
+      }
+    ]
+  },
+  {
+    "file": "faaliyet-gecmis-raporlar.png",
+    "system": "Faaliyet Raporu Portalı",
+    "source_file": "FaaliyetRaporPortalı/WebApp.html",
+    "title": "Geçmiş raporlar ve yıllık PDF dışa aktarma",
+    "what_it_shows": "Ofisin geçmiş aylık raporları ay ay listelenir; her kartta raporu giren personel ve durum (Gönderildi / Onaylandı) görünür. Üstteki “Yıllık PDF İndir” düğmesi seçili yılın raporlarını tek dosyada dışa aktarır.",
+    "data": "gerçek arayüz kodu, yerel ortam, örnek veri",
+    "regions": [
+      {
+        "name": "yillik-pdf-cubugu",
+        "x": 282,
+        "y": 130,
+        "w": 1290,
+        "h": 106
+      },
+      {
+        "name": "yillik-pdf-dugmesi",
+        "x": 1419,
+        "y": 179,
+        "w": 130,
+        "h": 36
+      },
+      {
+        "name": "ay-listesi",
+        "x": 282,
+        "y": 258,
+        "w": 1290,
+        "h": 514
+      },
+      {
+        "name": "durum-rozetleri",
+        "x": 1456,
+        "y": 324,
+        "w": 82,
+        "h": 426
+      },
+      {
+        "name": "ilk-ay-karti",
+        "x": 282,
+        "y": 258,
+        "w": 1290,
+        "h": 112
+      }
+    ]
+  },
+  {
+    "file": "faaliyet-ofis-personel-durumu.png",
+    "system": "Faaliyet Raporu Portalı",
+    "source_file": "FaaliyetRaporPortalı/WebApp.html",
+    "title": "Faaliyet girişi – ofis personel panosu",
+    "what_it_shows": "Bir ofisin seçili aya ait rapor panosu: her personel için girilen gün sayısı, gün noktaları ve durum rozeti. Üstte ilerleme göstergesi, PDF ve “Tamamla & Gönder” düğmeleri yer alır.",
+    "data": "gerçek arayüz kodu, yerel ortam, örnek veri",
+    "regions": [
+      {
+        "name": "ust-cubuk",
+        "x": 282,
+        "y": 80,
+        "w": 1290,
+        "h": 85
+      },
+      {
+        "name": "ilerleme-ve-eylemler",
+        "x": 1004,
+        "y": 105,
+        "w": 545,
+        "h": 36
+      },
+      {
+        "name": "personel-kartlari",
+        "x": 282,
+        "y": 187,
+        "w": 1290,
+        "h": 380
+      },
+      {
+        "name": "durum-rozetleri",
+        "x": 1441,
+        "y": 219,
+        "w": 110,
+        "h": 321
+      },
+      {
+        "name": "gun-sayisi-ve-noktalar",
+        "x": 361,
+        "y": 236,
+        "w": 1084,
+        "h": 311
+      },
+      {
+        "name": "yan-menu",
+        "x": 12,
+        "y": 12,
+        "w": 242,
+        "h": 976
+      }
+    ]
+  },
+  {
+    "file": "faaliyet-ofis-rapor-detay.png",
+    "system": "Faaliyet Raporu Portalı",
+    "source_file": "FaaliyetRaporPortalı/WebApp.html",
+    "title": "Yönetim – ofis rapor detayı ve PDF çıktısı",
+    "what_it_shows": "Bir ofisin aylık raporu gün gün okunur. Alt çubuktaki “Aylık PDF” ve “Yıllık PDF” düğmeleri raporu dışa aktarır.",
+    "data": "gerçek arayüz kodu, yerel ortam, örnek veri",
+    "regions": [
+      {
+        "name": "pencere",
+        "x": 450,
+        "y": 40,
+        "w": 700,
+        "h": 880
+      },
+      {
+        "name": "gunluk-kayitlar",
+        "x": 450,
+        "y": 110,
+        "w": 700,
+        "h": 755
+      },
+      {
+        "name": "pdf-dugmeleri",
+        "x": 472,
+        "y": 878,
+        "w": 584,
+        "h": 30
+      }
+    ]
+  },
+  {
+    "file": "faaliyet-rapor-girisi.png",
+    "system": "Faaliyet Raporu Portalı",
+    "source_file": "FaaliyetRaporPortalı/WebApp.html",
+    "title": "Faaliyet girişi – gün gün rapor yazma",
+    "what_it_shows": "Personel kartı açıkken ayın günleri şerit halinde görünür; seçili günün faaliyet metni, gelecek ay planı ve “Kaydet / Tamamla” düğmeleri aynı kartta yer alır. “Gün Gün” ve “Haftalık” giriş kipleri arasında geçiş yapılabilir.",
+    "data": "gerçek arayüz kodu, yerel ortam, örnek veri",
+    "regions": [
+      {
+        "name": "kip-secici",
+        "x": 303,
+        "y": 286,
+        "w": 1248,
+        "h": 42
+      },
+      {
+        "name": "gun-seridi",
+        "x": 283,
+        "y": 328,
+        "w": 1288,
+        "h": 66
+      },
+      {
+        "name": "faaliyet-metni",
+        "x": 303,
+        "y": 406,
+        "w": 1248,
+        "h": 155
+      },
+      {
+        "name": "gelecek-ay-plani",
+        "x": 303,
+        "y": 600,
+        "w": 1248,
+        "h": 145
+      },
+      {
+        "name": "kaydet-tamamla",
+        "x": 1363,
+        "y": 801,
+        "w": 188,
+        "h": 34
+      },
+      {
+        "name": "ust-cubuk",
+        "x": 282,
+        "y": 80,
+        "w": 1290,
+        "h": 85
+      }
+    ]
+  },
+  {
+    "file": "faaliyet-toplanti-raporu.png",
+    "system": "Faaliyet Raporu Portalı",
+    "source_file": "FaaliyetRaporPortalı/WebApp.html",
+    "title": "Yönetim – toplantı raporu",
+    "what_it_shows": "Ofislerin girdiği toplantı notları tek listede; yıl, ay ve birim filtreleri ile özet sayaçlar (not, hedef, ekli dosya) üstte yer alır.",
+    "data": "gerçek arayüz kodu, yerel ortam, örnek veri",
+    "regions": [
+      {
+        "name": "baslik-ve-filtreler",
+        "x": 286,
+        "y": 78,
+        "w": 1282,
+        "h": 62
+      },
+      {
+        "name": "sayaclar",
+        "x": 286,
+        "y": 156,
+        "w": 1282,
+        "h": 52
+      },
+      {
+        "name": "liste",
+        "x": 286,
+        "y": 256,
+        "w": 1282,
+        "h": 394
+      }
+    ]
+  },
+  {
+    "file": "mesai-planlama-ayarlar.png",
+    "system": "Kısmi Zamanlı Mesai Planlama",
+    "source_file": "KısmiZamanlıMesaiPlanlama/ayarlarPaneli.html",
+    "title": "Ayarlar – mesai giriş süresi yönetimi",
+    "what_it_shows": "Yetkili kullanıcıların gördüğü ayar penceresi: içinde bulunulan haftaya girişi herkese açan anahtar ve belirli kişilere süreli (yarım saat / 1 saat / 8 saat) erişim verme bölümü. Son değişikliği kimin yaptığı kayıt altındadır.",
+    "data": "gerçek arayüz kodu, yerel ortam, örnek veri",
+    "regions": [
+      {
+        "name": "pencere",
+        "x": 550,
+        "y": 197,
+        "w": 500,
+        "h": 606
+      },
+      {
+        "name": "bu-hafta-anahtari",
+        "x": 572,
+        "y": 257,
+        "w": 456,
+        "h": 169
+      },
+      {
+        "name": "kisiye-ozel-erisim",
+        "x": 572,
+        "y": 438,
+        "w": 456,
+        "h": 261
+      },
+      {
+        "name": "erisim-listesi",
+        "x": 587,
+        "y": 610,
+        "w": 426,
+        "h": 74
+      }
+    ]
+  },
+  {
+    "file": "mesai-planlama-aylik-ozet.png",
+    "system": "Kısmi Zamanlı Mesai Planlama",
+    "source_file": "KısmiZamanlıMesaiPlanlama/Index.html",
+    "title": "Aylık toplam ve hafta kartları",
+    "what_it_shows": "Sayfanın açılış görünümü: aylık toplam saat (120 saat sınırına göre) ve haftalık kartların başlıklarında her haftanın toplam saati. Görünen aylık toplam, hafta toplamlarının toplamıdır.",
+    "data": "gerçek arayüz kodu, yerel ortam, örnek veri",
+    "regions": [
+      {
+        "name": "aylik-toplam",
+        "x": 340,
+        "y": 78,
+        "w": 1220,
+        "h": 64
+      },
+      {
+        "name": "hafta-kartlari",
+        "x": 340,
+        "y": 170,
+        "w": 1220,
+        "h": 830
+      },
+      {
+        "name": "kullanici-ve-ayarlar",
+        "x": 26,
+        "y": 240,
+        "w": 247,
+        "h": 48
+      },
+      {
+        "name": "filtreler",
+        "x": 26,
+        "y": 470,
+        "w": 247,
+        "h": 439
+      }
+    ]
+  },
+  {
+    "file": "mesai-planlama-ekip-plani.png",
+    "system": "Kısmi Zamanlı Mesai Planlama",
+    "source_file": "KısmiZamanlıMesaiPlanlama/Index.html",
+    "title": "Birim bazlı ekip planı",
+    "what_it_shows": "Yöneticiye bağlı kısmi zamanlı personelin ay içindeki mesaileri tarih × ofis tablosunda; her hücrede kişi ve saat aralığı görünür.",
+    "data": "gerçek arayüz kodu, yerel ortam, örnek veri",
+    "regions": [
+      {
+        "name": "ekip-tablosu",
+        "x": 340,
+        "y": 24,
+        "w": 1220,
+        "h": 976
+      },
+      {
+        "name": "tablo-basligi",
+        "x": 374,
+        "y": 175,
+        "w": 1152,
+        "h": 45
+      },
+      {
+        "name": "ilk-gun-satiri",
+        "x": 374,
+        "y": 220,
+        "w": 1152,
+        "h": 173
+      },
+      {
+        "name": "kisi-etiketleri",
+        "x": 707,
+        "y": 234,
+        "w": 805,
+        "h": 144
+      }
+    ]
+  },
+  {
+    "file": "mesai-planlama-haftalik-plan.png",
+    "system": "Kısmi Zamanlı Mesai Planlama",
+    "source_file": "KısmiZamanlıMesaiPlanlama/Index.html",
+    "title": "Haftalık mesai planı girişi",
+    "what_it_shows": "Seçili personelin haftalık kartı: her gün için giriş–çıkış saati ve not alanı, haftalık toplam saat ve “Haftayı Kaydet ve E-posta Gönder” düğmesi. Solda yönetici, ofis, personel, ay ve yıl filtreleri bulunur.",
+    "data": "gerçek arayüz kodu, yerel ortam, örnek veri",
+    "regions": [
+      {
+        "name": "filtreler",
+        "x": 26,
+        "y": 448,
+        "w": 247,
+        "h": 440
+      },
+      {
+        "name": "hafta-karti",
+        "x": 340,
+        "y": 24,
+        "w": 1220,
+        "h": 810
+      },
+      {
+        "name": "hafta-basligi-toplam",
+        "x": 341,
+        "y": 25,
+        "w": 1218,
+        "h": 140
+      },
+      {
+        "name": "gun-satirlari",
+        "x": 341,
+        "y": 165,
+        "w": 1218,
+        "h": 626
+      },
+      {
+        "name": "haftalik-toplam",
+        "x": 341,
+        "y": 728,
+        "w": 1218,
+        "h": 63
+      }
+    ]
+  },
+  {
+    "file": "mesai-planlama-sure-kilidi.png",
+    "system": "Kısmi Zamanlı Mesai Planlama",
+    "source_file": "KısmiZamanlıMesaiPlanlama/Index.html",
+    "title": "Mesai giriş süresi kilidi (admin olmayan kullanıcı)",
+    "what_it_shows": "Admin olmayan kullanıcıda içinde bulunulan ve önceki haftalar kilitlidir: kart “Süre doldu” etiketi ve uyarı bandı gösterir, alanlar düzenlenemez. Gelecek hafta girişe açıktır.",
+    "data": "gerçek arayüz kodu, yerel ortam, örnek veri",
+    "regions": [
+      {
+        "name": "kilitli-hafta",
+        "x": 340,
+        "y": 24,
+        "w": 1220,
+        "h": 871
+      },
+      {
+        "name": "sure-doldu-etiketi",
+        "x": 1442,
+        "y": 115,
+        "w": 99,
+        "h": 35
+      },
+      {
+        "name": "uyari-bandi",
+        "x": 363,
+        "y": 181,
+        "w": 1174,
+        "h": 40
+      },
+      {
+        "name": "acik-hafta",
+        "x": 340,
+        "y": 915,
+        "w": 1220,
+        "h": 85
+      }
+    ]
+  },
+  {
+    "file": "mulakat-on-gorusme.png",
+    "system": "Görüşme (Mülakat) Otomasyonu",
+    "source_file": "gorusme otomasyonu/Panel.html",
+    "title": "Mülakat Paneli – ön görüşme daveti",
+    "what_it_shows": "Ön görüşme sekmesi: gönderen platform, aday adı, e-posta, tarih ve saat girilir; “Daveti Oluştur ve Gönder” düğmesi takvim daveti ve bilgilendirme e-postasını başlatır.",
+    "data": "gerçek arayüz kodu, yerel ortam, örnek veri",
+    "regions": [
+      {
+        "name": "sekmeler",
+        "x": 670,
+        "y": 12,
+        "w": 260,
+        "h": 43
+      },
+      {
+        "name": "form-karti",
+        "x": 530,
+        "y": 202,
+        "w": 540,
+        "h": 660
+      },
+      {
+        "name": "aday-bilgileri",
+        "x": 531,
+        "y": 203,
+        "w": 538,
+        "h": 395
+      },
+      {
+        "name": "gorusme-zamani",
+        "x": 531,
+        "y": 600,
+        "w": 538,
+        "h": 261
+      },
+      {
+        "name": "gonder-dugmesi",
+        "x": 563,
+        "y": 747,
+        "w": 474,
+        "h": 52
+      }
+    ]
+  },
+  {
+    "file": "mulakat-yuz-yuze.png",
+    "system": "Görüşme (Mülakat) Otomasyonu",
+    "source_file": "gorusme otomasyonu/Panel.html",
+    "title": "Mülakat Paneli – yüz yüze görüşme kaydı",
+    "what_it_shows": "Yüz yüze sekmesi: kurum, aday, tarih ve saat girilir; gün alanı tarihten kendiliğinden dolar. “Kaydet ve Mail Gönder” düğmesi kaydı oluşturur ve adaya bilgilendirme e-postası gönderir.",
+    "data": "gerçek arayüz kodu, yerel ortam, örnek veri",
+    "regions": [
+      {
+        "name": "sekmeler",
+        "x": 670,
+        "y": 12,
+        "w": 260,
+        "h": 43
+      },
+      {
+        "name": "form-karti",
+        "x": 530,
+        "y": 148,
+        "w": 540,
+        "h": 768
+      },
+      {
+        "name": "aday-bilgileri",
+        "x": 531,
+        "y": 149,
+        "w": 538,
+        "h": 395
+      },
+      {
+        "name": "gorusme-zamani",
+        "x": 531,
+        "y": 546,
+        "w": 538,
+        "h": 369
+      },
+      {
+        "name": "kaydet-dugmesi",
+        "x": 563,
+        "y": 801,
+        "w": 474,
+        "h": 52
+      }
+    ]
+  },
+  {
+    "file": "satinalma-admin-paneli.png",
+    "system": "Satın Alma ve Talep Portalı",
+    "source_file": "apps-script/canli/page_adminPanel.html",
+    "title": "Admin paneli – özet ve talep yönetimi",
+    "what_it_shows": "Toplam talep, toplam kalem ve son 7 gün sayaçları; altında talep ve kalem durumlarının dağılımı. Tabloda her talebin durumu açılır listeden değiştirilir; PDF Rapor ve Excel dışa aktarma düğmeleri üsttedir.",
+    "data": "gerçek arayüz kodu, yerel ortam, örnek veri",
+    "regions": [
+      {
+        "name": "sayac-kartlari",
+        "x": 82,
+        "y": 237,
+        "w": 694,
+        "h": 108
+      },
+      {
+        "name": "talep-ve-kalem-durumlari",
+        "x": 82,
+        "y": 357,
+        "w": 1400,
+        "h": 110
+      },
+      {
+        "name": "filtre-cubugu",
+        "x": 82,
+        "y": 499,
+        "w": 1400,
+        "h": 168
+      },
+      {
+        "name": "talep-tablosu",
+        "x": 82,
+        "y": 691,
+        "w": 1400,
+        "h": 309
+      },
+      {
+        "name": "durum-sutunu",
+        "x": 1201,
+        "y": 719,
+        "w": 202,
+        "h": 281
+      },
+      {
+        "name": "disa-aktarma",
+        "x": 1294,
+        "y": 115,
+        "w": 163,
+        "h": 32
+      }
+    ]
+  },
+  {
+    "file": "satinalma-eski-admin-paneli.png",
+    "system": "Satın Alma ve Talep Portalı (önceki tasarım)",
+    "source_file": "apps-script/proje/page_adminPanel.html",
+    "title": "Önceki tasarım – admin paneli",
+    "what_it_shows": "Admin panelinin apps-script/proje kopyasındaki önceki tasarımı: koyu tema, emoji ikonlar ve dört sayaç kartı (Toplam Talep, Toplam Kalem, Bekleyen, Son 7 Gün). Talep/kalem durum dağılımı satırı yoktur.",
+    "data": "gerçek arayüz kodu, yerel ortam, örnek veri",
+    "regions": [
+      {
+        "name": "sayac-kartlari",
+        "x": 132,
+        "y": 350,
+        "w": 1336,
+        "h": 127
+      },
+      {
+        "name": "filtre-cubugu",
+        "x": 132,
+        "y": 509,
+        "w": 1336,
+        "h": 168
+      },
+      {
+        "name": "talep-tablosu",
+        "x": 132,
+        "y": 701,
+        "w": 1336,
+        "h": 299
+      },
+      {
+        "name": "ust-menu",
+        "x": 0,
+        "y": 82,
+        "w": 1600,
+        "h": 85
+      }
+    ]
+  },
+  {
+    "file": "satinalma-eski-talep-turu.png",
+    "system": "Satın Alma ve Talep Portalı (önceki tasarım)",
+    "source_file": "apps-script/proje/page_talepOlustur.html",
+    "title": "Önceki tasarım – talep türü seçimi",
+    "what_it_shows": "Aynı ekranın apps-script/proje kopyasındaki koyu temalı önceki tasarımı. Yapay Zeka Paneli sekmesi, tema düğmesi ve “Nasıl Kullanılır?” bağlantısı yoktur.",
+    "data": "gerçek arayüz kodu, yerel ortam, örnek veri",
+    "regions": [
+      {
+        "name": "ust-menu",
+        "x": 0,
+        "y": 82,
+        "w": 1600,
+        "h": 85
+      },
+      {
+        "name": "adim-gostergesi",
+        "x": 132,
+        "y": 199,
+        "w": 1336,
+        "h": 52
+      },
+      {
+        "name": "tur-kartlari",
+        "x": 157,
+        "y": 373,
+        "w": 1286,
+        "h": 198
+      },
+      {
+        "name": "kullanici-bilgisi",
+        "x": 1484,
+        "y": 16,
+        "w": 84,
+        "h": 49
+      }
+    ]
+  },
+  {
+    "file": "satinalma-talep-detay-kalem-durumlari.png",
+    "system": "Satın Alma ve Talep Portalı",
+    "source_file": "apps-script/canli/script.html (showTalepDetailModal)",
+    "title": "Talep detayı – kalem bazlı durum takibi",
+    "what_it_shows": "Bir talebin kalemleri ayrı ayrı izlenir: her kalemin kendi durumu vardır (Beklemede, Onaylandı, Sipariş Verildi, Muadil Tedarik Edildi…). Yetkili, talep sahibine mesaj bırakabilir ve kalemleri Excel’e aktarabilir.",
+    "data": "gerçek arayüz kodu, yerel ortam, örnek veri",
+    "regions": [
+      {
+        "name": "pencere",
+        "x": 300,
+        "y": 25,
+        "w": 1000,
+        "h": 950
+      },
+      {
+        "name": "baslik-ve-durum",
+        "x": 301,
+        "y": 26,
+        "w": 998,
+        "h": 65
+      },
+      {
+        "name": "yetkili-mesaji",
+        "x": 323,
+        "y": 302,
+        "w": 954,
+        "h": 184
+      },
+      {
+        "name": "kalem-tablosu",
+        "x": 323,
+        "y": 558,
+        "w": 954,
+        "h": 322
+      },
+      {
+        "name": "kalem-durum-sutunu",
+        "x": 962,
+        "y": 616,
+        "w": 160,
+        "h": 251
+      }
+    ]
+  },
+  {
+    "file": "satinalma-talep-olustur-kalemler.png",
+    "system": "Satın Alma ve Talep Portalı",
+    "source_file": "apps-script/canli/page_talepOlustur.html + script.html",
+    "title": "Talep oluştur – kalemler adımı",
+    "what_it_shows": "Sihirbazın üçüncü adımı: talebe eklenecek kalem türleri işaretlenir, her tür kendi formunu açar. Burada malzeme tablosu (ad, miktar, birim, bağlantı, açıklama; Excel’den yapıştırma destekli) ve hizmet formu doldurulmuş.",
+    "data": "gerçek arayüz kodu, yerel ortam, örnek veri",
+    "regions": [
+      {
+        "name": "kalem-turu-secimi",
+        "x": 107,
+        "y": 211,
+        "w": 1350,
+        "h": 50
+      },
+      {
+        "name": "malzeme-tablosu",
+        "x": 82,
+        "y": 310,
+        "w": 1400,
+        "h": 481
+      },
+      {
+        "name": "malzeme-satirlari",
+        "x": 124,
+        "y": 496,
+        "w": 1316,
+        "h": 253
+      },
+      {
+        "name": "hizmet-formu",
+        "x": 82,
+        "y": 815,
+        "w": 1400,
+        "h": 185
+      }
+    ]
+  },
+  {
+    "file": "satinalma-talep-turu.png",
+    "system": "Satın Alma ve Talep Portalı",
+    "source_file": "apps-script/canli/page_talepOlustur.html",
+    "title": "Talep oluştur – talep türü seçimi",
+    "what_it_shows": "Dört adımlı talep sihirbazının ilk adımı: Organizasyon, İnsan Kaynağı, Malzeme / Hizmet, Teknik Ekipman ve Üretim türleri. Üst menüde Taleplerim, Admin Paneli ve Yapay Zeka Paneli sekmeleri görünür.",
+    "data": "gerçek arayüz kodu, yerel ortam, örnek veri",
+    "regions": [
+      {
+        "name": "ust-menu",
+        "x": 534,
+        "y": 10,
+        "w": 532,
+        "h": 54
+      },
+      {
+        "name": "adim-gostergesi",
+        "x": 82,
+        "y": 90,
+        "w": 1400,
+        "h": 52
+      },
+      {
+        "name": "tur-kartlari",
+        "x": 107,
+        "y": 258,
+        "w": 1350,
+        "h": 179
+      },
+      {
+        "name": "kullanici-bilgisi",
+        "x": 1169,
+        "y": 11,
+        "w": 113,
+        "h": 52
+      }
+    ]
+  },
+  {
+    "file": "satinalma-taleplerim.png",
+    "system": "Satın Alma ve Talep Portalı",
+    "source_file": "apps-script/canli/page_taleplerim.html",
+    "title": "Taleplerim – talep listesi ve durumlar",
+    "what_it_shows": "Kullanıcının kendi talepleri: REQ-YYYY-AA-NNNN biçiminde talep numarası, proje türü, tür, tarih, kalem sayısı ve durum rozeti (Beklemede, Onaylandı, İşlemde, Revizyon İsteniyor, Tamamlandı).",
+    "data": "gerçek arayüz kodu, yerel ortam, örnek veri",
+    "regions": [
+      {
+        "name": "tablo",
+        "x": 82,
+        "y": 324,
+        "w": 1400,
+        "h": 549
+      },
+      {
+        "name": "talep-numaralari",
+        "x": 83,
+        "y": 388,
+        "w": 140,
+        "h": 484
+      },
+      {
+        "name": "durum-sutunu",
+        "x": 1104,
+        "y": 412,
+        "w": 143,
+        "h": 427
+      },
+      {
+        "name": "ust-menu",
+        "x": 534,
+        "y": 10,
+        "w": 532,
+        "h": 54
+      }
+    ]
+  },
+  {
+    "file": "satinalma-yz-paneli.png",
+    "system": "Satın Alma ve Talep Portalı",
+    "source_file": "apps-script/canli/page_aiPanel.html",
+    "title": "Yapay Zeka Paneli – YZ araç kayıtları",
+    "what_it_shows": "Kurumda kullanılan yapay zeka araçlarının (abonelik/lisans) kayıt listesi: araç adı, kullanan birimler, satın alma tarihi ve Aktif/Kapalı durumu. Panel bir kayıt defteridir; yapay zeka çıktısı üretmez.",
+    "data": "gerçek arayüz kodu, yerel ortam, örnek veri",
+    "regions": [
+      {
+        "name": "ust-cubuk",
+        "x": 82,
+        "y": 90,
+        "w": 1400,
+        "h": 40
+      },
+      {
+        "name": "ozet-sayaclar",
+        "x": 82,
+        "y": 148,
+        "w": 1400,
+        "h": 28
+      },
+      {
+        "name": "filtre-cubugu",
+        "x": 82,
+        "y": 190,
+        "w": 1400,
+        "h": 40
+      },
+      {
+        "name": "kayit-tablosu",
+        "x": 82,
+        "y": 242,
+        "w": 1400,
+        "h": 286
+      },
+      {
+        "name": "durum-sutunu",
+        "x": 1190,
+        "y": 285,
+        "w": 181,
+        "h": 242
+      },
+      {
+        "name": "birim-etiketleri",
+        "x": 445,
+        "y": 303,
+        "w": 497,
+        "h": 207
+      }
+    ]
+  }
+]

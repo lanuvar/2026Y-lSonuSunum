@@ -1,0 +1,207 @@
+/* ==========================================================================
+   EKRAN SAHNELERİ — gerçek arayüz görüntüleriyle kurulan sahnelerin parçaları
+
+   .pencere        tarayıcı penceresi (üst çubuk + 16:10 gövde)
+   .p-kamera       görüntüyü taşıyan katman; data-odak ile bir bölgeye yaklaşır
+   .isaret         görüntü üzerinde bir bölgeyi çerçeveler, gerisini karartır
+                   (data-kutu="x,y,genişlik,yükseklik" — görüntünün kendi pikselleri)
+   .e-kaynak       görüntünün nereden alındığını söyleyen küçük not
+
+   Bütün ekran görüntüleri 1600×1000 (16:10) çekildi; koordinatlar buna göredir.
+   ========================================================================== */
+
+.pencere {
+  position: absolute; --g: 1280px;
+  width: var(--g); height: calc(var(--g) * .625 + 40px);
+  background: #1B2648; border-radius: 10px; overflow: hidden;
+  box-shadow: 0 0 0 1px rgba(255,255,255,.08), 0 40px 70px -34px rgba(0,0,0,.6);
+}
+[data-tema="acik"] .pencere { box-shadow: 0 0 0 1px rgba(15,27,61,.12), 0 36px 60px -34px rgba(12,24,64,.5); }
+.pencere.rv { transform: translateY(36px) scale(.975); }
+.pencere.rv.on { transform: none; transition: opacity .6s var(--yumusak) var(--d,0s), transform .9s var(--yumusak) var(--d,0s); }
+
+.p-cubuk { height: 40px; display: flex; align-items: center; gap: 7px; padding: 0 14px; }
+.p-cubuk i { width: 10px; height: 10px; border-radius: 50%; background: rgba(255,255,255,.26); }
+.p-cubuk span {
+  margin-left: 16px; height: 24px; line-height: 24px; padding: 0 14px; border-radius: 12px;
+  background: rgba(255,255,255,.1); color: rgba(255,255,255,.72);
+  font-family: var(--f-mono); font-size: 12.5px; letter-spacing: .03em; white-space: nowrap;
+}
+.p-cubuk em {
+  margin-left: auto; font-style: normal; font-family: var(--f-mono); font-size: 11px; letter-spacing: .12em;
+  text-transform: uppercase; color: rgba(255,255,255,.5);
+}
+.p-govde { position: absolute; left: 0; right: 0; top: 40px; bottom: 0; background: #fff; overflow: hidden; }
+.p-kamera {
+  position: absolute; inset: 0; transform-origin: 0 0;
+  transition: transform 1.25s var(--kararli);
+}
+.p-kamera > img { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+
+/* Bölge işareti: çerçeve + çevresini karartma */
+.isaret {
+  position: absolute; box-sizing: border-box; border-radius: 4px;
+  border: 3px solid var(--amber);
+  box-shadow: 0 0 0 4000px rgba(8, 14, 38, .5);
+  opacity: 0; transition: opacity .3s linear; pointer-events: none;
+}
+.isaret.on { opacity: 1; transition: opacity .6s linear var(--d, .5s); }
+.isaret.yalin { box-shadow: none; }
+.pencere.yakin .isaret { border-width: 1.5px; }
+
+/* Numaralı iğne (pencere içinde) */
+.igne, .not-no {
+  width: 38px; height: 38px; border-radius: 50%; background: var(--amber); color: var(--murekkep);
+  display: grid; place-items: center; font-family: var(--f-mono); font-weight: 500; font-size: 17px; font-style: normal;
+}
+.igne { position: absolute; margin: -19px 0 0 -19px; box-shadow: 0 0 0 5px rgba(245,158,11,.28); transform: scale(0); opacity: 0; }
+.igne.on { transform: scale(1); opacity: 1; transition: transform .5s cubic-bezier(.3,1.5,.5,1) var(--d,.4s), opacity .2s linear var(--d,.4s); }
+
+/* Kaynak notu: her ekran sahnesinin altında */
+.e-kaynak {
+  position: absolute; font-family: var(--f-mono); font-size: 12.5px; letter-spacing: .08em; text-transform: uppercase;
+  color: var(--soluk);
+}
+[data-tema="koyu"] .e-kaynak { color: rgba(255,255,255,.45); }
+
+/* --------------------------------------------------------------------------
+   DÜZEN 1 — TUR: solda pencere, sağda başlık ve adım adım notlar
+   -------------------------------------------------------------------------- */
+.tur .pencere { left: var(--kenar); top: 118px; --g: 1180px; }
+.tur .e-kaynak { left: var(--kenar); top: 912px; }
+.tur .tur-yan { position: absolute; left: 1332px; right: 80px; top: 118px; }
+.tur .tur-yan .ust-yazi { font-size: 16px; }
+.tur .tur-yan .baslik { margin-top: 16px; font-size: 54px; line-height: 1; hyphens: none; }
+.tur .tur-yan .giris { margin-top: 20px; font-size: 22px; line-height: 1.36; color: var(--arduvaz); }
+[data-tema="koyu"].tur .tur-yan .giris { color: rgba(255,255,255,.72); }
+.tur-notlar { position: absolute; left: 1332px; right: 80px; top: 478px; }
+.tur-notlar li {
+  position: relative; padding: 16px 0 17px 54px; border-top: 1px solid rgba(15,27,61,.2);
+  font-size: 21.5px; line-height: 1.34; color: var(--gri);
+  transition: color .4s linear;
+}
+[data-tema="koyu"] .tur-notlar li { border-top-color: rgba(255,255,255,.2); color: rgba(255,255,255,.4); }
+.tur-notlar li:first-child { border-top-width: 2px; border-top-color: var(--murekkep); }
+[data-tema="koyu"] .tur-notlar li:first-child { border-top-color: #fff; }
+.tur-notlar li .not-no { position: absolute; left: 0; top: 14px; width: 34px; height: 34px; font-size: 15px; background: transparent; color: inherit; box-shadow: inset 0 0 0 1.5px currentColor; transition: background .4s linear, color .4s linear, box-shadow .4s linear; }
+.tur-notlar li b { display: block; font-weight: 700; font-stretch: 86%; font-size: 24px; line-height: 1.15; margin-bottom: 4px; }
+/* etkin not: sahnenin adımına göre */
+.tur[data-adim="1"] .tur-notlar li:nth-child(1), .tur[data-adim="2"] .tur-notlar li:nth-child(2),
+.tur[data-adim="3"] .tur-notlar li:nth-child(3), .tur[data-adim="4"] .tur-notlar li:nth-child(4) { color: var(--murekkep); }
+[data-tema="koyu"].tur[data-adim="1"] .tur-notlar li:nth-child(1), [data-tema="koyu"].tur[data-adim="2"] .tur-notlar li:nth-child(2),
+[data-tema="koyu"].tur[data-adim="3"] .tur-notlar li:nth-child(3), [data-tema="koyu"].tur[data-adim="4"] .tur-notlar li:nth-child(4) { color: #fff; }
+.tur[data-adim="1"] .tur-notlar li:nth-child(1) .not-no, .tur[data-adim="2"] .tur-notlar li:nth-child(2) .not-no,
+.tur[data-adim="3"] .tur-notlar li:nth-child(3) .not-no, .tur[data-adim="4"] .tur-notlar li:nth-child(4) .not-no { background: var(--amber); color: var(--murekkep); box-shadow: none; }
+/* 0. adımda ve yazdırmada bütün notlar okunur olsun */
+.tur[data-adim="0"] .tur-notlar li { color: var(--arduvaz); }
+[data-tema="koyu"].tur[data-adim="0"] .tur-notlar li { color: rgba(255,255,255,.75); }
+
+/* --------------------------------------------------------------------------
+   DÜZEN 2 — ŞERİT: bir işin ekranları yan yana; her adımda biri öne çıkar
+   -------------------------------------------------------------------------- */
+.serit-ray { position: absolute; left: 0; top: 330px; height: 560px; width: 1920px; }
+.serit-ray .pencere { top: 0; --g: 760px; transition: transform 1s var(--kararli), opacity .6s linear, filter .6s linear; transform-origin: 50% 40%; }
+.serit-ray .pencere:nth-child(1) { left: 96px; }
+.serit-ray .pencere:nth-child(2) { left: 580px; }
+.serit-ray .pencere:nth-child(3) { left: 1064px; }
+.serit-ray .pencere { transform: scale(.62); opacity: .5; }
+.serit[data-adim="0"] .serit-ray .pencere { transform: scale(.74); opacity: 1; }
+.serit[data-adim="0"] .serit-ray .pencere:nth-child(1) { transform: translateX(-120px) scale(.74); }
+.serit[data-adim="0"] .serit-ray .pencere:nth-child(3) { transform: translateX(120px) scale(.74); }
+.serit[data-adim="1"] .serit-ray .pencere:nth-child(1),
+.serit[data-adim="2"] .serit-ray .pencere:nth-child(2),
+.serit[data-adim="3"] .serit-ray .pencere:nth-child(3) { opacity: 1; z-index: 3; }
+.serit[data-adim="1"] .serit-ray .pencere:nth-child(1) { transform: translateX(40px) scale(1.12); }
+.serit[data-adim="2"] .serit-ray .pencere:nth-child(2) { transform: scale(1.12); }
+.serit[data-adim="3"] .serit-ray .pencere:nth-child(3) { transform: translateX(-40px) scale(1.12); }
+.serit[data-adim="1"] .serit-ray .pencere:nth-child(2) { transform: translateX(300px) scale(.62); }
+.serit[data-adim="1"] .serit-ray .pencere:nth-child(3) { transform: translateX(290px) scale(.62); }
+.serit[data-adim="2"] .serit-ray .pencere:nth-child(1) { transform: translateX(-190px) scale(.62); }
+.serit[data-adim="2"] .serit-ray .pencere:nth-child(3) { transform: translateX(190px) scale(.62); }
+.serit[data-adim="3"] .serit-ray .pencere:nth-child(1) { transform: translateX(-290px) scale(.62); }
+.serit[data-adim="3"] .serit-ray .pencere:nth-child(2) { transform: translateX(-300px) scale(.62); }
+.serit-adlar { position: absolute; left: var(--kenar); right: var(--kenar); top: 236px; display: flex; gap: 0; counter-reset: s; }
+.serit-adlar li { counter-increment: s; flex: 1; padding-top: 14px; border-top: 2px solid rgba(15,27,61,.2); font-family: var(--f-mono); font-size: 15px; letter-spacing: .1em; text-transform: uppercase; color: var(--gri); transition: color .4s linear, border-color .4s linear; }
+.serit-adlar li::before { content: counter(s) " · "; }
+[data-tema="koyu"] .serit-adlar li { border-top-color: rgba(255,255,255,.2); color: rgba(255,255,255,.4); }
+.serit[data-adim="1"] .serit-adlar li:nth-child(1), .serit[data-adim="2"] .serit-adlar li:nth-child(2), .serit[data-adim="3"] .serit-adlar li:nth-child(3) { color: var(--murekkep); border-top-color: var(--amber); }
+[data-tema="koyu"].serit[data-adim="1"] .serit-adlar li:nth-child(1), [data-tema="koyu"].serit[data-adim="2"] .serit-adlar li:nth-child(2), [data-tema="koyu"].serit[data-adim="3"] .serit-adlar li:nth-child(3) { color: #fff; border-top-color: var(--amber); }
+.serit-not { position: absolute; left: var(--kenar); right: var(--kenar); top: 912px; height: 80px; }
+.serit-not p { position: absolute; left: 0; right: 0; top: 0; font-size: 25px; line-height: 1.35; text-align: center; }
+[data-tema="koyu"] .serit-not p { color: rgba(255,255,255,.85); }
+
+/* --------------------------------------------------------------------------
+   DÜZEN 3 — ÖNCE / SONRA: aynı pencerede iki görüntü; çizgi kayarak eskiyi yeniye çevirir
+   -------------------------------------------------------------------------- */
+.os .pencere { left: 50%; top: 250px; --g: 1180px; margin-left: -590px; }
+.os .p-kamera.sonra { clip-path: inset(0 0 0 100%); transition: clip-path 1.6s var(--kararli); }
+.os.a1 .p-kamera.sonra { clip-path: inset(0 0 0 0); }
+.os .os-cizgi { position: absolute; top: 0; bottom: 0; left: 100%; width: 4px; margin-left: -2px; background: var(--amber); transition: left 1.6s var(--kararli), opacity .3s linear 1.5s; z-index: 3; }
+.os.a1 .os-cizgi { left: 0%; opacity: 0; }
+.os .os-etiket { position: absolute; top: 262px; font-family: var(--f-mono); font-size: 14px; letter-spacing: .16em; text-transform: uppercase; }
+.os .os-etiket.once { left: var(--kenar); color: var(--soluk); transition: opacity .5s linear; }
+.os .os-etiket.sonra { right: var(--kenar); color: #B45309; }
+[data-tema="koyu"].os .os-etiket.once { color: rgba(255,255,255,.6); }
+[data-tema="koyu"].os .os-etiket.sonra { color: var(--amber); }
+.os.a1 .os-etiket.once { opacity: .35; }
+
+/* --------------------------------------------------------------------------
+   DÜZEN 4 — DUVAR: birkaç pencere aynı anda; her adımda biri öne gelir
+   -------------------------------------------------------------------------- */
+.duvar .pencere { transition: transform 1s var(--kararli), opacity .6s linear, box-shadow .6s linear; }
+.duvar .pencere .p-cubuk { height: 30px; }
+.duvar .pencere .p-govde { top: 30px; }
+.duvar .pencere { height: calc(var(--g) * .625 + 30px); }
+.duvar .pencere .p-cubuk span { height: 18px; line-height: 18px; font-size: 10.5px; }
+.duvar .pencere .p-cubuk i { width: 8px; height: 8px; }
+
+/* Telefon çerçevesi (mobil görüntüler, 390×844) */
+.telefon {
+  position: absolute; --g: 250px; width: var(--g); height: calc(var(--g) * 2.164);
+  border-radius: 30px; background: #0B1022; padding: 9px; box-sizing: content-box;
+  box-shadow: 0 0 0 1px rgba(255,255,255,.14), 0 36px 60px -30px rgba(0,0,0,.6);
+}
+.telefon img { width: 100%; height: 100%; display: block; border-radius: 22px; object-fit: cover; object-position: top; }
+
+/* Aynı pencerede sırayla değişen görüntüler */
+.p-kamera > img.kat { opacity: 0; transition: opacity .35s linear; }
+.p-kamera > img.kat.on { opacity: 1; transition: opacity .6s linear; }
+
+/* --------------------------------------------------------------------------
+   İK ARAÇLARI — iki pencere
+   -------------------------------------------------------------------------- */
+#ia-a { left: var(--kenar); top: 250px; --g: 1040px; z-index: 2; transition: transform 1s var(--kararli), opacity .6s linear; transform-origin: 0 50%; }
+#ia-b { left: 1000px; top: 396px; --g: 824px; z-index: 3; transition: transform 1s var(--kararli), opacity .6s linear; transform-origin: 100% 100%; }
+#ik-araclar.a1 #ia-a.on { z-index: 4; transform: scale(1.03); }
+#ik-araclar.a1 #ia-b.on { opacity: .35; transform: translate(150px, 40px) scale(.8); }
+#ik-araclar.a3 #ia-a.on { z-index: 2; opacity: .35; transform: translateX(-30px) scale(.86); }
+#ik-araclar.a3 #ia-b.on { opacity: 1; transform: translate(0, 0) scale(1.04); }
+.ia-not { position: absolute; left: 1210px; right: var(--kenar); top: 118px; height: 226px; }
+.ia-not p { position: absolute; left: 0; right: 0; bottom: 0; font-size: 23px; line-height: 1.36; color: var(--arduvaz); }
+.ia-not b { display: block; font-family: var(--f-mono); font-weight: 500; font-size: 14px; letter-spacing: .14em; text-transform: uppercase; color: #B45309; margin-bottom: 8px; }
+#ik-araclar .e-kaynak { left: var(--kenar); top: 962px; }
+#ik-araclar.a3 .ia-not { z-index: 5; }
+
+/* --------------------------------------------------------------------------
+   KAYNAK — yıllık raporun sayfaları
+   -------------------------------------------------------------------------- */
+.kn-duvar { position: absolute; left: var(--kenar); right: var(--kenar); top: 280px; height: 387px; overflow: hidden; background: #fff; }
+.kn-duvar img { display: block; width: 100%; height: auto; }
+.kn-duvar.rv { clip-path: inset(0 100% 0 0); }
+.kn-duvar.rv.on { clip-path: inset(0 0 0 0); transition: clip-path 1.8s var(--kararli) .3s, opacity .01s linear .3s; }
+.kn-sayilar { position: absolute; left: var(--kenar); top: 712px; display: flex; gap: 72px; }
+.kn-sayilar li { display: flex; align-items: baseline; gap: 16px; }
+.kn-sayilar b { font-weight: 800; font-stretch: 64%; font-size: 150px; line-height: .9; letter-spacing: -.02em; color: var(--amber); font-variant-numeric: tabular-nums; }
+.kn-sayilar span { font-size: 24px; line-height: 1.25; color: rgba(255,255,255,.8); max-width: 220px; }
+.kn-not { position: absolute; left: var(--kenar); width: 1100px; top: 900px; font-size: 22px; line-height: 1.4; color: rgba(255,255,255,.66); }
+
+/* Geniş tur (Terminal'e giriş): pencere büyür, yan sütun daralır */
+.tur.genis .pencere { top: 96px; --g: 1320px; }
+.tur.genis .e-kaynak { top: 978px; }
+.tur.genis .tur-yan, .tur.genis .tur-notlar { left: 1464px; right: 64px; }
+.tur.genis .tur-yan { top: 96px; }
+.tur.genis .tur-yan .baslik { font-size: 50px; }
+.tur.genis .tur-notlar { top: 452px; }
+.tur.genis .tur-notlar li { font-size: 20px; padding-left: 48px; }
+.tur.genis .tur-notlar li b { font-size: 22.5px; }
+.serit .baslik { font-size: 68px; }
