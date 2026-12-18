@@ -126,7 +126,7 @@
 [data-tema="koyu"] .serit-adlar li { border-top-color: rgba(255,255,255,.2); color: rgba(255,255,255,.4); }
 .serit[data-adim="1"] .serit-adlar li:nth-child(1), .serit[data-adim="2"] .serit-adlar li:nth-child(2), .serit[data-adim="3"] .serit-adlar li:nth-child(3) { color: var(--murekkep); border-top-color: var(--amber); }
 [data-tema="koyu"].serit[data-adim="1"] .serit-adlar li:nth-child(1), [data-tema="koyu"].serit[data-adim="2"] .serit-adlar li:nth-child(2), [data-tema="koyu"].serit[data-adim="3"] .serit-adlar li:nth-child(3) { color: #fff; border-top-color: var(--amber); }
-.serit-not { position: absolute; left: var(--kenar); right: var(--kenar); top: 912px; height: 80px; }
+.serit-not { position: absolute; left: var(--kenar); right: var(--kenar); top: 926px; height: 80px; }
 .serit-not p { position: absolute; left: 0; right: 0; top: 0; font-size: 25px; line-height: 1.35; text-align: center; }
 [data-tema="koyu"] .serit-not p { color: rgba(255,255,255,.85); }
 

@@ -293,4 +293,4 @@
 
 /* Terminal sahnesi: zaman çizgisinin üst çizgisi içerikle birlikte belirir */
 #terminal .t-zaman { border-top-color: transparent; transition: border-color .5s linear; }
-#terminal.a2 .t-zaman { border-top-color: var(--murekkep); }
+#terminal.a1 .t-zaman { border-top-color: var(--murekkep); }

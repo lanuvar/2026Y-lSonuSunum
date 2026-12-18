@@ -121,7 +121,7 @@
 .g-kaynak { position: absolute; left: 330px; top: 640px; width: 0; height: 0; }
 .g-kaynak b, .g-kaynak span { position: absolute; right: 44px; white-space: nowrap; text-align: right; }
 .g-kaynak b { bottom: -6px; font-weight: 750; font-stretch: 76%; font-size: 44px; line-height: 1; }
-.g-kaynak span { top: 14px; font-family: var(--f-mono); font-size: 14.5px; letter-spacing: .06em; color: rgba(255,255,255,.6); }
+.g-kaynak span { top: 14px; font-family: var(--f-mono); font-size: 13px; letter-spacing: 0; color: rgba(255,255,255,.6); }
 .g-hedef { position: absolute; left: 1040px; right: var(--kenar); height: 0; }
 .g-hedef b { position: absolute; left: 0; bottom: 2px; font-weight: 700; font-stretch: 80%; font-size: 32px; line-height: 1; white-space: nowrap; }
 .g-hedef span { position: absolute; left: 0; top: 12px; font-size: 20.5px; line-height: 1.3; color: rgba(255,255,255,.7); }
@@ -130,8 +130,8 @@
 .g-j.g2 { offset-path: path("M330 640 C640 640 700 550 1000 550"); }
 .g-j.g3 { offset-path: path("M330 640 C640 640 700 730 1000 730"); }
 .g-j.g4 { offset-path: path("M330 640 C640 640 700 910 1000 910"); }
-#gecis.a1 .g-j { animation: yol-son 1.1s var(--kararli) both; }
-#gecis.a1 .g-j.g2 { animation-delay: .15s; } #gecis.a1 .g-j.g3 { animation-delay: .3s; } #gecis.a1 .g-j.g4 { animation-delay: .45s; }
+#gecis.a0 .g-j { animation: yol-son 1.1s var(--kararli) both; }
+#gecis.a0 .g-j.g2 { animation-delay: .15s; } #gecis.a0 .g-j.g3 { animation-delay: .3s; } #gecis.a0 .g-j.g4 { animation-delay: .45s; }
 @keyframes yol-son { from { offset-distance: 0%; opacity: 0; } 10% { opacity: 1; } 90% { opacity: 1; } to { offset-distance: 100%; opacity: 0; } }
 .g-not, .k-not {
   position: absolute; left: var(--kenar); width: 560px; top: 800px;
@@ -150,10 +150,10 @@
 #dort[data-adim="0"] .n0::before, #dort[data-adim="1"] .n1::before, #dort[data-adim="2"] .n2::before, #dort[data-adim="3"] .n3::before { transform: none; }
 .dp-govde { position: absolute; left: 760px; right: var(--kenar); top: 330px; }
 .dp-govde article { position: absolute; left: 0; right: 0; top: 0; }
-.dp-govde h3 { font-weight: 700; font-stretch: 84%; font-size: 46px; line-height: 1.08; color: var(--lacivert); padding-bottom: 26px; border-bottom: 2px solid var(--murekkep); }
-.dp-govde li { padding: 17px 0; border-bottom: 1px solid rgba(15,27,61,.18); font-size: 26px; line-height: 1.32; }
+.dp-govde h3 { font-weight: 700; font-stretch: 84%; font-size: 52px; line-height: 1.08; color: var(--lacivert); padding-bottom: 26px; border-bottom: 2px solid var(--murekkep); }
+.dp-govde li { padding: 20px 0; border-bottom: 1px solid rgba(15,27,61,.18); font-size: 29px; line-height: 1.32; }
 .dp-govde .mono { font-size: .86em; color: var(--lacivert); }
-.dp-acik { margin-top: 26px; font-size: 22px; line-height: 1.35; color: var(--arduvaz); }
+.dp-acik { margin-top: 28px; font-size: 24px; line-height: 1.35; color: var(--arduvaz); }
 .dp-acik .rozet { font-style: normal; color: #B45309; border-color: #B45309; }
 
 /* ---------- DOKÜMANTASYON ---------- */
@@ -196,7 +196,7 @@
 .k-cikis b { position: absolute; left: 30px; bottom: 0; font-weight: 700; font-stretch: 80%; font-size: 36px; line-height: 1; white-space: nowrap; }
 .k-cikis span { position: absolute; left: 30px; top: 10px; font-family: var(--f-mono); font-size: 14px; letter-spacing: .06em; color: rgba(255,255,255,.6); white-space: nowrap; }
 .k-yon { position: absolute; left: 1300px; top: 660px; transform: translate(-50%, -50%); font-family: var(--f-mono); font-size: 13.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--amber); white-space: nowrap; background: var(--gece); padding: 4px 8px; }
-.k-not { left: 1240px; width: 584px; top: 880px; }
+.k-not { left: 1240px; width: 584px; top: 836px; font-size: 19.5px; }
 
 /* ---------- SÜREKLİLİK ---------- */
 .s-yayin { position: absolute; left: var(--kenar); top: 330px; width: 600px; }
@@ -237,3 +237,6 @@
 #kapanis > .ust-yazi { top: 330px; font-size: 21px; }
 .kp-baslik { position: absolute; left: calc(var(--kenar) - 6px); top: 380px; font-weight: 800; font-stretch: 66%; font-size: 150px; line-height: .9; letter-spacing: -.015em; }
 .kp-alt { position: absolute; left: var(--kenar); top: 706px; width: 640px; font-size: 24px; line-height: 1.35; color: rgba(255,255,255,.7); }
+
+#sureklilik .s-liste { border-top-color: transparent; transition: border-color .5s linear; }
+#sureklilik.a1 .s-liste { border-top-color: var(--murekkep); }
