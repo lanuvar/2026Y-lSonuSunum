@@ -68,42 +68,50 @@ Prototipteki harita bu ayrıma göre güncellendi (rutinler kare, kökeni belirs
 
 **İK ve dokümantasyon.** Tek bir bölüme sıkışmaz; kendi hattı olur ve sunumun ortasında, yazılım bölümlerinin arasında yer alır. Yaklaşık dağılım: yazılım sistemleri 10 sahne, insan kaynakları 4, dokümantasyon ve süreklilik 4, çerçeve (açılış, harita, kapanış) 5.
 
-## 3b. Sahne sıralaması (son hali, 30 sahne)
+## 3b. Sahne sıralaması ve süre planı (28 sahne, 30 dakikalık konuşma)
 
-Plandaki 23 sahnelik taslak yeniden kurgulandı: her hat bir bölüm açılışıyla başlıyor (hattın bütün durakları ve 2026 özeti), ardından o hattın ekran sahneleri geliyor. İnsan kaynakları Takımlar bölümünden hemen sonra, kendi üç sahnesiyle yer alıyor.
+Sunan kişinin 30 dakikası var: yaklaşık 26 dakika anlatım, 4 dakika soru. Kapsül Portal, Terminal kadar yer alsın diye kendi bölümüne (sahne 4–6) kavuştu; yer açmak için beş sahne çıkarıldı (aşağıda). Her sahnenin süresi `index.html` içinde `data-sure` (saniye) olarak duruyor; O tuşuyla açılan listede her sahneye hangi dakikada gelinmesi gerektiği yazıyor, T tuşu sunan kişi için bir sayaç açıyor.
 
-| # | Sahne | Tür |
-|---|---|---|
-| 1 | Açılış | kapak |
-| 2 | Sistem haritası: 2025 → 2026 | harita |
-| 3 | Bu yıl ne değişti | karşılaştırma tablosu |
-| 4 | Hat A · Takımlar ve yarışmalar | bölüm açılışı |
-| 5 | Terminal: sistemin içi | ekran · içeri giriş |
-| 6 | Terminal: neden baştan kuruldu | tablo ve zaman çizgisi |
-| 7 | Bir başvurunun yolu | ekran · şerit |
-| 8 | Bir malzeme talebinin yolu | hareketli akış |
-| 9 | “Şu malzeme neden gecikti?” | ekran · işaretli tur |
-| 10 | İnsan kaynakları: işe alım dönemleri | zaman ekseni ve sayılar |
-| 11 | İnsan kaynakları: bir personelin yolu | yaşam döngüsü çizgisi |
-| 12 | İnsan kaynakları: her ay dönen işler | ay × iş tablosu |
-| 13 | Hat C · Personel sistemleri | bölüm açılışı |
-| 14 | İK’nın günlük araçları | ekran · iki pencere |
-| 15 | Bir turnike geçişi, dört sistem | akış şeması |
-| 16 | Hat B · Malzeme, satın alma, bütçe | bölüm açılışı |
-| 17 | Satın Alma ve Talep Portalı | ekran · işaretli tur |
-| 18 | Bütçe, Stok, Engineer Hub, NextLevel | adım adım liste |
-| 19 | Hat D · Web ve topluluk | bölüm açılışı |
-| 20 | Kurumsal web sitesi | ekran · sayfa içinde gezinti |
-| 21 | KTP Yönetim Paneli: formlar | ekran · işaretli tur |
-| 22 | Mentör Platformu | ekran · süreç çizgisi |
-| 23 | Hat E · Ortak katman ve dokümantasyon | bölüm açılışı |
-| 24 | Faaliyet Raporu Portalı | ekran · işaretli tur |
-| 25 | Bu sunumun kaynağı: 57 sayfalık yıllık rapor | belge duvarı |
-| 26 | Dokümantasyon: kayıt altındaki kurum | belge ve defter |
-| 27 | Kapsül Kimlik | şema |
-| 28 | Süreklilik | liste |
-| 29 | Yıl sonu durumu | üç sütun |
-| 30 | Kapanış | kapanış |
+| # | Sahne | Tür | Süre | Başlangıç |
+|---|---|---|---|---|
+| 1 | Açılış | kapak | 0:30 | 0:00 |
+| 2 | Sistem haritası: 2025 → 2026 | harita | 1:15 | 0:30 |
+| 3 | Bu yıl ne değişti | karşılaştırma tablosu | 1:00 | 1:45 |
+| 4 | Kapsül Portal: her şeyin girdiği kapı | ekran · önce / sonra | 1:30 | 2:45 |
+| 5 | Kapsül Portal: 10 projeden 23 projeye | sayı ve liste | 1:00 | 4:15 |
+| 6 | Kapsül Portal: Apps Script’ten kendi sunucumuza | tablo ve zaman çizgisi | 1:30 | 5:15 |
+| 7 | Hat A · Takımlar ve yarışmalar | bölüm açılışı | 0:30 | 6:45 |
+| 8 | Terminal: sistemin içi | ekran · içeri giriş | 1:00 | 7:15 |
+| 9 | Terminal: neden baştan kuruldu | tablo ve zaman çizgisi | 1:00 | 8:15 |
+| 10 | Bir malzeme talebinin yolu | hareketli akış | 1:00 | 9:15 |
+| 11 | İnsan kaynakları: işe alım dönemleri | zaman ekseni ve sayılar | 1:00 | 10:15 |
+| 12 | İnsan kaynakları: bir personelin yolu | yaşam döngüsü çizgisi | 1:00 | 11:15 |
+| 13 | Hat C · Personel sistemleri | bölüm açılışı | 0:30 | 12:15 |
+| 14 | İK’nın günlük araçları | ekran · iki pencere | 1:00 | 12:45 |
+| 15 | Bir turnike geçişi, dört sistem *(zaman yoksa atlanır)* | akış şeması | 0:45 | 13:45 |
+| 16 | Hat B · Malzeme, satın alma, bütçe | bölüm açılışı | 0:30 | 14:30 |
+| 17 | Satın Alma ve Talep Portalı | ekran · işaretli tur | 1:00 | 15:00 |
+| 18 | Bütçe, Stok, Engineer Hub, NextLevel | adım adım liste | 1:15 | 16:00 |
+| 19 | Hat D · Web ve topluluk | bölüm açılışı | 0:30 | 17:15 |
+| 20 | Kurumsal web sitesi | ekran · sayfa içinde gezinti | 1:00 | 17:45 |
+| 21 | KTP Yönetim Paneli: formlar | ekran · işaretli tur | 1:00 | 18:45 |
+| 22 | Mentör Platformu | ekran · süreç çizgisi | 1:00 | 19:45 |
+| 23 | Faaliyet Raporu Portalı | ekran · işaretli tur | 1:15 | 20:45 |
+| 24 | Dokümantasyon: kayıt altındaki kurum *(zaman yoksa atlanır)* | belge ve defter | 0:45 | 22:00 |
+| 25 | Kapsül Kimlik | şema | 1:00 | 22:45 |
+| 26 | Süreklilik *(zaman yoksa atlanır)* | liste | 0:45 | 23:45 |
+| 27 | Yıl sonu durumu | üç sütun | 1:00 | 24:30 |
+| 28 | Kapanış | kapanış | 0:15 | 25:30 |
+
+Toplam 25:45. "Zaman yoksa atlanır" işaretli üç sahne 2:15 kazandırır.
+
+Ekrandaki metinler 19 Aralık'ta en aza indirildi; ayrıntılar sunan kişi için [konusma-notlari.md](konusma-notlari.md) dosyasında.
+
+**Çıkarılan sahneler** (19 Aralık; içerikleri git geçmişinde, `665a37a` sürümünde duruyor):
+- Hat E bölüm açılışı: Portal ve Faaliyet Raporu'nu tek cümleyle geçiyordu; Portal artık kendi bölümünde.
+- Bu sunumun kaynağı (57 sayfa): tek cümleye indirilip Faaliyet Raporu sahnesine eklendi.
+- İK: her ay dönen işler: tablonun yarısı boştu (eksikler listesinde de çıkarılabilir diye not edilmişti).
+- Terminal: bir başvurunun yolu ve “şu malzeme neden gecikti?”: Terminal üç sahneye indi; 5.858 satırlık kayıt bilgisi malzeme akışı sahnesine taşındı.
 
 Eksik görseller, eksik veriler ve doğrulanacak varsayımlar ayrı bir belgede: [eksikler.md](eksikler.md).
 
@@ -121,7 +129,9 @@ Rakamların tamamı rapordan alındı; sayfa numaraları rapor PDF'ine göredir.
 
 **Web ve topluluk** (s. 5–7, 10–11, 15–19, 21–23, 26–30, 36–38, 46–47): Tarım İdeathonu sitesi sıfırdan; Su Hackathonu sitesi etkinlik sonrası sayfaya dönüştü; eski sitede yeni program ve etkinlik sayfaları, 44 mentör. Ardından ortak bir servis üzerine Yönetim Paneli (`ktpadmin.kapsul.org.tr`), Mentör Platformu (`mentor.kapsul.org.tr`) ve yeni kurumsal site. Dinamik form modülü ile program başvuru formları yazılımcıya gerek kalmadan panelden yönetiliyor.
 
-**Ortak katman** (s. 4–5, 10, 29, 54–57): Kapsül Portal asistanının yanıt süresi ortalama 30 saniyeden 5–8 saniyeye indi. Faaliyet Raporu Portalı Mart'ta kuruldu, Aralık'ta yıllık PDF çıktısı eklendi. Kapsül Kimlik Kasım'da başladı; test yayını hazır, TYS ve Stok Takip bağlantısı test dalında.
+**Kapsül Portal** (s. 4–5, 10, 29, 54–57 ve Portal ekranı): 2025 sunumunda Portal'ın altında 10 portal vardı, 17 Aralık 2026'da 23 proje var. Apps Script'ten kendi sunucumuza geçen yeni sürüm sunum günü canlıda olacak (Aralık 2026; sunumda adres yazılmıyor); görünümü Kapsül Kimlik ile aynı. Asistan: Mart'ta Geçiş360 bağlandı, Nisan'da yanıt süresi ortalama 30 saniyeden 5–8 saniyeye indi, Temmuz'da yeni Geçiş360 altyapısına ve yeni modele geçti. Haziran'da bildirim sistemi, Ağustos'ta Teknik Gezi yönetim paneli.
+
+**Ortak katman**: Faaliyet Raporu Portalı Mart'ta kuruldu, Aralık'ta yıllık PDF çıktısı eklendi. Kapsül Kimlik Kasım'da başladı; test yayını hazır, TYS ve Stok Takip bağlantısı test dalında.
 
 ## 5. Eksik veriler ve doğrulanması gerekenler
 

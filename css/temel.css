@@ -233,3 +233,13 @@ html:not(.js) #tuval { position: static; transform: none; height: auto; overflow
 html:not(.js) .sahne { position: relative; height: 1080px; visibility: visible; opacity: 1; }
 html:not(.js) .rv { opacity: 1; transform: none; }
 html:not(.js) #cerceve { display: none; }
+
+/* --- Süre sayacı (T ile açılır; yalnızca sunan kişi için) ------------------ */
+#cerceve .saat {
+  position: absolute; right: var(--kenar); bottom: 58px; display: none;
+  padding: 6px 10px; border-radius: 4px; background: rgba(12,24,64,.82); color: #fff;
+  font-size: 14px; letter-spacing: .08em; font-variant-numeric: tabular-nums;
+}
+body.saat-acik #cerceve .saat { display: block; }
+#cerceve .saat.geride { background: var(--amber); color: var(--murekkep); }
+#genel li button .atla { font: 400 12px/1 var(--f-mono); font-style: normal; letter-spacing: .08em; text-transform: uppercase; color: var(--amber); margin-left: 10px; }

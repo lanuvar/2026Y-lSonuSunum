@@ -240,3 +240,51 @@
 
 #sureklilik .s-liste { border-top-color: transparent; transition: border-color .5s linear; }
 #sureklilik.a1 .s-liste { border-top-color: var(--murekkep); }
+
+/* ---------- KAPSÜL PORTAL: 10 → 23 ---------- */
+.ps-sayi { position: absolute; right: var(--kenar); top: 92px; width: 460px; height: 190px; }
+.ps-sayi p { position: absolute; right: 0; bottom: 0; display: flex; align-items: flex-end; gap: 20px; }
+.ps-sayi b { font-weight: 800; font-stretch: 64%; font-size: 200px; line-height: .8; letter-spacing: -.02em; color: var(--lacivert); font-variant-numeric: tabular-nums; }
+.ps-sayi .yeni b { color: #D97706; }
+.ps-sayi span { padding-bottom: 6px; font-family: var(--f-mono); font-size: 14px; line-height: 1.45; letter-spacing: .1em; text-transform: uppercase; color: var(--soluk); }
+.ps-liste { position: absolute; left: var(--kenar); right: var(--kenar); top: 372px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px 16px; }
+.ps-liste li {
+  display: flex; align-items: center; min-height: 58px; padding: 8px 16px 8px 18px;
+  border-left: 5px solid var(--amber); background: #fff; box-shadow: 0 1px 0 rgba(15,27,61,.1);
+  font-size: 21px; line-height: 1.18; font-weight: 600; font-stretch: 92%;
+}
+.ps-liste li.eski { border-left-color: var(--lacivert); }
+.ps-not { position: absolute; left: var(--kenar); right: var(--kenar); top: 900px; font-size: 20px; line-height: 1.5; color: var(--arduvaz); }
+.ps-ornek { display: inline-block; width: 14px; height: 14px; margin: 0 8px 0 22px; vertical-align: -1px; background: var(--amber); }
+.ps-ornek.eski { margin-left: 0; background: var(--lacivert); }
+
+/* ---------- KAPSÜL PORTAL: sunucuya geçiş (Terminal sahnesinin düzenini kullanır) ---------- */
+#portal-gecis .t-zaman { grid-template-columns: repeat(6, 1fr); border-top-color: transparent; transition: border-color .5s linear; }
+#portal-gecis.a1 .t-zaman { border-top-color: var(--murekkep); }
+#portal-gecis .t-giris + .t-giris { margin-top: 18px; }
+#portal-gecis .t-zaman { top: 560px; }
+#portal-gecis .t-zaman em { white-space: nowrap; }
+
+/* ---------- KAPSÜL PORTAL: önce / sonra ---------- */
+#portal-ekran .pencere { --g: 1100px; margin-left: -550px; top: 236px; }
+#portal-ekran .os-etiket { top: 250px; line-height: 1.7; }
+#portal-ekran .e-kaynak { left: var(--kenar); top: 806px; line-height: 1.7; }
+.os-not { position: absolute; left: var(--kenar); right: var(--kenar); top: 926px; height: 44px; }
+.os-not p { position: absolute; left: 0; right: 0; top: 0; text-align: center; font-size: 30px; font-weight: 650; font-stretch: 90%; }
+.rozet.canli { color: var(--yesil); border: 1.5px solid var(--yesil); }
+/* Durum: sol sütunda 9 madde var; satırlar biraz sıkı */
+.du-kolon.k1 li { padding: 10px 0 11px; font-size: 23px; }
+
+/* İK yıl sahnesi: yıl toplamı (sağ üst) */
+.iy-toplam { position: absolute; right: var(--kenar); top: 150px; text-align: right; }
+.iy-toplam p { display: inline-block; margin-left: 56px; font-size: 21px; color: var(--arduvaz); }
+.iy-toplam p b { display: block; font-weight: 800; font-stretch: 64%; font-size: 96px; line-height: .9; letter-spacing: -.02em; color: var(--lacivert); }
+.iy-toplam p b i { font-style: normal; font-weight: 500; font-size: 52px; color: var(--soluk); vertical-align: 20px; margin-right: 4px; }
+.iy-toplam span { display: block; margin-top: 10px; font-family: var(--f-mono); font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: var(--soluk); }
+/* görüşme sayıları işe alımdan ayrılsın: açık renk, ince çizgi */
+.iy-donem.gorusme b { color: #8A96B8; }
+.iy-donem.gorusme::before { background: #C7CEE0; }
+.iy-donem.gorusme::after { background: #fff; border: 3px solid #8A96B8; box-sizing: border-box; }
+.dp-govde li .soluk-not { font-family: var(--f-mono); font-size: 15px; letter-spacing: .12em; text-transform: uppercase; color: var(--soluk); margin-left: 10px; vertical-align: 3px; }
+.tur .tur-yan .giris b { font-weight: 800; color: inherit; }
+[data-tema="koyu"].tur .tur-yan .giris b { color: #fff; }

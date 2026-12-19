@@ -15,6 +15,12 @@ Chrome, Edge, Firefox ve Safari'nin güncel sürümlerinde çalışır. Tam ekra
 | Belirli sahneye git | sahne numarası + Enter (örnek: 17 Enter) |
 | Ekranı karart | B (herhangi bir tuş geri getirir) |
 | İlk / son sahne | Home / End |
+| Süre sayacı (yalnızca sunan kişi için; geçen süre · o sahnenin planlanan başlangıcı) | T · sıfırlamak için Shift+T |
+
+## Süre ve konuşma notları
+Ekranda yalnızca başlıklar var; her sahnede ne anlatılacağı `docs/konusma-notlari.md` dosyasında.
+
+Sunuma 30 dakika ayrıldı: yaklaşık 26 dakika anlatım, 4 dakika soru. Her sahnenin payı `index.html` içinde `data-sure` (saniye) olarak yazılı. **O** ile açılan listede her sahnenin yanında oraya hangi dakikada gelinmesi gerektiği görünür. Sayaç ilk sahneden çıkınca başlar; plandan bir dakikadan fazla geride kalınırsa amber olur. Geride kalırsanız listede "zaman yoksa atlanır" yazan sahneleri (turnike geçişi, dokümantasyon, süreklilik) numarasıyla atlayabilirsiniz.
 
 Fare hareket ettirilince sağ üstte düğmeler belirir. Dokunmatik ekranda sola/sağa kaydırma çalışır.
 

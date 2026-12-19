@@ -254,3 +254,9 @@
 
 /* Kapak ve kapanışta logo */
 .kapak-logo { position: absolute; left: var(--kenar); top: 92px; height: 54px; width: auto; }
+
+/* 16:9 ekran görüntüsü taşıyan pencere (ör. Kapsül Portal, 1920×1080) */
+.pencere.g169 { height: calc(var(--g) * .5625 + 40px); }
+#portal-ekran .e-kaynak { top: 846px; }
+.p-cubuk em b { font-weight: inherit; }
+.p-cubuk em b.rv:not(.on) { display: none; }

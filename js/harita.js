@@ -19,64 +19,64 @@
   'use strict';
 
   var HARITA = {
-    kapsul: { x: 168, ad: 'Kapsül Portal', ozet: 'Asistanın yanıt süresi ortalama 30 saniyeden 5–8 saniyeye indi.' },
+    kapsul: { x: 168, ad: 'Kapsül Portal', ozet: '10 projeden 23 projeye; kendi sunucumuzda.' },
     ayrim: 1112,                       /* 2025 | 2026 çizgisi */
     hatlar: [
       { kod: 'A', ad: 'Takımlar', y: 320,
         d25: [
-          { x: 380,  yon: 'alt', ad: 'Takım Yönetim Sistemi', ozet: 'Baştan yazıldı; eski adres artık Terminal’e yönlendiriyor.', rutin: true, kayit: true,  not: '↻ Terminal olarak yeniden yazıldı' },
-          { x: 506,  yon: 'ust', ad: 'TYS Mobil Uygulama', ozet: 'Yeni servise bağlandı; formları yeniden kuruldu.',    rutin: true, kayit: true },
-          { x: 632,  yon: 'alt', ad: 'QR ve Turnike Geçişleri', ozet: 'Geçiş360’a geçildi. 45 takımda 245 kişiye karekod.', rutin: true, kayit: true },
+          { x: 380,  yon: 'alt', ad: 'Takım Yönetim Sistemi', ozet: 'Terminal olarak baştan yazıldı.', rutin: true, kayit: true,  not: '↻ Terminal olarak yeniden yazıldı' },
+          { x: 506,  yon: 'ust', ad: 'TYS Mobil Uygulama', ozet: 'Yeni servise bağlandı.',    rutin: true, kayit: true },
+          { x: 632,  yon: 'alt', ad: 'QR ve Turnike Geçişleri', ozet: 'Geçiş360 · 245 kişiye karekod.', rutin: true, kayit: true },
           { x: 758,  yon: 'ust', ad: 'MT Doküman Gönderim',   kayit: false },
           { x: 884,  yon: 'alt', ad: 'Takım Randevu Mail',    kayit: false },
           { x: 1010, yon: 'ust', ad: 'Takım Değerlendirme ve Mail', kayit: false }
         ],
         d26: [
-          { x: 1220, yon: 'ust', ad: 'Takım Kontrol Portalı', ozet: 'Takımların giriş-çıkışı Geçiş360 verisiyle izleniyor.', durum: 'yayinda' },
-          { x: 1560, yon: 'ust', ad: 'Terminal Yönetim Sistemi', ozet: 'Ağustos’ta başladı, Ekim’de canlıya geçti.', durum: 'yayinda', buyuk: true, kimlik: 'terminal' }
+          { x: 1220, yon: 'ust', ad: 'Takım Kontrol Portalı', ozet: 'Takımların giriş-çıkışı.', durum: 'yayinda' },
+          { x: 1560, yon: 'ust', ad: 'Terminal Yönetim Sistemi', ozet: 'Ekim’de canlıda.', durum: 'yayinda', buyuk: true, kimlik: 'terminal' }
         ] },
       { kod: 'B', ad: 'Malzeme · satın alma', y: 455,
         d25: [
-          { x: 506,  yon: 'alt', ad: 'TYS Malzeme Portalı', ozet: 'Satın alma kalem bazına indi; sonra Terminal’e taşındı.', kayit: true, not: '→ Terminal’e taşındı' },
-          { x: 884,  yon: 'alt', ad: 'Satın Alma ve Talep Portalı', ozet: 'Mükerrer talep engellendi. Aylık numara ve arşiv.', kayit: true }
+          { x: 506,  yon: 'alt', ad: 'TYS Malzeme Portalı', ozet: 'Terminal’e taşındı.', kayit: true, not: '→ Terminal’e taşındı' },
+          { x: 884,  yon: 'alt', ad: 'Satın Alma ve Talep Portalı', ozet: 'Mükerrer talep bitti.', kayit: true }
         ],
         d26: [
-          { x: 1220, yon: 'alt', ad: 'Engineer Hub Portalı', ozet: '3D baskı talebi ayrı süreç oldu; kullanım takibi eklendi.',  durum: 'yayinda', koken: 'belirsiz' },
-          { x: 1390, yon: 'ust', ad: 'Bütçe Yönetim Portalı', ozet: 'Ağustos’ta sıfırdan yazıldı, canlıda.', durum: 'yayinda' },
-          { x: 1560, yon: 'alt', ad: 'Stok Takip', ozet: 'Demirbaş ve sarf takibi; emanet ve iade.',            durum: 'yayinda' },
-          { x: 1730, yon: 'ust', ad: 'NextLevel Talep', ozet: 'Takım seçimi, Excel çıktısı. İkinci revize yüklenmeyi bekliyor.',       durum: 'yayinda', koken: 'belirsiz' }
+          { x: 1220, yon: 'alt', ad: 'Engineer Hub Portalı', ozet: '3D baskı talebi ayrıldı.',  durum: 'yayinda', koken: 'belirsiz' },
+          { x: 1390, yon: 'ust', ad: 'Bütçe Yönetim Portalı', ozet: 'Ağustos’ta canlıda.', durum: 'yayinda' },
+          { x: 1560, yon: 'alt', ad: 'Stok Takip', ozet: 'Demirbaş ve sarf takibi.',            durum: 'yayinda' },
+          { x: 1730, yon: 'ust', ad: 'NextLevel Talep', ozet: 'Takım seçimi, Excel çıktısı.',       durum: 'yayinda', koken: 'belirsiz' }
         ] },
       { kod: 'C', ad: 'Personel', y: 590,
         d25: [
           { x: 380,  yon: 'alt', ad: 'Personel Bilgi Sistemi', ozet: 'Telefon ve tablette kullanılır hale geldi.', kayit: true },
-          { x: 537,  yon: 'ust', ad: 'Kısmi Zamanlı Mesai Planlama', ozet: 'Arayüz yenilendi; Aralık’ta giriş süresi yönetimi eklendi.', kayit: true },
+          { x: 537,  yon: 'ust', ad: 'Kısmi Zamanlı Mesai Planlama', ozet: 'Arayüz yenilendi.', kayit: true },
           { x: 695,  yon: 'alt', ad: 'Fazla Mesai Talep', ozet: 'Telefon ve tablette kullanılır hale geldi.',      kayit: true },
           { x: 852,  yon: 'ust', ad: 'Mesai Giriş–Çıkış (Kiosk)', rutin: true, kayit: false },
-          { x: 1010, yon: 'alt', ad: 'Araç Takip', ozet: 'Çoklu araç, kapatılan güvenlik açıkları, muayene hatırlatması.',             kayit: true }
+          { x: 1010, yon: 'alt', ad: 'Araç Takip', ozet: 'Çoklu araç, muayene hatırlatması.',             kayit: true }
         ],
         d26: [
-          { x: 1220, yon: 'ust', ad: 'Mesai Takip Portalı', ozet: 'İş ve mola ayrımı; yeni Geçiş360 altyapısına taşındı.',    durum: 'yayinda', koken: 'belirsiz' },
-          { x: 1390, yon: 'alt', ad: 'Geçiş Takip Portalı', ozet: 'Temmuz’da tasarlandı; gerçek veriyle deneme bekliyor.',    durum: 'test', not: 'test' },
+          { x: 1220, yon: 'ust', ad: 'Mesai Takip Portalı', ozet: 'İş ve mola ayrımı.',    durum: 'yayinda', koken: 'belirsiz' },
+          { x: 1390, yon: 'alt', ad: 'Geçiş Takip Portalı', ozet: 'Temmuz’da tasarlandı, geçici API ile denendi.',    durum: 'test', not: 'test' },
           { x: 1560, yon: 'ust', ad: 'İSG Risk Analizi Portalı', ozet: 'Sistemsel sorunlar giderildi.', durum: 'yayinda', koken: 'belirsiz' },
-          { x: 1730, yon: 'alt', ad: 'İK Mülakat Değerlendirme', ozet: 'Ön görüşme ve yüz yüze panelleri; Ekim’de yayında.', durum: 'yayinda' }
+          { x: 1730, yon: 'alt', ad: 'İK Mülakat Değerlendirme', ozet: 'Ekim’de yayında.', durum: 'yayinda' }
         ] },
       { kod: 'D', ad: 'Web · topluluk', y: 725,
         d25: [
-          { x: 380,  yon: 'alt', ad: 'Kurumsal Web Sitesi', ozet: 'Yeni program sayfaları; ardından ortak servis üzerine yeniden kuruldu.', rutin: true, kayit: true, not: '↻ yeniden kuruldu' },
+          { x: 380,  yon: 'alt', ad: 'Kurumsal Web Sitesi', ozet: 'Yeniden kuruldu.', rutin: true, kayit: true, not: '↻ yeniden kuruldu' },
           { x: 695,  yon: 'ust', ad: 'Su Hackathonu Sitesi', ozet: 'Etkinlik sonrası sayfaya dönüştü.', kayit: true },
-          { x: 1010, yon: 'alt', ad: 'Topluluk Etkinlik Talep', ozet: 'Etkinlik notu, aylık süzgeç, yeni durum etiketi.', kayit: true }
+          { x: 1010, yon: 'alt', ad: 'Topluluk Etkinlik Talep', ozet: 'Etkinlik notu, aylık süzgeç.', kayit: true }
         ],
         d26: [
-          { x: 1220, yon: 'ust', ad: 'Tarım İdeathonu Sitesi', ozet: 'Sıfırdan kuruldu; kendi alt alan adında.', durum: 'yayinda' },
-          { x: 1390, yon: 'alt', ad: 'Mentör Platformu', ozet: 'Başvuru, mentör atama, çevrim içi görüşme.',       durum: 'yayinda' },
-          { x: 1560, yon: 'ust', ad: 'KTP Yönetim Paneli', ozet: 'Formlar ve başvurular panelden yönetiliyor.',     durum: 'yayinda' },
-          { x: 1730, yon: 'alt', ad: 'Yeni Kurumsal Web Sitesi', ozet: 'Ortak servis üzerine kuruldu; yayında.', durum: 'yayinda' }
+          { x: 1220, yon: 'ust', ad: 'Tarım İdeathonu Sitesi', ozet: 'Sıfırdan kuruldu.', durum: 'yayinda' },
+          { x: 1390, yon: 'alt', ad: 'Mentör Platformu', ozet: 'Başvuru, atama, görüşme.',       durum: 'yayinda' },
+          { x: 1560, yon: 'ust', ad: 'KTP Yönetim Paneli', ozet: 'Formlar panelden.',     durum: 'yayinda' },
+          { x: 1730, yon: 'alt', ad: 'Yeni Kurumsal Web Sitesi', ozet: 'Yayında.', durum: 'yayinda' }
         ] },
       { kod: 'E', ad: 'Ortak katman', y: 860, yeni: true,
         d25: [],
         d26: [
-          { x: 1220, yon: 'alt', ad: 'Faaliyet Raporu Portalı', ozet: 'Mart’ta kuruldu; Aralık’ta yıllık PDF çıktısı eklendi.', durum: 'yayinda' },
-          { x: 1560, yon: 'alt', ad: 'Kapsül Kimlik', ozet: 'Kişi, birim ve yetkiler tek yerde. Test yayınında.',           durum: 'test', not: 'test' }
+          { x: 1220, yon: 'alt', ad: 'Faaliyet Raporu Portalı', ozet: 'Mart’ta kuruldu.', durum: 'yayinda' },
+          { x: 1560, yon: 'alt', ad: 'Kapsül Kimlik', ozet: 'Tek hesap, tek yetki. Test yayınında.',           durum: 'test', not: 'test' }
         ] }
     ]
   };
@@ -179,6 +179,12 @@
       etiketler.appendChild(ad);
     });
 
+    /* Fon olarak kullanılan harita (1, 24, 28. sahneler) adım taşımaz:
+       hepsi ilk adımda görünür, sahneye boş adım eklenmez. */
+    if (!etiketli) {
+      Array.prototype.forEach.call(cizim.querySelectorAll('[data-from]'), function (el) { el.setAttribute('data-from', '0'); });
+    }
+
     kap.appendChild(cizim);
     if (etiketli) kap.appendChild(etiketler);
   }
@@ -231,7 +237,7 @@
       el.style.setProperty('--gen', gen + 'px');
       var ic = html('div', 'ic');
       var tur = d.merkez ? 'merkez' : d.y25 ? (d.rutin ? '2025 · rutin' : '2025') :
-        d.koken === 'belirsiz' ? 'kuruluş yılı doğrulanacak' : d.durum === 'test' ? '2026 · test' : '2026';
+        d.koken === 'belirsiz' ? '2025 sunumunda yoktu' : d.durum === 'test' ? '2026 · test' : '2026';
       var t = html('span', 'tur' + (d.y25 || d.merkez ? '' : d.koken === 'belirsiz' ? ' belirsiz' : ' y26'), tur);
       var ad = html('b', 'ad', d.ad);
       var oz = html('span', 'ozet', d.ozet || (d.y25 && !d.kayit ? '2026 raporunda kayıt yok.' : ''));

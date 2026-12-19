@@ -65,7 +65,9 @@
   }
   function odakUygula(sahne, k) {
     sahne.querySelectorAll('[data-odak]').forEach(function (p) {
-      var kam = p.querySelector('.p-kamera'); if (!kam) return;
+      var kamlar = p.querySelectorAll('.p-kamera'); if (!kamlar.length) return;   /* önce/sonra: iki katman birlikte */
+      var kam = { style: {} };
+      Object.defineProperty(kam.style, 'transform', { set: function (v) { kamlar.forEach(function (k) { k.style.transform = v; }); } });
       var harita; try { harita = JSON.parse(p.dataset.odak); } catch (e) { return; }
       var secim = null;
       for (var a = 0; a <= k; a++) if (harita[a] !== undefined) secim = harita[a];
@@ -175,6 +177,7 @@
       adimUygula(hedef, k);
     }
     simdi = { i: i, k: k };
+    if (saatBas === null && i > 0) saatBas = Date.now();
     cerceveGuncelle();
     try { history.replaceState(null, '', '#' + (i + 1) + (k ? '.' + k : '')); } catch (e) {}
   }
@@ -201,7 +204,26 @@
     for (var j = 0; j < simdi.i; j++) gecen += adimSayisi(sahneler[j]) + 1;
     gecen += simdi.k + 1;
     cerceve.style.setProperty('--ilerleme', (gecen / toplamAdim).toFixed(4));
+    saatGuncelle();
   }
+
+  /* --- Süre planı ve sayaç ---------------------------------------------------
+     Her sahnenin data-sure değeri (saniye) o sahneye ayrılan süredir.
+     T: sayacı göster/gizle · Shift+T: sıfırla. Sayaç ilk sahneden çıkınca başlar.
+     "plan" o sahneye hangi dakikada gelinmesi gerektiğini gösterir; bir dakikadan
+     fazla geride kalınırsa sayaç amber olur.                                    */
+  var planBas = [], planToplam = 0;
+  sahneler.forEach(function (s) { planBas.push(planToplam); planToplam += parseInt(s.dataset.sure || 0, 10); });
+  function dk(sn) { sn = Math.max(0, Math.round(sn)); return Math.floor(sn / 60) + ':' + iki(sn % 60); }
+  var saatBas = null, saatEl = cerceve && cerceve.querySelector('.saat');
+  function saatGuncelle() {
+    if (!saatEl || simdi.i < 0) return;
+    var gecen = saatBas === null ? 0 : (Date.now() - saatBas) / 1000;
+    var plan = planBas[simdi.i] || 0;
+    saatEl.textContent = dk(gecen) + ' · plan ' + dk(plan);
+    saatEl.classList.toggle('geride', gecen - plan > 60);
+  }
+  setInterval(saatGuncelle, 1000);
 
   /* --- Genel bakış ---------------------------------------------------------- */
   var genel = document.getElementById('genel');
@@ -212,7 +234,8 @@
       var li = document.createElement('li'), b = document.createElement('button');
       var n = adimSayisi(s);
       b.innerHTML = '<span class="no">' + iki(i + 1) + '</span><span>' + (s.dataset.baslik || '') +
-        '</span><span class="adim">' + (n ? (n + 1) + ' ADIM' : '') + '</span>';
+        (s.hasAttribute('data-atlanabilir') ? ' <em class="atla">zaman yoksa atlanır</em>' : '') +
+        '</span><span class="adim">' + dk(planBas[i]) + (n ? ' · ' + (n + 1) + ' ADIM' : '') + '</span>';
       if (i === simdi.i) b.className = 'simdi';
       b.addEventListener('click', function () { genelAc(false); git(i, 0, i < simdi.i ? -1 : 1); });
       li.appendChild(b); liste.appendChild(li);
@@ -220,7 +243,7 @@
   }
   function genelAc(ac) {
     if (ac === undefined) ac = !document.body.classList.contains('genel');
-    if (ac) genelKur();
+    if (ac) { genelKur(); genel.querySelector('h2').textContent = 'Sahneler · plan ' + dk(planToplam); }
     document.body.classList.toggle('genel', ac);
   }
 
@@ -235,7 +258,8 @@
      İleri : → ↓ Boşluk PageDown Enter N      (sunum kumandaları PageDown/PageUp gönderir)
      Geri  : ← ↑ PageUp Backspace Shift+Boşluk P
      Home/End : ilk / son sahne      F : tam ekran      O veya Esc : genel bakış
-     B veya . : ekranı karart        rakam + Enter : o sahneye git               */
+     B veya . : ekranı karart        rakam + Enter : o sahneye git
+     T : süre sayacı (Shift+T sıfırlar)                                          */
   var tampon = '', tamponZ = null, bildirim = document.getElementById('bildirim');
   function tamponGoster() {
     bildirim.textContent = tampon ? 'Sahne ' + tampon + '  ↵' : '';
@@ -268,6 +292,10 @@
       case 'f': case 'F': tamEkran(); break;
       case 'o': case 'O': case 'Escape': genelAc(); break;
       case 'b': case 'B': case '.': document.body.classList.add('karart'); break;
+      case 't': case 'T':
+        if (e.shiftKey) { saatBas = simdi.i > 0 ? Date.now() : null; saatGuncelle(); }
+        else document.body.classList.toggle('saat-acik');
+        break;
       default: return;
     }
     e.preventDefault();
