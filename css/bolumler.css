@@ -318,3 +318,11 @@
 .kp-baslik { top: 362px; font-size: 172px; line-height: .86; }
 .kp-serit { top: 566px; width: 560px; }
 .kp-alt { top: 612px; font-size: 32px; font-stretch: 92%; color: rgba(255,255,255,.82); }
+
+/* ---------- SAYILAR: portal başına bir sayı ---------- */
+.sy-izgara { position: absolute; left: var(--kenar); right: var(--kenar); top: 286px; display: grid; grid-template-columns: repeat(4, 1fr); column-gap: 48px; row-gap: 26px; }
+.sy-izgara li { border-top: 2px solid var(--murekkep); padding-top: 14px; height: 186px; }
+.sy-izgara b { display: block; font-weight: 800; font-stretch: 64%; font-size: 92px; line-height: .9; letter-spacing: -.015em; color: var(--lacivert); font-variant-numeric: tabular-nums; }
+.sy-izgara strong { display: block; margin-top: 10px; font-family: var(--f-mono); font-weight: 500; font-size: 14.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--murekkep); }
+.sy-izgara span { display: block; margin-top: 5px; font-size: 20px; line-height: 1.25; color: var(--arduvaz); }
+.sy-not { position: absolute; left: var(--kenar); right: var(--kenar); top: 946px; font-family: var(--f-mono); font-size: 14px; letter-spacing: .03em; color: var(--soluk); }
