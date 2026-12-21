@@ -111,7 +111,7 @@
         var sayfa = document.createElement('div');
         sayfa.className = 'sayfa';
         var kopya = s.cloneNode(true);
-        kopya.removeAttribute('id');
+        /* kimlik korunur: sahneye özel stiller (#acilis, #web …) yazdırmada da geçerli olsun */
         kopya.classList.add('aktif');
         sayfa.appendChild(kopya);
         document.body.appendChild(sayfa);
