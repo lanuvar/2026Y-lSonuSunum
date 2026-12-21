@@ -47,7 +47,7 @@
         ] },
       { kod: 'C', ad: 'Personel', y: 590,
         d25: [
-          { x: 380,  yon: 'alt', ad: 'Personel Bilgi Sistemi', ozet: 'Personel kayıtları bu sisteme geçti.', kayit: true },
+          { x: 380,  yon: 'alt', ad: 'Personel Bilgi Sistemi', ozet: 'Personel kayıtları bu uygulamaya geçti.', kayit: true },
           { x: 537,  yon: 'ust', ad: 'Kısmi Zamanlı Mesai Planlama', ozet: 'Arayüz yenilendi.', kayit: true },
           { x: 695,  yon: 'alt', ad: 'Fazla Mesai Talep', ozet: 'Telefon ve tablette kullanılır hale geldi.',      kayit: true },
           { x: 852,  yon: 'ust', ad: 'Mesai Giriş–Çıkış (Kiosk)', rutin: true, kayit: false },
@@ -56,7 +56,7 @@
         d26: [
           { x: 1205, yon: 'ust', ad: 'Mesai Takip Portalı', ozet: 'İş ve mola ayrımı.',    durum: 'yayinda' },
           { x: 1336, yon: 'alt', ad: 'Geçiş Takip Portalı', ozet: 'Temmuz’da tasarlandı; kullanımda.',    durum: 'yayinda' },
-          { x: 1467, yon: 'ust', ad: 'İSG Risk Analizi Portalı', ozet: 'Sistemsel sorunlar giderildi.', durum: 'yayinda' },
+          { x: 1467, yon: 'ust', ad: 'İSG Risk Analizi Portalı', ozet: 'Uygulamadaki sorunlar giderildi.', durum: 'yayinda' },
           { x: 1598, yon: 'alt', ad: 'İK Mülakat Değerlendirme', ozet: 'Ekim’de yayında.', durum: 'yayinda' },
           { x: 1730, yon: 'ust', ad: 'Faaliyet Raporu Portalı', ozet: 'Mart’ta kuruldu.', durum: 'yayinda' }
         ] },
