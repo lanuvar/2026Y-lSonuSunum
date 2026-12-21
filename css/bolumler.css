@@ -288,3 +288,7 @@
 .dp-govde li .soluk-not { font-family: var(--f-mono); font-size: 15px; letter-spacing: .12em; text-transform: uppercase; color: var(--soluk); margin-left: 10px; vertical-align: 3px; }
 .tur .tur-yan .giris b { font-weight: 800; color: inherit; }
 [data-tema="koyu"].tur .tur-yan .giris b { color: #fff; }
+
+/* Durum: ikinci sütun da tamamlananlar (yeşil nokta) */
+.du-kolon.k2.tamam h3 i { background: var(--yesil); border: 0; }
+.du-kolon.k2.tamam li span { color: var(--soluk); }
