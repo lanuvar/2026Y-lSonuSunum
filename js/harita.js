@@ -9,8 +9,6 @@
      yon    : etiket hattın 'ust'ünde mi 'alt'ında mı
      kayit  : (2025 durakları) 2026 raporunda bu sistemle ilgili kayıt var mı
      rutin  : (2025 durakları) sistem değil, rutin sorumluluk (kare ile çizilir)
-     koken  : (2026 durakları) 'belirsiz' → 2025 sunumunda yoktu ama 2026'da kurulduğu
-              raporda yazmıyor; amber yerine gri-mavi çizilir
      durum  : (2026 durakları) 'yayinda' | 'test'
      not    : etiketin altındaki küçük açıklama
      ozet   : bölüm açılışındaki hat sahnesinde durağın yanında görünen tek cümle
@@ -41,10 +39,10 @@
           { x: 884,  yon: 'alt', ad: 'Satın Alma ve Talep Portalı', ozet: 'Mükerrer talep bitti.', kayit: true }
         ],
         d26: [
-          { x: 1220, yon: 'alt', ad: 'Engineer Hub Portalı', ozet: '3D baskı talebi ayrıldı.',  durum: 'yayinda', koken: 'belirsiz' },
+          { x: 1220, yon: 'alt', ad: 'Engineer Hub Portalı', ozet: '3D baskı talebi ayrıldı.',  durum: 'yayinda' },
           { x: 1390, yon: 'ust', ad: 'Bütçe Yönetim Portalı', ozet: 'Satın alma süreçleri buradan kontrol ediliyor.', durum: 'yayinda' },
           { x: 1560, yon: 'alt', ad: 'Stok Takip', ozet: 'Demirbaş ve sarf takibi.',            durum: 'yayinda' },
-          { x: 1730, yon: 'ust', ad: 'NextLevel Talep', ozet: 'Takım seçimi, Excel çıktısı.',       durum: 'yayinda', koken: 'belirsiz' }
+          { x: 1730, yon: 'ust', ad: 'NextLevel Talep', ozet: 'Takım seçimi, Excel çıktısı.',       durum: 'yayinda' }
         ] },
       { kod: 'C', ad: 'Personel', y: 590,
         d25: [
@@ -55,9 +53,9 @@
           { x: 1010, yon: 'alt', ad: 'Araç Takip', ozet: 'Çoklu araç, muayene hatırlatması.',             kayit: true }
         ],
         d26: [
-          { x: 1205, yon: 'ust', ad: 'Mesai Takip Portalı', ozet: 'İş ve mola ayrımı.',    durum: 'yayinda', koken: 'belirsiz' },
+          { x: 1205, yon: 'ust', ad: 'Mesai Takip Portalı', ozet: 'İş ve mola ayrımı.',    durum: 'yayinda' },
           { x: 1336, yon: 'alt', ad: 'Geçiş Takip Portalı', ozet: 'Temmuz’da tasarlandı; kullanımda.',    durum: 'yayinda' },
-          { x: 1467, yon: 'ust', ad: 'İSG Risk Analizi Portalı', ozet: 'Sistemsel sorunlar giderildi.', durum: 'yayinda', koken: 'belirsiz' },
+          { x: 1467, yon: 'ust', ad: 'İSG Risk Analizi Portalı', ozet: 'Sistemsel sorunlar giderildi.', durum: 'yayinda' },
           { x: 1598, yon: 'alt', ad: 'İK Mülakat Değerlendirme', ozet: 'Ekim’de yayında.', durum: 'yayinda' },
           { x: 1730, yon: 'ust', ad: 'Faaliyet Raporu Portalı', ozet: 'Mart’ta kuruldu.', durum: 'yayinda' }
         ] },
@@ -112,7 +110,7 @@
       var from = yeni ? 1 : 0;
       var gecikme = yeni ? 0.35 + i * 0.16 : 0.25 + i * 0.07;
       var r = d.buyuk ? 15 : 10;
-      var sinif = 'h-durak ' + (yeni ? 'd26 ' + d.durum : 'd25 ' + (d.kayit ? 'kayitli' : 'kayitsiz')) + (d.buyuk ? ' buyuk' : '') +
+      var sinif = 'h-durak ' + (yeni ? 'd26 ' + d.durum : 'd25 ' + (d.kayit ? 'kayitli' : '')) + (d.buyuk ? ' buyuk' : '') +
         (d.rutin ? ' rutin' : '') + (d.koken === 'belirsiz' ? ' belirsiz' : '');
       if (!yeni && d.kayit) {       /* 3. adımda beliren amber halka */
         var halka = svg('circle', { cx: d.x, cy: h.y, r: 17, 'class': 'h-halka', 'data-from': 2 });
@@ -127,7 +125,7 @@
       sira++;
 
       if (!etiketli) return;
-      var e = html('div', 'h-etiket ' + d.yon + (yeni ? ' e26' : ' e25') + (d.buyuk ? ' buyuk' : '') + (!yeni && !d.kayit ? ' kayitsiz' : ''));
+      var e = html('div', 'h-etiket ' + d.yon + (yeni ? ' e26' : ' e25') + (d.buyuk ? ' buyuk' : ''));
       e.style.left = d.x + 'px';
       e.style.top = (d.yon === 'ust' ? h.y - (d.buyuk ? 26 : 21) : h.y + (d.buyuk ? 26 : 21)) + 'px';
       e.dataset.from = from;
@@ -138,9 +136,6 @@
         var n = html('span', 'not', d.not);
         if (!yeni) { n.dataset.from = 2; n.classList.add('sonradan'); }
         ic.appendChild(n);
-      }
-      if (!yeni && !d.kayit) {
-        var y = html('span', 'not sonradan', '2026 kaydı yok'); y.dataset.from = 2; ic.appendChild(y);
       }
       e.appendChild(ic);
       if (d.kimlik) e.id = 'durak-' + d.kimlik;
@@ -223,7 +218,7 @@
     liste.forEach(function (d, i) {
       if (!d.merkez) {
         var r = d.buyuk ? 17 : 12, g = (d.y25 ? 0.3 : 1.0) + i * 0.09;
-        var sinif = 'h-durak ' + (d.y25 ? 'd25 ' + (d.kayit ? 'kayitli' : 'kayitsiz') : 'd26 ' + d.durum) +
+        var sinif = 'h-durak ' + (d.y25 ? 'd25 kayitli' : 'd26 ' + d.durum) +
           (d.buyuk ? ' buyuk' : '') + (d.koken === 'belirsiz' ? ' belirsiz' : '');
         var c = d.rutin
           ? svg('rect', { x: d.x - r, y: Y - r, width: 2 * r, height: 2 * r, rx: 3, 'class': sinif, 'data-from': 0 })
@@ -231,16 +226,16 @@
         c.style.setProperty('--d', g + 's'); cizim.appendChild(c);
       }
       var ust = n > 5 ? i % 2 === 0 : false;
-      var el = html('div', 'hd ' + (ust ? 'ust' : 'alt') + (d.y25 && !d.kayit ? ' kayitsiz' : '') + (d.merkez ? ' merkez' : ''));
+      var el = html('div', 'hd ' + (ust ? 'ust' : 'alt') + (d.merkez ? ' merkez' : ''));
       el.style.left = (d.merkez ? X0 : d.x) + 'px'; el.style.top = Y + 'px';
       var gen = n > 5 ? Math.min(340, Math.round(ara * 2 - 36)) : Math.min(360, Math.round(ara - 36));
       el.style.setProperty('--gen', gen + 'px');
       var ic = html('div', 'ic');
       var tur = d.merkez ? 'merkez' : d.y25 ? (d.rutin ? 'mevcut · rutin' : 'mevcut') :
-        d.koken === 'belirsiz' ? 'önceki listede yoktu' : 'yeni';
+        'yeni';
       var t = html('span', 'tur' + (d.y25 || d.merkez ? '' : d.koken === 'belirsiz' ? ' belirsiz' : ' y26'), tur);
       var ad = html('b', 'ad', d.ad);
-      var oz = html('span', 'ozet', d.ozet || (d.y25 && !d.kayit ? '2026 raporunda kayıt yok.' : ''));
+      var oz = html('span', 'ozet', d.ozet || '');
       oz.dataset.from = 1; oz.className += ' rv duz'; oz.style.setProperty('--d', (0.05 * i) + 's');
       ic.appendChild(t); ic.appendChild(ad); ic.appendChild(oz);
       el.appendChild(ic);

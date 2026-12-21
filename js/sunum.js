@@ -5,7 +5,7 @@
    Sahne  : <section class="sahne" data-baslik="..." data-tema="acik|koyu">
    Adım   : sahne içinde data-from="n" (ve isteğe bağlı data-until="m")
    Adres  : index.html#3 (3. sahne) · index.html#3.2 (3. sahnenin 2. adımı)
-   Modlar : ?sabit  → animasyonsuz    ·    ?yazdir → her adım ayrı sayfa (PDF)
+   Modlar : ?sabit  → animasyonsuz    ·    ?yazdir → her adım ayrı sayfa (PDF) · ?yazdir=son → her sahnenin son hali
    ========================================================================== */
 (function () {
   'use strict';
@@ -107,7 +107,7 @@
     kok.classList.add('yazdir');
     sahneler.forEach(function (s) {
       var n = adimSayisi(s);
-      for (var k = 0; k <= n; k++) {
+      for (var k = (sorgu.get('yazdir') === 'son' ? n : 0); k <= n; k++) {
         var sayfa = document.createElement('div');
         sayfa.className = 'sayfa';
         var kopya = s.cloneNode(true);
