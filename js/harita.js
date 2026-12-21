@@ -11,6 +11,7 @@
      rutin  : (2025 durakları) sistem değil, rutin sorumluluk (kare ile çizilir)
      durum  : (2026 durakları) 'yayinda' | 'test'
      not    : etiketin altındaki küçük açıklama
+     hatDisi: true ise durak haritada kalır, bölüm açılışındaki hat sahnesinde gösterilmez
      ozet   : bölüm açılışındaki hat sahnesinde durağın yanında görünen tek cümle
    ========================================================================== */
 (function () {
@@ -46,7 +47,7 @@
         ] },
       { kod: 'C', ad: 'Personel', y: 590,
         d25: [
-          { x: 380,  yon: 'alt', ad: 'Personel Bilgi Sistemi', ozet: 'Telefon ve tablette kullanılır hale geldi.', kayit: true },
+          { x: 380,  yon: 'alt', ad: 'Personel Bilgi Sistemi', ozet: 'Personel kayıtları bu sisteme geçti.', kayit: true },
           { x: 537,  yon: 'ust', ad: 'Kısmi Zamanlı Mesai Planlama', ozet: 'Arayüz yenilendi.', kayit: true },
           { x: 695,  yon: 'alt', ad: 'Fazla Mesai Talep', ozet: 'Telefon ve tablette kullanılır hale geldi.',      kayit: true },
           { x: 852,  yon: 'ust', ad: 'Mesai Giriş–Çıkış (Kiosk)', rutin: true, kayit: false },
@@ -62,13 +63,13 @@
       { kod: 'D', ad: 'Web · topluluk', y: 725,
         d25: [
           { x: 380,  yon: 'alt', ad: 'Kurumsal Web Sitesi', ozet: 'Yeniden kuruldu.', rutin: true, kayit: true, not: '↻ yeniden kuruldu' },
-          { x: 695,  yon: 'ust', ad: 'Su Hackathonu Sitesi', ozet: 'Etkinlik sonrası sayfaya dönüştü.', kayit: true },
+          { x: 695,  yon: 'ust', ad: 'Su Hackathonu Sitesi', hatDisi: true, ozet: 'Etkinlik sonrası sayfaya dönüştü.', kayit: true },
           { x: 1010, yon: 'alt', ad: 'Topluluk Etkinlik Talep', ozet: 'Etkinlik notu, aylık süzgeç.', kayit: true }
         ],
         d26: [
-          { x: 1220, yon: 'ust', ad: 'Tarım İdeathonu Sitesi', ozet: 'Sıfırdan kuruldu.', durum: 'yayinda' },
+          { x: 1220, yon: 'ust', ad: 'Tarım İdeathonu Sitesi', hatDisi: true, ozet: 'Sıfırdan kuruldu.', durum: 'yayinda' },
           { x: 1390, yon: 'alt', ad: 'Mentör Platformu', ozet: 'Başvuru, atama, görüşme.',       durum: 'yayinda' },
-          { x: 1560, yon: 'ust', ad: 'KTP Yönetim Paneli', ozet: 'Formlar panelden.',     durum: 'yayinda' },
+          { x: 1560, yon: 'ust', ad: 'KTP Yönetim Paneli', ozet: 'Site, başvuru ve formlar panelden.',     durum: 'yayinda' },
           { x: 1730, yon: 'alt', ad: 'Yeni Kurumsal Web Sitesi', ozet: 'Yayında.', durum: 'yayinda' }
         ] },
       { kod: 'E', ad: 'Ortak katman', y: 860, yeni: true,
@@ -198,8 +199,8 @@
     if (!h) return;
     var Y = 610, X0 = 96, X1 = 1824;
     var liste = [];
-    h.d25.forEach(function (d) { liste.push({ ad: d.ad, ozet: d.ozet, y25: true, rutin: d.rutin, kayit: d.kayit }); });
-    h.d26.forEach(function (d) { liste.push({ ad: d.ad, ozet: d.ozet, durum: d.durum, koken: d.koken, buyuk: d.buyuk }); });
+    h.d25.forEach(function (d) { if (d.hatDisi) return; liste.push({ ad: d.ad, ozet: d.ozet, y25: true, rutin: d.rutin, kayit: d.kayit }); });
+    h.d26.forEach(function (d) { if (d.hatDisi) return; liste.push({ ad: d.ad, ozet: d.ozet, durum: d.durum, koken: d.koken, buyuk: d.buyuk }); });
     var n = liste.length, a = 290, b = 1670, ara = n > 1 ? (b - a) / (n - 1) : 0;
     var ilk26 = -1;
     liste.forEach(function (d, i) { d.x = Math.round(a + ara * i); if (ilk26 < 0 && !d.y25 && !d.merkez) ilk26 = i; });

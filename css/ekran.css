@@ -281,3 +281,6 @@
 #web.a2 .w-kaydir, #web.a3 .w-kaydir { transform: translateY(-100%); }
 #web .pencere.kucuk.w-p { --g: 310px; }
 #web .pencere.kucuk.w-e { --g: 495px; }
+.tur[data-adim="5"] .tur-notlar li:nth-child(5) { color: var(--murekkep); }
+[data-tema="koyu"].tur[data-adim="5"] .tur-notlar li:nth-child(5) { color: #fff; }
+.tur[data-adim="5"] .tur-notlar li:nth-child(5) .not-no { background: var(--amber); color: var(--murekkep); box-shadow: none; }

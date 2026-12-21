@@ -326,3 +326,23 @@
 .sy-izgara strong { display: block; margin-top: 10px; font-family: var(--f-mono); font-weight: 500; font-size: 14.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--murekkep); }
 .sy-izgara span { display: block; margin-top: 5px; font-size: 20px; line-height: 1.25; color: var(--arduvaz); }
 .sy-not { position: absolute; left: var(--kenar); right: var(--kenar); top: 946px; font-family: var(--f-mono); font-size: 14px; letter-spacing: .03em; color: var(--soluk); }
+
+/* ---------- DURUM: üç sütun (2026 başı · 2026 · 2027) ---------- */
+.uc-tablo { position: absolute; left: var(--kenar); right: var(--kenar); top: 296px; }
+.uc-satir {
+  display: grid; grid-template-columns: 210px 1fr 1.12fr 1fr; column-gap: 36px; align-items: start;
+  min-height: 76px; box-sizing: border-box; padding: 13px 0 12px; border-top: 1px solid rgba(15,27,61,.2);
+  font-size: 22px; line-height: 1.24;
+}
+.uc-satir.bas {
+  min-height: 0; border-top: 0; padding: 0 0 12px; border-bottom: 2px solid var(--murekkep);
+  font-family: var(--f-mono); font-size: 15px; letter-spacing: .14em; text-transform: uppercase; color: var(--soluk);
+}
+.uc-satir.bas span:nth-child(3) { color: #B45309; }
+.uc-satir.bas span:nth-child(4) { color: var(--lacivert); }
+.uc-satir.bas + .uc-satir { border-top: 0; }
+.uc-satir .konu { font-family: var(--f-mono); font-size: 15px; letter-spacing: .1em; text-transform: uppercase; color: var(--lacivert); padding-top: 5px; }
+.uc-satir .c1 { color: var(--soluk); }
+.uc-satir .c2 { position: relative; padding-left: 18px; }
+.uc-satir .c2::before { content: ""; position: absolute; left: 0; top: 5px; bottom: 5px; width: 4px; background: var(--amber); }
+.uc-satir .c3 { font-weight: 650; font-stretch: 92%; }
