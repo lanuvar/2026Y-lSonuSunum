@@ -34,7 +34,7 @@
           { x: 1220, yon: 'ust', ad: 'Takım Kontrol Portalı', ozet: 'Takımların giriş-çıkışı.', durum: 'yayinda' },
           { x: 1560, yon: 'ust', ad: 'Terminal Yönetim Sistemi', ozet: '18 Ekim’de kullanıma açıldı.', durum: 'yayinda', buyuk: true, kimlik: 'terminal' }
         ] },
-      { kod: 'B', ad: 'Malzeme · satın alma', y: 455,
+      { kod: 'B', ad: 'Malzeme · Satın Alma', y: 455,
         d25: [
           { x: 506,  yon: 'alt', ad: 'TYS Malzeme Portalı', ozet: 'Terminal’e taşındı.', kayit: true, not: '→ Terminal’e taşındı' },
           { x: 884,  yon: 'alt', ad: 'Satın Alma ve Talep Portalı', ozet: 'Mükerrer talep bitti.', kayit: true }
@@ -60,7 +60,7 @@
           { x: 1598, yon: 'alt', ad: 'İK Mülakat Değerlendirme', ozet: 'Ekim’de yayında.', durum: 'yayinda' },
           { x: 1730, yon: 'ust', ad: 'Faaliyet Raporu Portalı', ozet: 'Mart’ta kuruldu.', durum: 'yayinda' }
         ] },
-      { kod: 'D', ad: 'Web · topluluk', y: 725,
+      { kod: 'D', ad: 'Web · Topluluk', y: 725,
         d25: [
           { x: 380,  yon: 'alt', ad: 'Kurumsal Web Sitesi', ozet: 'Yeniden kuruldu.', rutin: true, kayit: true, not: '↻ yeniden kuruldu' },
           { x: 695,  yon: 'ust', ad: 'Su Hackathonu Sitesi', hatDisi: true, ozet: 'Etkinlik sonrası sayfaya dönüştü.', kayit: true },
@@ -72,7 +72,7 @@
           { x: 1560, yon: 'ust', ad: 'KTP Yönetim Paneli', ozet: 'Site, başvuru ve formlar panelden.',     durum: 'yayinda' },
           { x: 1730, yon: 'alt', ad: 'Yeni Kurumsal Web Sitesi', ozet: 'Yayında.', durum: 'yayinda' }
         ] },
-      { kod: 'E', ad: 'Ortak katman', y: 860, yeni: true,
+      { kod: 'E', ad: 'Ortak Katman', y: 860, yeni: true,
         d25: [],
         d26: [
           { x: 1220, yon: 'alt', ad: 'Kapsül Portal', ozet: '10 projeden 23 projeye; kendi sunucumuzda.', durum: 'yayinda' },
