@@ -346,3 +346,19 @@
 .uc-satir .c2 { position: relative; padding-left: 18px; }
 .uc-satir .c2::before { content: ""; position: absolute; left: 0; top: 5px; bottom: 5px; width: 4px; background: var(--amber); }
 .uc-satir .c3 { font-weight: 650; font-stretch: 92%; }
+
+/* ---------- İK: işe giriş / işten ayrılış çubukları ---------- */
+.iy-toplam p b.cik { color: #8A96B8; }
+.ig-eksen { position: absolute; left: var(--kenar); right: var(--kenar); top: 636px; height: 36px; border-top: 2px solid var(--murekkep); border-bottom: 2px solid var(--murekkep); }
+.ig-aylar li { position: absolute; top: 636px; width: 0; }
+.ig-aylar li span { position: absolute; left: -40px; width: 80px; top: 10px; text-align: center; font-family: var(--f-mono); font-size: 14px; letter-spacing: .14em; text-transform: uppercase; color: var(--murekkep); }
+.ig-aylar li i { position: absolute; left: -32px; width: 64px; height: calc(var(--n) * 10.5px); font-style: normal; }
+.ig-aylar li i.gir { bottom: 6px; background: var(--lacivert); transform-origin: bottom; }
+.ig-aylar li i.cik { top: 42px; background: #C7CEE0; transform-origin: top; }
+.ig-aylar li i b { position: absolute; left: -20px; right: -20px; text-align: center; font-weight: 800; font-stretch: 70%; font-size: 40px; line-height: 1; }
+.ig-aylar li i.gir b { bottom: 100%; margin-bottom: 8px; color: var(--lacivert); }
+.ig-aylar li i.cik b { top: 100%; margin-top: 8px; color: #6B789C; }
+.ig-lejant { position: absolute; left: var(--kenar); top: 336px; font-family: var(--f-mono); font-size: 14px; letter-spacing: .12em; text-transform: uppercase; color: var(--arduvaz); }
+.ig-lejant i { display: inline-block; width: 16px; height: 16px; margin-right: 10px; vertical-align: -2px; background: var(--lacivert); }
+.ig-lejant i.cik { background: #C7CEE0; }
+.ig-lejant span { margin-left: 36px; }
