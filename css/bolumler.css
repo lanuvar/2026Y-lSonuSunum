@@ -307,7 +307,6 @@
 .dp-govde li { font-size: 24px; padding: 16px 0; border-bottom: 0; }
 .dp-govde li + li::before { content: "·"; margin: 0 16px; color: var(--amber); font-weight: 700; }
 .dp-govde .pencere { left: 0; top: 150px; --g: 870px; }
-#dort .e-kaynak { left: 1650px; top: 944px; width: 174px; line-height: 1.6; }
 
 /* Durum: ortadaki öne çıkan madde */
 .du-one { padding: 20px 22px 22px; margin: 14px 0 6px; background: var(--lacivert); color: #fff; font-size: 21px; line-height: 1.3; }
