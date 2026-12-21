@@ -347,18 +347,27 @@
 .uc-satir .c2::before { content: ""; position: absolute; left: 0; top: 5px; bottom: 5px; width: 4px; background: var(--amber); }
 .uc-satir .c3 { font-weight: 650; font-stretch: 92%; }
 
-/* ---------- İK: işe giriş / işten ayrılış çubukları ---------- */
-.iy-toplam p b.cik { color: #8A96B8; }
-.ig-eksen { position: absolute; left: var(--kenar); right: var(--kenar); top: 636px; height: 36px; border-top: 2px solid var(--murekkep); border-bottom: 2px solid var(--murekkep); }
-.ig-aylar li { position: absolute; top: 636px; width: 0; }
-.ig-aylar li span { position: absolute; left: -40px; width: 80px; top: 10px; text-align: center; font-family: var(--f-mono); font-size: 14px; letter-spacing: .14em; text-transform: uppercase; color: var(--murekkep); }
-.ig-aylar li i { position: absolute; left: -32px; width: 64px; height: calc(var(--n) * 10.5px); font-style: normal; }
-.ig-aylar li i.gir { bottom: 6px; background: var(--lacivert); transform-origin: bottom; }
-.ig-aylar li i.cik { top: 42px; background: #C7CEE0; transform-origin: top; }
-.ig-aylar li i b { position: absolute; left: -20px; right: -20px; text-align: center; font-weight: 800; font-stretch: 70%; font-size: 40px; line-height: 1; }
-.ig-aylar li i.gir b { bottom: 100%; margin-bottom: 8px; color: var(--lacivert); }
-.ig-aylar li i.cik b { top: 100%; margin-top: 8px; color: #6B789C; }
-.ig-lejant { position: absolute; left: var(--kenar); top: 336px; font-family: var(--f-mono); font-size: 14px; letter-spacing: .12em; text-transform: uppercase; color: var(--arduvaz); }
-.ig-lejant i { display: inline-block; width: 16px; height: 16px; margin-right: 10px; vertical-align: -2px; background: var(--lacivert); }
-.ig-lejant i.cik { background: #C7CEE0; }
+/* ---------- İK: işe giriş / işten ayrılış, aylara göre ----------
+   Eksen sistem haritasındaki hat gibi çizilir: her ay bir durak. */
+#ik-yil .iy-toplam { top: 132px; }
+#ik-yil .iy-toplam p { margin-left: 0; padding: 0 0 0 34px; margin-left: 34px; border-left: 1px solid rgba(15,27,61,.2); text-align: left; vertical-align: top; }
+#ik-yil .iy-toplam p:first-child { border-left: 0; }
+#ik-yil .iy-toplam p b { font-size: 104px; color: var(--murekkep); }
+#ik-yil .iy-toplam p.vurgu b { color: var(--lacivert); }
+#ik-yil .iy-toplam p.vurgu::after { content: ""; display: block; height: 6px; margin-top: 10px; background: var(--amber); }
+#ik-yil .iy-toplam p b.cik { color: #8A96B8; }
+#ik-yil .iy-toplam span { margin-top: 26px; }
+.ig-eksen { position: absolute; left: var(--kenar); right: var(--kenar); top: 652px; height: 4px; border-radius: 2px; background: var(--lacivert); }
+.ig-aylar li { position: absolute; top: 654px; width: 0; }
+.ig-aylar li::before { content: ""; position: absolute; left: -9px; top: -9px; width: 18px; height: 18px; border-radius: 50%; background: var(--kagit); border: 4px solid var(--lacivert); box-sizing: border-box; }
+.ig-aylar li span { position: absolute; left: -40px; width: 80px; top: 18px; text-align: center; font-family: var(--f-mono); font-size: 13.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--soluk); }
+.ig-aylar li i { position: absolute; left: -27px; width: 54px; height: calc(var(--n) * 10px); font-style: normal; }
+.ig-aylar li i.gir { bottom: 20px; background: var(--lacivert); border-top: 6px solid var(--amber); box-sizing: border-box; min-height: 12px; }
+.ig-aylar li i.cik { top: 52px; border: 2px solid #8A96B8; border-top: 0; box-sizing: border-box; background: repeating-linear-gradient(135deg, rgba(138,150,184,.28) 0 2px, transparent 2px 9px); }
+.ig-aylar li i b { position: absolute; left: -30px; right: -30px; text-align: center; font-weight: 800; font-stretch: 64%; font-size: 46px; line-height: 1; letter-spacing: -.01em; }
+.ig-aylar li i.gir b { bottom: 100%; margin-bottom: 14px; color: var(--lacivert); }
+.ig-aylar li i.cik b { top: 100%; margin-top: 8px; font-size: 38px; color: #6B789C; }
+.ig-lejant { position: absolute; left: var(--kenar); top: 884px; font-family: var(--f-mono); font-size: 13.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--arduvaz); }
+.ig-lejant i { display: inline-block; width: 16px; height: 16px; margin-right: 10px; vertical-align: -2px; background: var(--lacivert); border-top: 4px solid var(--amber); box-sizing: border-box; }
+.ig-lejant i.cik { border: 2px solid #8A96B8; background: repeating-linear-gradient(135deg, rgba(138,150,184,.4) 0 2px, transparent 2px 6px); }
 .ig-lejant span { margin-left: 36px; }
