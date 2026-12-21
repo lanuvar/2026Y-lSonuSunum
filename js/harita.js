@@ -1,8 +1,8 @@
 /* ==========================================================================
    SİSTEM HARİTASI — veri + çizim
    Harita bir hat şeması gibi okunur: her hat bir faaliyet alanı, her durak bir
-   sistem. Lacivert bölüm 2025 sunumunda 2026 için planlanan sistemler, amber bölüm
-   yıl içinde plana eklenenler.
+   sistem. Lacivert bölüm 2026 başındaki sistemler, amber bölüm 2026'da kurulup
+   2027 döneminde kullanılacak olanlar.
 
    İÇERİĞİ DEĞİŞTİRMEK İÇİN yalnızca aşağıdaki HARITA nesnesini düzenleyin.
      x      : durağın yatay konumu (1920 genişlikte)
@@ -42,7 +42,7 @@
         ],
         d26: [
           { x: 1220, yon: 'alt', ad: 'Engineer Hub Portalı', ozet: '3D baskı talebi ayrıldı.',  durum: 'yayinda', koken: 'belirsiz' },
-          { x: 1390, yon: 'ust', ad: 'Bütçe Yönetim Portalı', ozet: 'Ağustos’ta kullanıma açıldı.', durum: 'yayinda' },
+          { x: 1390, yon: 'ust', ad: 'Bütçe Yönetim Portalı', ozet: 'Satın alma süreçleri buradan kontrol ediliyor.', durum: 'yayinda' },
           { x: 1560, yon: 'alt', ad: 'Stok Takip', ozet: 'Demirbaş ve sarf takibi.',            durum: 'yayinda' },
           { x: 1730, yon: 'ust', ad: 'NextLevel Talep', ozet: 'Takım seçimi, Excel çıktısı.',       durum: 'yayinda', koken: 'belirsiz' }
         ] },
@@ -55,10 +55,11 @@
           { x: 1010, yon: 'alt', ad: 'Araç Takip', ozet: 'Çoklu araç, muayene hatırlatması.',             kayit: true }
         ],
         d26: [
-          { x: 1220, yon: 'ust', ad: 'Mesai Takip Portalı', ozet: 'İş ve mola ayrımı.',    durum: 'yayinda', koken: 'belirsiz' },
-          { x: 1390, yon: 'alt', ad: 'Geçiş Takip Portalı', ozet: 'Temmuz’da tasarlandı; kullanımda.',    durum: 'yayinda' },
-          { x: 1560, yon: 'ust', ad: 'İSG Risk Analizi Portalı', ozet: 'Sistemsel sorunlar giderildi.', durum: 'yayinda', koken: 'belirsiz' },
-          { x: 1730, yon: 'alt', ad: 'İK Mülakat Değerlendirme', ozet: 'Ekim’de yayında.', durum: 'yayinda' }
+          { x: 1205, yon: 'ust', ad: 'Mesai Takip Portalı', ozet: 'İş ve mola ayrımı.',    durum: 'yayinda', koken: 'belirsiz' },
+          { x: 1336, yon: 'alt', ad: 'Geçiş Takip Portalı', ozet: 'Temmuz’da tasarlandı; kullanımda.',    durum: 'yayinda' },
+          { x: 1467, yon: 'ust', ad: 'İSG Risk Analizi Portalı', ozet: 'Sistemsel sorunlar giderildi.', durum: 'yayinda', koken: 'belirsiz' },
+          { x: 1598, yon: 'alt', ad: 'İK Mülakat Değerlendirme', ozet: 'Ekim’de yayında.', durum: 'yayinda' },
+          { x: 1730, yon: 'ust', ad: 'Faaliyet Raporu Portalı', ozet: 'Mart’ta kuruldu.', durum: 'yayinda' }
         ] },
       { kod: 'D', ad: 'Web · topluluk', y: 725,
         d25: [
@@ -75,7 +76,7 @@
       { kod: 'E', ad: 'Ortak katman', y: 860, yeni: true,
         d25: [],
         d26: [
-          { x: 1220, yon: 'alt', ad: 'Faaliyet Raporu Portalı', ozet: 'Mart’ta kuruldu.', durum: 'yayinda' },
+          { x: 1220, yon: 'alt', ad: 'Kapsül Portal', ozet: '10 projeden 23 projeye; kendi sunucumuzda.', durum: 'yayinda' },
           { x: 1560, yon: 'alt', ad: 'Kapsül Kimlik', ozet: 'Tek hesap, tek yetki.',           durum: 'yayinda' }
         ] }
     ]
@@ -202,7 +203,6 @@
     if (!h) return;
     var Y = 610, X0 = 96, X1 = 1824;
     var liste = [];
-    if (h.yeni) liste.push({ ad: HARITA.kapsul.ad, ozet: HARITA.kapsul.ozet, merkez: true });
     h.d25.forEach(function (d) { liste.push({ ad: d.ad, ozet: d.ozet, y25: true, rutin: d.rutin, kayit: d.kayit }); });
     h.d26.forEach(function (d) { liste.push({ ad: d.ad, ozet: d.ozet, durum: d.durum, koken: d.koken, buyuk: d.buyuk }); });
     var n = liste.length, a = 290, b = 1670, ara = n > 1 ? (b - a) / (n - 1) : 0;
@@ -236,8 +236,8 @@
       var gen = n > 5 ? Math.min(340, Math.round(ara * 2 - 36)) : Math.min(360, Math.round(ara - 36));
       el.style.setProperty('--gen', gen + 'px');
       var ic = html('div', 'ic');
-      var tur = d.merkez ? 'merkez' : d.y25 ? (d.rutin ? 'planlanan · rutin' : 'planlanan') :
-        d.koken === 'belirsiz' ? 'planda yoktu' : d.durum === 'test' ? '2026 · test' : '2026';
+      var tur = d.merkez ? 'merkez' : d.y25 ? (d.rutin ? 'mevcut · rutin' : 'mevcut') :
+        d.koken === 'belirsiz' ? 'önceki listede yoktu' : 'yeni';
       var t = html('span', 'tur' + (d.y25 || d.merkez ? '' : d.koken === 'belirsiz' ? ' belirsiz' : ' y26'), tur);
       var ad = html('b', 'ad', d.ad);
       var oz = html('span', 'ozet', d.ozet || (d.y25 && !d.kayit ? '2026 raporunda kayıt yok.' : ''));

@@ -292,3 +292,23 @@
 /* Durum: ikinci sütun da tamamlananlar (yeşil nokta) */
 .du-kolon.k2.tamam h3 i { background: var(--yesil); border: 0; }
 .du-kolon.k2.tamam li span { color: var(--soluk); }
+
+/* Portal önce/sonra: etiketlerin altında kısa özellik listeleri */
+#portal-ekran .os-etiket { width: 250px; }
+#portal-ekran .os-etiket.sonra { text-align: right; }
+.os-etiket ul { margin-top: 26px; border-top: 2px solid currentColor; }
+.os-etiket li { padding: 13px 0; border-bottom: 1px solid rgba(15,27,61,.18); font-family: var(--f-yazi); font-size: 21px; line-height: 1.25; letter-spacing: 0; text-transform: none; font-weight: 600; font-stretch: 90%; color: var(--arduvaz); }
+.os-etiket.sonra li { color: var(--murekkep); }
+
+/* Dört portal: madde listesi solda, canlı ekran sağda */
+.pencere.g19 { height: calc(var(--g) * .526 + 40px); }
+.dp-govde h3 { font-size: 46px; padding-bottom: 20px; }
+.dp-govde ul { display: flex; gap: 0; border-bottom: 1px solid rgba(15,27,61,.18); }
+.dp-govde li { font-size: 24px; padding: 16px 0; border-bottom: 0; }
+.dp-govde li + li::before { content: "·"; margin: 0 16px; color: var(--amber); font-weight: 700; }
+.dp-govde .pencere { left: 0; top: 150px; --g: 870px; }
+#dort .e-kaynak { left: 1650px; top: 944px; width: 174px; line-height: 1.6; }
+
+/* Durum: ortadaki öne çıkan madde */
+.du-one { padding: 20px 22px 22px; margin: 14px 0 6px; background: var(--lacivert); color: #fff; font-size: 21px; line-height: 1.3; }
+.du-one b { display: block; font-weight: 750; font-stretch: 78%; font-size: 38px; line-height: 1.05; margin-bottom: 8px; }
