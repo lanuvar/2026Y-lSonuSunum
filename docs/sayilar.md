@@ -27,7 +27,7 @@ Sunumu kullanmadan önce bu maddelerin bilinmesi gerekir.
 - **~200 CV ve ~160 ön görüşme (10. sahne):** Yıllık raporun haftalık özetlerinden toplanmış yaklaşık değerlerdir.
 - **58.047 saat (23. sahne):** Mola düşülmemiştir; saati eksik 311 kayıt toplamda yoktur.
 - **329 sürüş kaydı (23. sahne):** Tablodaki satır sayısıdır; kayıtların hepsinin 2026'ya ait olduğu doğrulanmadı.
-- **Personel Yönetim Portalı:** 24. sahnede "2026'da geçildi" denir; 2. sahnedeki haritada ve 12. sahnede aynı uygulama eski adıyla (Personel Bilgi Sistemi) ve 2026 başındaki uygulamalar arasında durur.
+- **Personel Yönetim Portalı:** 12. ve 24. sahnede bu adla geçer. 2. sahnedeki haritada ve 5. sahnedeki yıl başı listesinde aynı uygulama yıl başındaki adıyla (Personel Bilgi Sistemi) durur.
 
 ## Sahne sahne
 
