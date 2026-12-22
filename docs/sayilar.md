@@ -1,6 +1,6 @@
 # Sunumdaki sayılar ve kaynakları
 
-Bu dosya, 2026 Yıl Sonu Değerlendirmesi sunumunda geçen her sayının ne anlama geldiğini ve nereden alındığını sahne sahne listeler. Durum tarihi: 21 Aralık 2026.
+Bu dosya, 2026 Yıl Sonu Değerlendirmesi sunumunda geçen her sayının ne anlama geldiğini ve nereden alındığını sahne sahne listeler. Durum tarihi: 22 Aralık 2026.
 
 Sayfa numarası, bölüm sırası ve adım numarası gibi düzen sayıları (ör. notların başındaki 1, 2, 3) listeye alınmadı. Yıl ve dönem adları (2026, 2027) da veri değildir.
 
@@ -12,7 +12,8 @@ Sayfa numarası, bölüm sırası ve adım numarası gibi düzen sayıları (ör
 | 2025 sunumu | 2025 yıl sonu sunumu (`references/` klasöründeki 18 sayfalık PDF) |
 | Veri tablosu | İlgili portalın Google Drive'daki veri tablosu; 21 Aralık 2026'da yalnızca okunarak satırları sayıldı |
 | Canlı ekran | Ofisin 21 Aralık 2026'da canlı uygulamadan aldığı ekran görüntüsü |
-| Çizelgeler | Ofisin 2026 işe giriş ve işten ayrılış çizelgeleri (Excel dosyaları; depoda yer almaz) |
+| Çizelgeler | Ofisin 2026 işe giriş çizelgeleri (Excel dosyaları; depoda yer almaz) |
+| Ayrılış listesi | Ofisin "İşten Ayrılanlar \| İK" listesi (Excel dosyası; depoda yer almaz) |
 | Ofis | Ofisin sunum hazırlanırken doğrudan bildirdiği bilgi |
 | Harita | Sunumun kendi uygulama listesi (`js/harita.js`); 2025 sunumu ve yıllık rapordan derlendi |
 
@@ -21,8 +22,8 @@ Sayfa numarası, bölüm sırası ve adım numarası gibi düzen sayıları (ör
 Sunumu kullanmadan önce bu maddelerin bilinmesi gerekir.
 
 - **29 uygulama (2. sahne):** 12 + 17 toplamıdır. Kapsül Portal hem 12'nin hem 17'nin içinde sayılır; Terminal'e taşınan TYS Malzeme Portalı da 12'nin içindedir. "2027'de kullanılan uygulama" sayısı bundan küçüktür.
-- **Eylül 10 ve Ekim 21 işe giriş (10. sahne):** Çizelgelerde bu aylara ait giriş dosyası yoktur; sayılar ofisin bildirimidir.
-- **66 işten ayrılış (10. sahne):** Çizelgelerde 67 ayrı kişi vardır; birinin ayrılış tarihi 2025 yazdığı için sayılmadı. Kasım'daki üç liste ile 31 Ağustos'taki 18 kişilik listenin geçerliliği ofisçe teyit edilmedi.
+- **Eylül 10, Ekim 19 ve Aralık 12 işe giriş (10. sahne):** Sayılar ofisin bildirimidir. Çizelgelerde Eylül ve Ekim için giriş dosyası yoktur; Aralık için çizelgelerde 15 kişi görünür, ofis 12 olarak düzeltmiştir.
+- **73 işten ayrılış (10. sahne):** Ayrılış listesindeki kayıt sayısıdır; kişi sayısı 72'dir. Bir kişi listede iki ayrı tarihle (Şubat ve Temmuz) yer alır ve iki ayrılış olarak sayılmıştır.
 - **~200 CV ve ~160 ön görüşme (10. sahne):** Yıllık raporun haftalık özetlerinden toplanmış yaklaşık değerlerdir.
 - **58.047 saat (23. sahne):** Mola düşülmemiştir; saati eksik 311 kayıt toplamda yoktur.
 - **329 sürüş kaydı (23. sahne):** Tablodaki satır sayısıdır; kayıtların hepsinin 2026'ya ait olduğu doğrulanmadı.
@@ -77,27 +78,27 @@ Temmuz (sıfırdan başlangıç), 18 Ekim (kullanıma açılış) ve Aralık (k�
 |---|---|---|
 | ~200 | Yıl boyunca incelenen CV (Bilim Konya ve Kapsül) | Yıllık rapor, yaklaşık |
 | ~160 | Yıl boyunca yapılan ön görüşme | Yıllık rapor, yaklaşık |
-| 110 | 2026'da işe giren kişi: çizelgelerden 79 + Eylül ve Ekim için bildirilen 31 | Çizelgeler ve ofis |
-| 66 | 2026'da işten ayrılan kişi | Çizelgeler |
+| 105 | 2026'da işe giren kişi: çizelgelerden 64 + Eylül, Ekim ve Aralık için bildirilen 41 | Çizelgeler ve ofis |
+| 73 | 2026'da işten ayrılış kaydı | Ayrılış listesi |
 
 Aylara göre:
 
 | Ay | İşe giriş | Kaynak | İşten ayrılış | Kaynak |
 |---|---|---|---|---|
-| Ocak | 15 | Çizelgeler | 1 | Çizelgeler |
-| Şubat | 21 | Çizelgeler | 1 | Çizelgeler |
-| Mart | 7 | Çizelgeler | 2 | Çizelgeler |
-| Nisan | 1 | Çizelgeler | 2 | Çizelgeler |
-| Mayıs | – | – | 1 | Çizelgeler |
-| Haziran | – | – | 5 | Çizelgeler |
-| Temmuz | 6 | Çizelgeler | 2 | Çizelgeler |
-| Ağustos | – | – | 21 | Çizelgeler |
-| Eylül | 10 | Ofis | 6 | Çizelgeler |
-| Ekim | 21 | Ofis | 8 | Çizelgeler |
-| Kasım | 14 | Çizelgeler | 14 | Çizelgeler |
-| Aralık | 15 | Çizelgeler | 3 | Çizelgeler |
+| Ocak | 15 | Çizelgeler | 1 | Ayrılış listesi |
+| Şubat | 21 | Çizelgeler | 5 | Ayrılış listesi |
+| Mart | 7 | Çizelgeler | 2 | Ayrılış listesi |
+| Nisan | 1 | Çizelgeler | 2 | Ayrılış listesi |
+| Mayıs | – | – | 1 | Ayrılış listesi |
+| Haziran | – | – | 5 | Ayrılış listesi |
+| Temmuz | 6 | Çizelgeler | 3 | Ayrılış listesi |
+| Ağustos | – | – | 25 | Ayrılış listesi |
+| Eylül | 10 | Ofis | 6 | Ayrılış listesi |
+| Ekim | 19 | Ofis | 9 | Ayrılış listesi |
+| Kasım | 14 | Çizelgeler | 14 | Ayrılış listesi |
+| Aralık | 12 | Ofis | – | Ayrılış listesi |
 
-Sayım yöntemi: Her kişi kimlik numarasına göre bir kez sayıldı. Aynı listenin kopyaları ve güncellenmiş sürümleri tek sayıldı. Aralık'ta 14 kişinin giriş tarihi bir dosyada 9, güncel dosyada 10 Aralık'tır; tek giriş sayıldı. Hem 15 Ocak hem 5 Mart giriş kaydı olan bir kişi bir kez, Mart'ta sayıldı.
+Sayım yöntemi: İşe girişlerde her kişi kimlik numarasına göre bir kez sayıldı; aynı listenin kopyaları ve güncellenmiş sürümleri tek sayıldı. Hem 15 Ocak hem 5 Mart giriş kaydı olan bir kişi bir kez, Mart'ta sayıldı. İşten ayrılışlar ayrılış listesindeki "İşten Çıkış Tarihi" sütununa göre aylara dağıtıldı.
 
 ### 12. sahne — Hat C açılışı
 
@@ -192,5 +193,5 @@ Bu sahnede yeni sayı yoktur; hepsi önceki sahnelerden tekrar edilir.
 | 10 → 23 | Portal'daki proje | 5 |
 | 18 Ekim | Terminal'in kullanıma açılışı | 7 |
 | 210 / 827 / 38 | Terminal: takım, üye, kurum | 7 |
-| ~200 / ~160 / 110 / 66 | CV, ön görüşme, işe giriş, işten ayrılış | 10 |
+| ~200 / ~160 / 105 / 73 | CV, ön görüşme, işe giriş, işten ayrılış | 10 |
 | 1.268 / 9 | Faaliyet raporu kaydı, birim | 15 |
