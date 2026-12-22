@@ -1,86 +1,113 @@
 /* ==========================================================================
-   SİSTEM HARİTASI — veri + çizim
+   UYGULAMA HARİTASI — veri + çizim
    Harita bir hat şeması gibi okunur: her hat bir faaliyet alanı, her durak bir
-   sistem. Lacivert bölüm 2026 başındaki sistemler, amber bölüm 2026'da kurulup
-   2027 döneminde kullanılacak olanlar.
+   uygulama. Lacivert duraklar 2026 için hedeflenen 10 proje, amber duraklar
+   hedefin üstüne eklenenlerdir. Kapsül Portal bütün hatların çıktığı merkezdir
+   ve o da bir uygulama olarak sayılır.
 
    İÇERİĞİ DEĞİŞTİRMEK İÇİN yalnızca aşağıdaki HARITA nesnesini düzenleyin.
-     x      : durağın yatay konumu (1920 genişlikte)
-     yon    : etiket hattın 'ust'ünde mi 'alt'ında mı
-     kayit  : (2025 durakları) 2026 raporunda bu sistemle ilgili kayıt var mı
-     rutin  : (2025 durakları) sistem değil, rutin sorumluluk (kare ile çizilir)
-     durum  : (2026 durakları) 'yayinda' | 'test'
-     not    : etiketin altındaki küçük açıklama
-     hatDisi: true ise durak haritada kalır, bölüm açılışındaki hat sahnesinde gösterilmez
-     ozet   : bölüm açılışındaki hat sahnesinde durağın yanında görünen tek cümle
+   Sahnelerdeki sayılar (hedef, eklenen, toplam, Portal projesi, Portal dışı)
+   bu listeden otomatik sayılır; elle yazılmaz.
+     hedef    : hattın hedeflenen projeleri (2025 yıl sonu sunumundaki 10 proje)
+     eklenen  : 2026'da hedefin üstüne eklenenler
+     disarida : true ise uygulamanın Drive'daki "Canlıdaki Siteler" klasöründe
+                proje klasörü yoktur (3. adımda halka ile işaretlenir)
+     buyuk    : durak büyük çizilir
+     hatDisi  : true ise durak haritada kalır, bölüm açılışındaki hat sahnesinde gösterilmez
+     ozet     : bölüm açılışındaki hat sahnesinde durağın yanında görünen tek cümle
    ========================================================================== */
 (function () {
   'use strict';
 
   var HARITA = {
     kapsul: { x: 168, ad: 'Kapsül Portal', ozet: '10 projeden 23 projeye; kendi sunucumuzda.' },
-    ayrim: 1112,                       /* 2025 | 2026 çizgisi */
     hatlar: [
       { kod: 'A', ad: 'Takımlar', y: 320,
-        d25: [
-          { x: 380,  yon: 'alt', ad: 'Takım Yönetim Sistemi', ozet: 'Terminal olarak baştan yazıldı.', rutin: true, kayit: true,  not: '↻ Terminal olarak yeniden yazıldı' },
-          { x: 506,  yon: 'ust', ad: 'TYS Mobil Uygulama', ozet: 'Yeni servise bağlandı.',    rutin: true, kayit: true },
-          { x: 632,  yon: 'alt', ad: 'QR ve Turnike Geçişleri', ozet: 'Geçiş360 · 245 kişiye karekod.', rutin: true, kayit: true },
-          { x: 758,  yon: 'ust', ad: 'MT Doküman Gönderim',   kayit: false },
-          { x: 884,  yon: 'alt', ad: 'Takım Randevu Mail',    kayit: false },
-          { x: 1010, yon: 'ust', ad: 'Takım Değerlendirme ve Mail', kayit: false }
+        hedef: [
+          { ad: 'TYS Malzeme Portalı', ozet: 'Terminal’e taşındı.' },
+          { ad: 'MT Doküman Gönderim', disarida: true },
+          { ad: 'Randevu Mail Servisi' },
+          { ad: 'Mail Servisi' }
         ],
-        d26: [
-          { x: 1220, yon: 'ust', ad: 'Takım Kontrol Portalı', ozet: 'Takımların giriş-çıkışı.', durum: 'yayinda' },
-          { x: 1560, yon: 'ust', ad: 'Terminal Yönetim Sistemi', ozet: '18 Ekim’de kullanıma açıldı.', durum: 'yayinda', buyuk: true, kimlik: 'terminal' }
+        eklenen: [
+          { ad: 'Takım Kontrol Portalı', ozet: 'Takımların giriş-çıkışı.' },
+          { ad: 'Tüm Takım Bilgileri', hatDisi: true },
+          { ad: 'Terminal Yönetim Sistemi', ozet: '18 Ekim’de kullanıma açıldı.', buyuk: true, disarida: true, kimlik: 'terminal' }
         ] },
       { kod: 'B', ad: 'Malzeme · Satın Alma', y: 455,
-        d25: [
-          { x: 506,  yon: 'alt', ad: 'TYS Malzeme Portalı', ozet: 'Terminal’e taşındı.', kayit: true, not: '→ Terminal’e taşındı' },
-          { x: 884,  yon: 'alt', ad: 'Satın Alma ve Talep Portalı', ozet: 'Mükerrer talep bitti.', kayit: true }
+        hedef: [
+          { ad: 'Satın Alma ve Organizasyon', ozet: 'Mükerrer talep bitti.' }
         ],
-        d26: [
-          { x: 1220, yon: 'alt', ad: 'Engineer Hub Portalı', ozet: '3D baskı talebi ayrıldı.',  durum: 'yayinda' },
-          { x: 1390, yon: 'ust', ad: 'Bütçe Yönetim Portalı', ozet: 'Satın alma süreçleri buradan kontrol ediliyor.', durum: 'yayinda' },
-          { x: 1560, yon: 'alt', ad: 'Stok Takip', ozet: 'Demirbaş ve sarf takibi.',            durum: 'yayinda' },
-          { x: 1730, yon: 'ust', ad: 'NextLevel Talep', ozet: 'Takım seçimi, Excel çıktısı.',       durum: 'yayinda' }
+        eklenen: [
+          { ad: 'Bütçe Yönetimi (ilk sürüm)', hatDisi: true },
+          { ad: 'Bütçe Yönetim Portalı', ozet: 'Satın alma süreçleri buradan kontrol ediliyor.' },
+          { ad: 'Stok Takibi', hatDisi: true },
+          { ad: 'Depo Stok Takip Otomasyonu', hatDisi: true },
+          { ad: 'Yeni Stok', ozet: 'Demirbaş ve sarf takibi.' },
+          { ad: 'Engineer Hub', ozet: '3D baskı talebi ayrıldı.' },
+          { ad: 'NextLevel', ozet: 'Takım seçimi, Excel çıktısı.' }
         ] },
       { kod: 'C', ad: 'Personel', y: 590,
-        d25: [
-          { x: 380,  yon: 'alt', ad: 'Personel Bilgi Sistemi', ozet: 'Personel kayıtları bu uygulamaya geçti.', kayit: true },
-          { x: 537,  yon: 'ust', ad: 'Kısmi Zamanlı Mesai Planlama', ozet: 'Arayüz yenilendi.', kayit: true },
-          { x: 695,  yon: 'alt', ad: 'Fazla Mesai Talep', ozet: 'Telefon ve tablette kullanılır hale geldi.',      kayit: true },
-          { x: 852,  yon: 'ust', ad: 'Mesai Giriş–Çıkış (Kiosk)', rutin: true, kayit: false },
-          { x: 1010, yon: 'alt', ad: 'Araç Takip', ozet: 'Çoklu araç, muayene hatırlatması.',             kayit: true }
+        hedef: [
+          { ad: 'Personel Yönetim Portalı', ozet: 'Personel kayıtları bu uygulamaya geçti.', disarida: true },
+          { ad: 'Kısmi Zamanlı Mesai Planlama', ozet: 'Arayüz yenilendi.' },
+          { ad: 'Tam Zamanlı Fazla Mesai Talep', ozet: 'Telefon ve tablette kullanılır hale geldi.' },
+          { ad: 'Araç Takip Portalı', ozet: 'Çoklu araç, muayene hatırlatması.' }
         ],
-        d26: [
-          { x: 1205, yon: 'ust', ad: 'Mesai Takip Portalı', ozet: 'İş ve mola ayrımı.',    durum: 'yayinda' },
-          { x: 1336, yon: 'alt', ad: 'Geçiş Takip Portalı', ozet: 'Temmuz’da tasarlandı; kullanımda.',    durum: 'yayinda' },
-          { x: 1467, yon: 'ust', ad: 'İSG Risk Analizi Portalı', ozet: 'Uygulamadaki sorunlar giderildi.', durum: 'yayinda' },
-          { x: 1598, yon: 'alt', ad: 'İK Mülakat Değerlendirme', ozet: 'Ekim’de yayında.', durum: 'yayinda' },
-          { x: 1730, yon: 'ust', ad: 'Faaliyet Raporu Portalı', ozet: 'Mart’ta kuruldu.', durum: 'yayinda' }
+        eklenen: [
+          { ad: 'Mesai Yönetim Sistemi', ozet: 'İş ve mola ayrımı.' },
+          { ad: 'Tam Zamanlı Mesai Tablosu', hatDisi: true },
+          { ad: 'Geçiş Takip Sistemi', ozet: 'Temmuz’da tasarlandı; kullanımda.' },
+          { ad: 'İSG Risk Analizi', ozet: 'Uygulamadaki sorunlar giderildi.' },
+          { ad: 'Mülakat Otomasyon', ozet: 'Ekim’de yayında.', disarida: true },
+          { ad: 'Personel Kayıt Portalı', hatDisi: true, disarida: true },
+          { ad: 'Faaliyet Rapor Portalı', ozet: 'Mart’ta kuruldu.' }
         ] },
       { kod: 'D', ad: 'Web · Topluluk', y: 725,
-        d25: [
-          { x: 380,  yon: 'alt', ad: 'Kurumsal Web Sitesi', ozet: 'Yeniden kuruldu.', rutin: true, kayit: true, not: '↻ yeniden kuruldu' },
-          { x: 695,  yon: 'ust', ad: 'Su Hackathonu Sitesi', hatDisi: true, ozet: 'Etkinlik sonrası sayfaya dönüştü.', kayit: true },
-          { x: 1010, yon: 'alt', ad: 'Topluluk Etkinlik Talep', ozet: 'Etkinlik notu, aylık süzgeç.', kayit: true }
+        hedef: [
+          { ad: 'Eklem Topluluk Destek', ozet: 'Etkinlik notu, aylık süzgeç.' }
         ],
-        d26: [
-          { x: 1220, yon: 'ust', ad: 'Tarım İdeathonu Sitesi', hatDisi: true, ozet: 'Sıfırdan kuruldu.', durum: 'yayinda' },
-          { x: 1390, yon: 'alt', ad: 'Mentör Platformu', ozet: 'Başvuru, atama, görüşme.',       durum: 'yayinda' },
-          { x: 1560, yon: 'ust', ad: 'KTP Yönetim Paneli', ozet: 'Site, başvuru ve formlar panelden.',     durum: 'yayinda' },
-          { x: 1730, yon: 'alt', ad: 'Yeni Kurumsal Web Sitesi', ozet: 'Yayında.', durum: 'yayinda' }
+        eklenen: [
+          { ad: 'Teknik Gezi Portalı', ozet: 'Başvurular panelden.' },
+          { ad: 'Mentör Havuzu', ozet: 'Başvuru, atama, görüşme.' },
+          { ad: 'Gelişim Destek', hatDisi: true },
+          { ad: 'KTP Yönetim Paneli', ozet: 'Site, başvuru ve formlar panelden.', disarida: true },
+          { ad: 'Kurumsal Web Sitesi', ozet: 'Yeniden kuruldu.', disarida: true }
         ] },
       { kod: 'E', ad: 'Ortak Katman', y: 860, yeni: true,
-        d25: [],
-        d26: [
-          { x: 1220, yon: 'alt', ad: 'Kapsül Portal', ozet: '10 projeden 23 projeye; kendi sunucumuzda.', durum: 'yayinda' },
-          { x: 1560, yon: 'alt', ad: 'Kapsül Kimlik', ozet: 'Tek hesap, tek yetki.',           durum: 'yayinda' }
+        hedef: [],
+        eklenen: [
+          { ad: 'Kapsül Kimlik', ozet: 'Tek hesap, tek yetki.', disarida: true },
+          { ad: 'Kullanıcı Veri Tabanı' },
+          { ad: 'Bildirimler' },
+          { ad: 'Mail Otomasyon Portalı', ozet: '8.261 e-posta, 33 konu.' }
         ] }
     ]
   };
+
+  /* Yerleşim: her hattın durakları (önce hedef, sonra eklenen) tuvale eşit aralıkla dizilir. */
+  var SOL = 380, SAG = 1730;
+  var SAYI = { hedef: 0, eklenen: 1, disarida: 0 };          /* eklenen 1'den başlar: Kapsül Portal */
+  HARITA.hatlar.forEach(function (h) {
+    h.d25 = h.hedef; h.d26 = h.eklenen;
+    var hepsi = h.d25.concat(h.d26), n = hepsi.length;
+    hepsi.forEach(function (d, i) {
+      d.x = Math.round(n > 1 ? SOL + i * (SAG - SOL) / (n - 1) : SOL);
+      d.yon = i % 2 ? 'ust' : 'alt';
+      d.durum = 'yayinda';
+      if (d.disarida) SAYI.disarida++;
+    });
+    SAYI.hedef += h.d25.length; SAYI.eklenen += h.d26.length;
+  });
+  SAYI.toplam = SAYI.hedef + SAYI.eklenen;
+  SAYI.portal = SAYI.toplam - SAYI.disarida;
+  HARITA.sayi = SAYI;
   window.HARITA = HARITA;
+  /* Sahnelerdeki sayılar: <b data-sayi="toplam"></b> */
+  Array.prototype.forEach.call(document.querySelectorAll('[data-sayi]'), function (el) {
+    var v = SAYI[el.dataset.sayi];
+    if (v !== undefined) el.textContent = v;
+  });
 
   var NS = 'http://www.w3.org/2000/svg';
   function svg(ad, oz) {
@@ -111,10 +138,9 @@
       var from = yeni ? 1 : 0;
       var gecikme = yeni ? 0.35 + i * 0.16 : 0.25 + i * 0.07;
       var r = d.buyuk ? 15 : 10;
-      var sinif = 'h-durak ' + (yeni ? 'd26 ' + d.durum : 'd25 ' + (d.kayit ? 'kayitli' : '')) + (d.buyuk ? ' buyuk' : '') +
-        (d.rutin ? ' rutin' : '') + (d.koken === 'belirsiz' ? ' belirsiz' : '');
-      if (!yeni && d.kayit) {       /* 3. adımda beliren amber halka */
-        var halka = svg('circle', { cx: d.x, cy: h.y, r: 17, 'class': 'h-halka', 'data-from': 2 });
+      var sinif = 'h-durak ' + (yeni ? 'd26 ' + d.durum : 'd25') + (d.buyuk ? ' buyuk' : '');
+      if (d.disarida) {             /* 3. adımda beliren halka: Portal proje klasörü dışındaki uygulama */
+        var halka = svg('circle', { cx: d.x, cy: h.y, r: d.buyuk ? 23 : 17, 'class': 'h-halka' + (yeni ? ' y' : ''), 'data-from': 2 });
         halka.style.setProperty('--d', (0.1 + (sira % 14) * 0.06) + 's');
         cizim.appendChild(halka);
       }
@@ -145,8 +171,8 @@
 
     /* Hatlar (duraklardan önce çizilir ki duraklar üstte kalsın) */
     HARITA.hatlar.forEach(function (h, hi) {
-      var son25 = h.d25.length ? h.d25[h.d25.length - 1].x : null;
       var son26 = h.d26[h.d26.length - 1].x;
+      var son25 = h.d25.length ? Math.round((h.d25[h.d25.length - 1].x + h.d26[0].x) / 2) : null;
       if (h.yeni) {
         hat('M' + kx + ' ' + (sonY + 18) + ' V' + (h.y - 26) + ' Q' + kx + ' ' + h.y + ' ' + (kx + 26) + ' ' + h.y + ' H' + son26,
             'h26', 1, 0.5);
@@ -199,7 +225,7 @@
     if (!h) return;
     var Y = 610, X0 = 96, X1 = 1824;
     var liste = [];
-    h.d25.forEach(function (d) { if (d.hatDisi) return; liste.push({ ad: d.ad, ozet: d.ozet, y25: true, rutin: d.rutin, kayit: d.kayit }); });
+    h.d25.forEach(function (d) { if (d.hatDisi) return; liste.push({ ad: d.ad, ozet: d.ozet, y25: true }); });
     h.d26.forEach(function (d) { if (d.hatDisi) return; liste.push({ ad: d.ad, ozet: d.ozet, durum: d.durum, koken: d.koken, buyuk: d.buyuk }); });
     var n = liste.length, a = 290, b = 1670, ara = n > 1 ? (b - a) / (n - 1) : 0;
     var ilk26 = -1;
@@ -232,8 +258,7 @@
       var gen = n > 5 ? Math.min(340, Math.round(ara * 2 - 36)) : Math.min(360, Math.round(ara - 36));
       el.style.setProperty('--gen', gen + 'px');
       var ic = html('div', 'ic');
-      var tur = d.merkez ? 'merkez' : d.y25 ? (d.rutin ? 'mevcut · rutin' : 'mevcut') :
-        'yeni';
+      var tur = d.merkez ? 'merkez' : d.y25 ? 'hedef' : 'eklendi';
       var t = html('span', 'tur' + (d.y25 || d.merkez ? '' : d.koken === 'belirsiz' ? ' belirsiz' : ' y26'), tur);
       var ad = html('b', 'ad', d.ad);
       var oz = html('span', 'ozet', d.ozet || '');

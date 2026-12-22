@@ -42,7 +42,7 @@
   </section>
 
   <!-- =====================================================================
-       02 · HARİTA — 2026 başındaki uygulamalar ve 2027 dönemine eklenenler (3 adım)
+       02 · HARİTA — hedeflenen 10 proje, eklenenler ve bugünkü toplam (3 adım)
        Durakların içeriği js/harita.js dosyasındadır.
        ===================================================================== -->
   <section class="sahne" id="harita" data-sure="75" data-tema="acik"
@@ -51,38 +51,32 @@
     <header class="h-ust">
       <p class="ust-yazi rv" data-from="0">2026’dan 2027’ye</p>
       <div class="h-basliklar">
-        <h2 class="baslik rv" data-from="0" data-until="0" style="--d:.1s">2026’ya bu uygulamalarla girdik.</h2>
-        <h2 class="baslik rv" data-from="1" data-until="1">2027’ye bunlarla giriyoruz.</h2>
-        <h2 class="baslik rv" data-from="2">Mevcut uygulamalar da yenilendi.</h2>
+        <h2 class="baslik rv" data-from="0" data-until="0" style="--d:.1s">2026’ya <span data-sayi="hedef">10</span> proje hedefiyle girdik.</h2>
+        <h2 class="baslik rv" data-from="1" data-until="1">2027’ye <span data-sayi="toplam">37</span> uygulamayla giriyoruz.</h2>
+        <h2 class="baslik rv" data-from="2"><span data-sayi="portal">29</span>’u Portal projesi, <span data-sayi="disarida">8</span>’i Portal’ın dışında.</h2>
       </div>
     </header>
 
-    <!-- Sayılar Kapsül Portal sahnesiyle (5. sahne) aynıdır: yıl başında 10 proje, yıl içinde 15 eklendi,
-         yıl başındakilerden 8'i sürüyor, bugün 23. Harita Portal dışındaki uygulamaları da gösterir. -->
+    <!-- Sayılar haritadaki duraklardan otomatik sayılır (js/harita.js); buradaki rakamlar yalnızca yedektir.
+         Hangi uygulamanın nereye sayıldığı docs/sayilar.md dosyasında listelidir. -->
     <ul class="h-sayilar">
-      <li class="rv" data-from="0" data-until="0" style="--d:.5s"><b>10</b><span>proje · 2026 başında<br>Kapsül Portal’da</span></li>
-      <li class="rv" data-from="0" data-until="0" style="--d:.6s"><b>5</b><span>rutin sorumluluk<br>bakım, güncelleme, işletim</span></li>
+      <li class="rv" data-from="0" data-until="0" style="--d:.5s"><b data-sayi="hedef">10</b><span>proje · 2026 için hedeflendi<br>2025 yıl sonu sunumu</span></li>
     </ul>
     <ul class="h-sayilar">
-      <li class="rv yeni" data-from="1" data-until="1" style="--d:.9s"><b>15</b><span>proje · 2026’da<br>Portal’a eklendi</span></li>
-      <li class="rv" data-from="1" data-until="1" style="--d:1s"><b>23</b><span>proje · 2027’ye girerken<br>Kapsül Portal’da</span></li>
+      <li class="rv yeni" data-from="1" data-until="1" style="--d:.9s"><b data-sayi="eklenen">27</b><span>uygulama · hedefin<br>üstüne eklendi</span></li>
+      <li class="rv" data-from="1" data-until="1" style="--d:1s"><b data-sayi="toplam">37</b><span>uygulama · 2027’ye<br>girerken</span></li>
     </ul>
     <ul class="h-sayilar">
-      <li class="rv" data-from="2" style="--d:.5s"><b>9</b><span>mevcut uygulama<br>2026’da geliştirildi</span></li>
-      <li class="rv" data-from="2" style="--d:.6s"><b>4</b><span>rutin sorumluluk<br>2026’da geliştirildi</span></li>
+      <li class="rv" data-from="2" style="--d:.5s"><b data-sayi="portal">29</b><span>Portal için açılan proje<br>Drive’daki canlı klasörler</span></li>
+      <li class="rv yeni" data-from="2" style="--d:.6s"><b data-sayi="disarida">8</b><span>uygulama · Portal proje<br>klasörlerinin dışında</span></li>
     </ul>
-
-    <span class="h-yil rv duz" data-from="0" style="left:380px">2026</span>
-    <span class="h-yil y26 rv duz" data-from="1" style="left:1220px">2027</span>
-    <span class="h-ayrim rv duz" data-from="1"></span>
 
     <div class="harita" data-harita="tam"></div>
 
     <ul class="h-aciklama rv duz" data-from="0" style="--d:.8s">
-      <li><i class="n d25"></i>2026 başındaki uygulama</li>
-      <li><i class="n d25 kare"></i>rutin sorumluluk</li>
-      <li class="rv duz" data-from="1"><i class="n d26"></i>2026’da kuruldu</li>
-      <li class="rv duz" data-from="2"><i class="n halka"></i>2026’da geliştirildi</li>
+      <li><i class="n d25"></i>2026 için hedeflenen proje</li>
+      <li class="rv duz" data-from="1"><i class="n d26"></i>hedefin üstüne eklendi</li>
+      <li class="rv duz" data-from="2"><i class="n halka"></i>Portal proje klasörlerinin dışında</li>
     </ul>
   </section>
 
@@ -453,7 +447,7 @@
            data-baslik="Hat C · Personel Uygulamaları" data-bolum="Hat C · Personel Uygulamaları">
     <p class="ust-yazi rv" data-from="0">Hat C</p>
     <h2 class="baslik rv" data-from="0" style="--d:.1s">Personel Uygulamaları</h2>
-    <p class="hat-giris rv" data-from="0" style="--d:.25s">Personel Bilgi Sistemi’ne geçtik; mesai, geçiş, araç ve mülakat aynı hatta.</p>
+    <p class="hat-giris rv" data-from="0" style="--d:.25s">Personel Yönetim Portalı’na geçtik; mesai, geçiş, araç ve mülakat aynı hatta.</p>
     <div class="hat" data-hat="C"></div>
   </section>
 
