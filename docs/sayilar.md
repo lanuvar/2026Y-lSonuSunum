@@ -21,13 +21,13 @@ Sayfa numarası, bölüm sırası ve adım numarası gibi düzen sayıları (ör
 
 Sunumu kullanmadan önce bu maddelerin bilinmesi gerekir.
 
-- **29 uygulama (2. sahne):** 12 + 17 toplamıdır. Kapsül Portal hem 12'nin hem 17'nin içinde sayılır; Terminal'e taşınan TYS Malzeme Portalı da 12'nin içindedir. "2027'de kullanılan uygulama" sayısı bundan küçüktür.
+- **Harita ve Portal sayıları (2. sahne):** Sayılar Kapsül Portal'daki proje sayılarıdır (10, 15, 23). Haritanın kendisi Portal dışındaki uygulamaları da (web siteleri, mobil uygulama, Kapsül Kimlik) gösterir; haritadaki durak sayısı bu sayılarla aynı değildir.
 - **Eylül 10, Ekim 19 ve Aralık 12 işe giriş (10. sahne):** Sayılar ofisin bildirimidir. Çizelgelerde Eylül ve Ekim için giriş dosyası yoktur; Aralık için çizelgelerde 15 kişi görünür, ofis 12 olarak düzeltmiştir.
 - **73 işten ayrılış (10. sahne):** Ayrılış listesindeki kayıt sayısıdır; kişi sayısı 72'dir. Bir kişi listede iki ayrı tarihle (Şubat ve Temmuz) yer alır ve iki ayrılış olarak sayılmıştır.
 - **~200 CV ve ~160 ön görüşme (10. sahne):** Yıllık raporun haftalık özetlerinden toplanmış yaklaşık değerlerdir.
 - **58.047 saat (23. sahne):** Mola düşülmemiştir; saati eksik 311 kayıt toplamda yoktur.
 - **329 sürüş kaydı (23. sahne):** Tablodaki satır sayısıdır; kayıtların hepsinin 2026'ya ait olduğu doğrulanmadı.
-- **Personel Bilgi Sistemi:** 24. sahnede "2026'da geçildi" denir, 2. sahnedeki haritada ise 2026 başındaki uygulamalar arasında durur.
+- **Personel Yönetim Portalı:** 24. sahnede "2026'da geçildi" denir; 2. sahnedeki haritada ve 12. sahnede aynı uygulama eski adıyla (Personel Bilgi Sistemi) ve 2026 başındaki uygulamalar arasında durur.
 
 ## Sahne sahne
 
@@ -35,10 +35,10 @@ Sunumu kullanmadan önce bu maddelerin bilinmesi gerekir.
 
 | Sayı | Ne | Kaynak |
 |---|---|---|
-| 12 | 2026 başındaki uygulama: Kapsül Portal ve hatlardaki 11 uygulama (11 portal + 1 etkinlik sitesi) | Harita; 2025 sunumu |
+| 10 | 2026 başında Kapsül Portal'daki proje | 2025 sunumu (5. sahne ile aynı) |
 | 5 | 2026 başındaki rutin sorumluluk (haritada kare ile çizilenler) | Harita; 2025 sunumu |
-| 17 | 2026'da kurulan ya da yeniden kurulan uygulama: Takımlar 2, Malzeme · Satın Alma 4, Personel 5, Web · Topluluk 4, Ortak Katman 2 | Harita; yıllık rapor |
-| 29 | 2027'ye girerken uygulama sayısı: 12 + 17 | Hesap |
+| 15 | 2026'da Portal'a eklenen proje: bugünkü 23 projeden yıl başında da bulunan 8'i çıkınca kalan | Portal'ın 17 Aralık 2026 tarihli ekranı |
+| 23 | 2027'ye girerken Kapsül Portal'daki proje | Portal'ın 17 Aralık 2026 tarihli ekranı (5. sahne ile aynı) |
 | 9 | 2026'da geliştirilen mevcut uygulama: Kapsül Portal ve raporda kaydı olan 8 uygulama | Harita; yıllık rapor |
 | 4 | 2026'da geliştirilen rutin sorumluluk | Harita; yıllık rapor |
 
