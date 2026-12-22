@@ -26,7 +26,7 @@ Fare hareket ettirilince sağ üstte düğmeler belirir. Dokunmatik ekranda sola
 
 ## Yedekler
 - **Animasyonsuz:** `index.html?sabit`
-- **PDF:** `index.html?yazdir` adresini açın, tarayıcıdan Yazdır → "PDF olarak kaydet" (kenar boşluğu yok, arka plan grafikleri açık). Her adım bir sayfa olur.
+- **PDF:** Hazır PDF `yedek/2026-yil-sonu-sunumu.pdf` dosyasıdır (25 sayfa, her sahne bir sayfa, PDF'e özel düzen). Sunum değişince yeniden üretmek için `araclar/pdf/` klasöründeki üç betik sırayla çalıştırılır: `yakala.js` (grafik sahnelerin görüntüsü), `uret.py` (sayfalar), `yazdir.js` (PDF). Betikler Playwright ister. Tarayıcıdan almak isterseniz `index.html?yazdir=son` adresini açıp Yazdır → "PDF olarak kaydet" de kullanılabilir.
 
 ## İçeriği değiştirmek
 - Metinler: `index.html`. Her sahne bir `<section class="sahne">` bloğudur; başında ne olduğu yazıyor.
