@@ -295,10 +295,3 @@
 #terminal .t-zaman { border-top-color: transparent; transition: border-color .5s linear; }
 #terminal.a1 .t-zaman { border-top-color: var(--murekkep); }
 #terminal .t-zaman { top: 620px; }
-
-/* Harita: Portal proje klasörlerinin dışındaki uygulamalar (3. adımdaki halka) */
-.h-halka.y { stroke: var(--murekkep); }
-.fon .h-halka { display: none; }
-.h-basliklar .baslik span { font: inherit; letter-spacing: inherit; text-transform: none; color: inherit; }
-#harita .h-halka { stroke: var(--murekkep); }
-#harita .h-aciklama .n.halka { background: var(--amber); border-color: var(--amber); box-shadow: 0 0 0 3px var(--kagit), 0 0 0 5.5px var(--murekkep); }
