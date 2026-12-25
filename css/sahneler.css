@@ -355,3 +355,8 @@
 .h-ust-kart.grup { background: #fff; color: var(--lacivert); border: 1px solid rgba(15,27,61,.14); border-top: 6px solid var(--lacivert); font-size: 13px; }
 .h-hat.ince { stroke-width: 3; stroke-linecap: butt; }
 .h-kart.rutin { padding-right: 56px; }
+
+/* Başlık kartlarının yazıları: büyük ve koyu */
+.h-ust-kart { font-family: var(--f-yazi); font-weight: 800; font-stretch: 72%; letter-spacing: .01em; text-transform: none; }
+.h-ust-kart.ana { font-size: 31px; }
+.h-ust-kart.grup { font-size: 26px; color: var(--murekkep); border-top-width: 7px; padding-bottom: 2px; }

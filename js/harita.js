@@ -261,7 +261,7 @@
     var cizim = svg('svg', { viewBox: '0 0 1920 1080', 'class': 'h-cizim', 'aria-hidden': 'true' });
     var etiketler = html('div', 'h-etiketler dikey');
     var SOL = [166, 478, 790, 1102, 1466], EN = [274, 274, 274, 274, 358];   /* sütunların yeri ve genişliği */
-    var UST = 228, KALIN = 40, ALT = 290, ALTK = 40, OMURGA = 16;   /* OMURGA: bağlantı çizgisinin kartlara uzaklığı */       /* Kapsül Servisleri ve alt grup çubukları */
+    var UST = 218, KALIN = 50, ALT = 284, ALTK = 46, OMURGA = 16;   /* OMURGA: bağlantı çizgisinin kartlara uzaklığı */       /* Kapsül Servisleri ve alt grup çubukları */
     var Y25 = 376, AYRIM = 666, Y26 = 682, ARA = 46, BOY = 40;
     var PSOL = SOL[0] - OMURGA, PSAG = SOL[3] + EN[3], DSOL = SOL[4] - OMURGA, DSAG = SOL[4] + EN[4];
     function yol(d, sinif, from, gecikme) {
@@ -311,7 +311,7 @@
       h.eklenen.forEach(function (d, i) { kart(hi, d, Y26 + i * ARA, true, i); });
       var ad = html('div', 'h-hat-ad dikey');
       ad.innerHTML = (h.portal ? '<b>' + h.kod + '</b>' : '') + h.ad;
-      ad.style.left = (SOL[hi] + 2) + 'px'; ad.style.top = (ALT + ALTK + 14) + 'px'; ad.dataset.from = 0;
+      ad.style.left = (SOL[hi] + 2) + 'px'; ad.style.top = (ALT + ALTK + 13) + 'px'; ad.dataset.from = 0;
       etiketler.appendChild(ad);
     });
     /* 2026 | 2027 ayrımı */
