@@ -260,11 +260,10 @@
   function cizDikey(kap) {
     var cizim = svg('svg', { viewBox: '0 0 1920 1080', 'class': 'h-cizim', 'aria-hidden': 'true' });
     var etiketler = html('div', 'h-etiketler dikey');
-    var X = [200, 505, 810, 1115, 1500];
+    var SOL = [150, 462, 774, 1086, 1450], EN = [290, 290, 290, 290, 374];   /* sütunların yeri ve genişliği */
     var UST = 232, KALIN = 36, ALT = 296, ALTK = 32;       /* Kapsül Servisleri ve alt grup çubukları */
-    var Y25 = 392, AYRIM = 664, Y26 = 698, ARA = 48;
-    var PSOL = 150, PSAG = 1390, DSOL = 1450, DSAG = 1824;
-    var sira = 0;
+    var Y25 = 376, AYRIM = 666, Y26 = 682, ARA = 46, BOY = 40;
+    var PSOL = SOL[0], PSAG = SOL[3] + EN[3], DSOL = SOL[4], DSAG = SOL[4] + EN[4];
     function yol(d, sinif, from, gecikme) {
       var p = svg('path', { d: d, pathLength: 1, 'class': 'h-hat ' + sinif, 'data-from': from });
       p.style.setProperty('--d', gecikme + 's'); cizim.appendChild(p);
@@ -275,12 +274,6 @@
     /* Üst çubuktan gruplara inen bağlantılar */
     yol('M' + ((PSOL + PSAG) / 2) + ' ' + (UST + KALIN - 4) + ' V' + (ALT + 4), 'h25', 0, 0.05);
     yol('M' + ((DSOL + DSAG) / 2) + ' ' + (UST + KALIN - 4) + ' V' + (ALT + 4), 'h25', 0, 0.05);
-    /* Hatlar */
-    DIKEY.forEach(function (h, hi) {
-      var x = X[hi], orta = Y25 + (h.basi.length - 1) * ARA, alt = Y26 + (h.eklenen.length - 1) * ARA;
-      yol('M' + x + ' ' + (ALT + ALTK - 4) + ' V' + orta, 'h25', 0, hi * 0.08);
-      yol('M' + x + ' ' + orta + ' V' + alt, 'h26', 1, hi * 0.1);
-    });
     /* Çubuklar */
     cizim.appendChild(svg('rect', { x: PSOL, y: UST, width: DSAG - PSOL, height: KALIN, rx: KALIN / 2, 'class': 'h-kapsul', 'data-from': 0 }));
     cizim.appendChild(svg('rect', { x: PSOL, y: ALT, width: PSAG - PSOL, height: ALTK, rx: ALTK / 2, 'class': 'h-kapsul alt', 'data-from': 0 }));
@@ -289,37 +282,30 @@
     yazi('h-kapsul-ad yatay alt', 'Kapsül Portal', (PSOL + PSAG) / 2, ALT + ALTK / 2);
     yazi('h-kapsul-ad yatay dis', 'Portal dışında', (DSOL + DSAG) / 2, ALT + ALTK / 2);
 
-    function durak(x, d, y, yeni, i) {
-      var from = yeni ? 1 : 0, gecikme = yeni ? 0.35 + i * 0.12 : 0.25 + i * 0.07, r = d.buyuk ? 13 : 9;
+    /* Her uygulama bir kart */
+    function kart(hi, d, y, yeni, i) {
       var surer = !yeni && !d.yok && d.halka !== false;
-      var sinif = 'h-durak ' + (yeni ? 'd26 yayinda' : 'd25' + (surer ? ' kayitli' : '')) + (d.buyuk ? ' buyuk' : '') + (d.rutin ? ' rutin' : '') + (d.yok ? ' yok' : '');
-      if (surer) {
-        var halka = svg('circle', { cx: x, cy: y, r: 16, 'class': 'h-halka', 'data-from': 2 });
-        halka.style.setProperty('--d', (0.1 + (sira % 14) * 0.06) + 's'); cizim.appendChild(halka);
-      }
-      var c = d.rutin
-        ? svg('rect', { x: x - r, y: y - r, width: 2 * r, height: 2 * r, rx: 3, 'class': sinif, 'data-from': from })
-        : svg('circle', { cx: x, cy: y, r: r, 'class': sinif, 'data-from': from });
-      c.style.setProperty('--d', gecikme + 's'); cizim.appendChild(c); sira++;
-      var e = html('div', 'h-etiket dikey' + (yeni ? ' e26' : ' e25') + (d.buyuk ? ' buyuk' : '') + (d.yok ? ' yok' : ''));
-      e.style.left = x + 'px'; e.style.top = y + 'px'; e.dataset.from = from;
-      e.style.setProperty('--d', (gecikme + 0.1) + 's');
-      var ic = html('div', 'ic'); ic.appendChild(html('span', 'ad', d.ad));
-      if (d.not) { var n = html('span', 'not', d.not); if (!yeni) { n.dataset.from = 2; n.classList.add('sonradan'); } ic.appendChild(n); }
-      e.appendChild(ic); if (d.kimlik) e.id = 'durak-' + d.kimlik;
+      var e = html('div', 'h-kart' + (yeni ? ' k26' : ' k25') + (d.buyuk ? ' buyuk' : '') + (d.rutin ? ' rutin' : '') + (d.yok ? ' yok' : '') + (surer ? ' surer' : ''));
+      e.style.left = SOL[hi] + 'px'; e.style.top = y + 'px'; e.style.width = EN[hi] + 'px'; e.style.height = BOY + 'px';
+      e.dataset.from = yeni ? 1 : 0;
+      e.style.setProperty('--d', ((yeni ? 0.3 : 0.2) + hi * 0.06 + i * 0.05) + 's');
+      e.appendChild(html('span', 'ad', d.ad));
+      if (d.not) { var n = html('span', 'not', d.not); if (!yeni) { n.dataset.from = 2; n.classList.add('sonradan'); } e.appendChild(n); }
+      if (d.rutin) e.appendChild(html('i', 'k-rozet', 'rutin'));
+      if (d.kimlik) e.id = 'durak-' + d.kimlik;
       etiketler.appendChild(e);
     }
     DIKEY.forEach(function (h, hi) {
-      h.basi.forEach(function (d, i) { durak(X[hi], d, Y25 + i * ARA, false, i); });
-      h.eklenen.forEach(function (d, i) { durak(X[hi], d, Y26 + i * ARA, true, i); });
+      h.basi.forEach(function (d, i) { kart(hi, d, Y25 + i * ARA, false, i); });
+      h.eklenen.forEach(function (d, i) { kart(hi, d, Y26 + i * ARA, true, i); });
       var ad = html('div', 'h-hat-ad dikey');
       ad.innerHTML = (h.portal ? '<b>' + h.kod + '</b>' : '') + h.ad;
-      ad.style.left = (X[hi] + 20) + 'px'; ad.style.top = (ALT + ALTK + 12) + 'px'; ad.dataset.from = 0;
+      ad.style.left = (SOL[hi] + 2) + 'px'; ad.style.top = (ALT + ALTK + 12) + 'px'; ad.dataset.from = 0;
       etiketler.appendChild(ad);
     });
     /* 2026 | 2027 ayrımı */
     cizim.appendChild(svg('path', { d: 'M96 ' + AYRIM + ' H1824', 'class': 'h-ayrim-cizgi', 'data-from': 1 }));
-    [['2026', Y25, 0, ''], ['2027', Y26, 1, ' y26']].forEach(function (t) {
+    [['2026', Y25 + BOY / 2, 0, ''], ['2027', Y26 + BOY / 2, 1, ' y26']].forEach(function (t) {
       var y = html('span', 'h-yil dikey' + t[3], t[0]); y.style.top = (t[1] - 10) + 'px'; y.dataset.from = t[2]; etiketler.appendChild(y);
     });
     kap.appendChild(cizim); kap.appendChild(etiketler);

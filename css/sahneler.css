@@ -319,3 +319,27 @@
 #harita.a2 .h-durak.d25.yok { stroke: var(--gri); }
 #harita.a2 .h-etiket.dikey.yok .ad { color: var(--gri); }
 #harita.a2 .h-etiket.dikey.yok .not { color: var(--soluk); }
+
+/* Dikey harita: her uygulama bir kart */
+.h-kart {
+  position: absolute; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center;
+  padding: 0 34px 0 13px; background: #fff; border: 1px solid rgba(15,27,61,.14); border-left: 6px solid var(--lacivert); border-radius: 4px;
+  opacity: 0; transform: translateY(8px); transition: opacity .2s linear, transform .2s linear, box-shadow .4s linear, border-color .4s linear;
+}
+.h-kart.on { opacity: 1; transform: none; transition: opacity .45s linear var(--d, 0s), transform .6s var(--yumusak) var(--d, 0s), box-shadow .4s linear, border-color .4s linear; }
+.h-kart.k26 { border-left-color: var(--amber); }
+.h-kart .ad { font-weight: 600; font-stretch: 84%; font-size: 18px; line-height: 20px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.h-kart .not { font-family: var(--f-mono); font-size: 11px; line-height: 13px; letter-spacing: .01em; color: #B45309; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.h-kart .not.sonradan { display: none; }
+.h-kart .not.sonradan.on { display: block; }
+.h-kart .k-rozet { position: absolute; right: 9px; top: 50%; transform: translateY(-50%); font-style: normal; font-family: var(--f-mono); font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: var(--soluk); }
+.h-kart.buyuk { background: var(--lacivert); border-color: var(--lacivert); border-left-color: var(--amber); }
+.h-kart.buyuk .ad { color: #fff; font-weight: 750; font-size: 20px; }
+#harita.a2 .h-kart.surer { box-shadow: inset 0 0 0 2px var(--amber); border-color: var(--amber); border-left-color: var(--lacivert); }
+#harita.a2 .h-kart.yok { background: transparent; border-style: dashed; border-left-style: solid; border-left-color: var(--gri); }
+#harita.a2 .h-kart.yok .ad { color: var(--gri); }
+#harita.a2 .h-kart.yok .not { color: var(--soluk); }
+#harita .h-yil.dikey { left: 72px; }
+#harita .h-aciklama .n { width: 22px; height: 16px; border-radius: 3px; background: #fff; border: 1px solid rgba(15,27,61,.2); border-left: 6px solid var(--lacivert); box-shadow: none; margin: 0; }
+#harita .h-aciklama .n.d26 { border-left-color: var(--amber); background: #fff; }
+#harita .h-aciklama .n.halka { background: #fff; border: 2px solid var(--amber); border-left: 6px solid var(--lacivert); box-shadow: none; }

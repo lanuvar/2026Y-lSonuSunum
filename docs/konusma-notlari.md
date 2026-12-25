@@ -10,11 +10,11 @@ Her sayının ne olduğu ve nereden alındığı `docs/sayilar.md` dosyasında; 
 - Dokümantasyon ve İnsan Kaynakları Ofisi'nin 2026 değerlendirmesi: uygulamalar, süreklilik, insan kaynakları.
 
 ### 2 · Uygulama haritası — 1:15 (0:30)
-- Harita yukarıdan aşağı okunur. En üstte Kapsül Servisleri; altında iki grup var: Kapsül Portal'ın içindeki projeler (A Takımlar, B Malzeme · Satın Alma, C Personel, D Web · Topluluk) ve Portal'ın dışında, kendi sunucusunda çalışanlar.
-- 1. adım: 2026'ya Portal'da 10 projeyle girdik (lacivert duraklar). Sağdaki sütunda Portal'ın dışındakiler var; kare olanlar bakımını ve işletimini yürüttüğümüz rutin sorumluluklar.
-- 2. adım: Kesikli çizginin altındaki amber duraklar 2026'da eklenenler. Portal'a 15 proje eklendi; bugün Portal'da 23 proje var.
-- 3. adım: Halka alanlar yıl başında da vardı, sürüyor ve 2026'da geliştirildi; bazılarının adı değişti (okla gösteriliyor). Portal'ın dışında, kendi sunucumuzda dört servis çalışıyor: Terminal Yönetim Sistemi, yeni kurumsal web sitesi, KTP Yönetim Paneli, Kapsül Kimlik.
-- *Soru gelirse:* 10 + 15 neden 25 değil de 23? Yıl başındaki 10 projeden ikisi (Takım Randevu Mail, Takım Değerlendirme ve Mail) bugün Portal'da ayrı proje olarak yok; haritada soluk gösteriliyor.
+- Harita yukarıdan aşağı okunur; her uygulama bir kart. En üstte Kapsül Servisleri; altında iki grup var: Kapsül Portal'ın içindeki projeler (A Takımlar, B Malzeme · Satın Alma, C Personel, D Web · Topluluk) ve Portal'ın dışında, kendi sunucusunda çalışanlar.
+- 1. adım: 2026'ya Portal'da 10 projeyle girdik (sol kenarı lacivert kartlar). Sağdaki sütunda Portal'ın dışındakiler var; "rutin" yazanlar bakımını ve işletimini yürüttüğümüz rutin sorumluluklar.
+- 2. adım: Kesikli çizginin altındaki sol kenarı amber kartlar 2026'da eklenenler. Portal'a 15 proje eklendi; bugün Portal'da 23 proje var.
+- 3. adım: Amber çerçeve alan kartlar yıl başında da vardı, sürüyor ve 2026'da geliştirildi; bazılarının adı değişti (okla gösteriliyor). Portal'ın dışında, kendi sunucumuzda dört servis çalışıyor: Terminal Yönetim Sistemi, yeni kurumsal web sitesi, KTP Yönetim Paneli, Kapsül Kimlik.
+- *Soru gelirse:* 10 + 15 neden 25 değil de 23? Yıl başındaki 10 projeden ikisi (Takım Randevu Mail, Takım Değerlendirme ve Mail) bugün Portal'da ayrı proje olarak yok; haritada soluk ve kesikli çerçeveyle gösteriliyor.
 - *Soru gelirse:* Terminal ve KTP Yönetim Paneli Portal'ın içinde değil. Portal ekranındaki "Kapsül Terminal" ve "Web Sitesi Admin Paneli" bu servislere açılan girişlerdir.
 
 ### 3 · 2026'da dijitalleşmenin temeli atıldı — 1:00 (1:45)

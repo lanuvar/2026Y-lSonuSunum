@@ -33,12 +33,12 @@ Sunumu kullanmadan önce bu maddelerin bilinmesi gerekir.
 
 ### 2. sahne — Uygulama haritası
 
-Bu sahnedeki sayılar elle yazılmaz; haritadaki duraklardan (`js/harita.js`, DIKEY listesi) otomatik sayılır.
+Bu sahnedeki sayılar elle yazılmaz; haritadaki kartlardan (`js/harita.js`, DIKEY listesi) otomatik sayılır.
 
 | Sayı | Ne | Kaynak |
 |---|---|---|
-| 10 | 2026 başında Kapsül Portal'daki proje (Portal hatlarındaki lacivert duraklar) | 2025 sunumu (5. sahne ile aynı) |
-| 15 | 2026'da Portal'a eklenen proje (Portal hatlarındaki amber duraklar) | Portal'ın 17 Aralık 2026 tarihli ekranı |
+| 10 | 2026 başında Kapsül Portal'daki proje (Portal hatlarındaki lacivert kenarlı kartlar) | 2025 sunumu (5. sahne ile aynı) |
+| 15 | 2026'da Portal'a eklenen proje (Portal hatlarındaki amber kenarlı kartlar) | Portal'ın 17 Aralık 2026 tarihli ekranı |
 | 23 | Bugün Kapsül Portal'daki proje: yıl başındaki 10'dan süren 8 + eklenen 15 | Portal'ın 17 Aralık 2026 tarihli ekranı (5. sahne ile aynı) |
 | 4 | Portal dışında, kendi sunucusunda çalışan servis: Terminal Yönetim Sistemi, Yeni Kurumsal Web Sitesi, KTP Yönetim Paneli, Kapsül Kimlik | Ofis |
 
