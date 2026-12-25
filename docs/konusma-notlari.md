@@ -10,6 +10,7 @@ Her sayının ne olduğu ve nereden alındığı `docs/sayilar.md` dosyasında; 
 - Dokümantasyon ve İnsan Kaynakları Ofisi'nin 2026 değerlendirmesi: uygulamalar, süreklilik, insan kaynakları.
 
 ### 2 · Uygulama haritası — 1:15 (0:30)
+- Harita yukarıdan aşağı okunur: üstte Kapsül Servisleri, ondan aşağı inen beş hat (Takımlar, Malzeme · Satın Alma, Personel, Web · Topluluk, Ortak Katman). Kesikli çizginin üstü 2026 başı, altı 2026'da kurulanlar.
 - 1. adım: 2026'ya Kapsül Portal'da 10 projeyle girdik. Haritadaki lacivert duraklar yıl başındaki uygulamalar; kare olanlar bakımını ve işletimini yürüttüğümüz rutin sorumluluklar.
 - 2. adım: Amber duraklar 2026'da kurulanlar. Bugün Portal'da 23 proje var.
 - 3. adım: Halka alan duraklar yıl başında da vardı ve 2026'da geliştirildi; yalnızca yenisini kurmadık, eldekini de yeniledik.

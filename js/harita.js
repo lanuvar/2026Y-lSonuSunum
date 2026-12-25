@@ -18,7 +18,7 @@
   'use strict';
 
   var HARITA = {
-    kapsul: { x: 168, ad: 'Kapsül Portal', ozet: '10 projeden 23 projeye; kendi sunucumuzda.' },
+    kapsul: { x: 168, ad: 'Kapsül Servisleri', ozet: '10 projeden 23 projeye; kendi sunucumuzda.' },
     ayrim: 1112,                       /* 2025 | 2026 çizgisi */
     hatlar: [
       { kod: 'A', ad: 'Takımlar', y: 320,
@@ -186,7 +186,90 @@
     if (etiketli) kap.appendChild(etiketler);
   }
 
-  Array.prototype.forEach.call(document.querySelectorAll('[data-harita]'), ciz);
+  /* ------------------------------------------------------------------------
+     DİKEY HARİTA — 2. sahne. <div data-harita="dikey"></div>
+     Üstte Kapsül Servisleri; her hat ondan aşağı iner. Üst bölüm 2026 başındaki
+     uygulamalar, kesikli çizginin altı 2026'da kurulanlar. Durakların yeri
+     listedeki sıradan hesaplanır (yukarıdaki x değerleri burada kullanılmaz).
+     ------------------------------------------------------------------------ */
+  function cizDikey(kap) {
+    var cizim = svg('svg', { viewBox: '0 0 1920 1080', 'class': 'h-cizim', 'aria-hidden': 'true' });
+    var etiketler = html('div', 'h-etiketler dikey');
+    var X = [230, 560, 890, 1220, 1550];            /* hatların yatay yeri */
+    var UST = 254, KALIN = 38;                        /* Kapsül Servisleri çubuğu */
+    var Y25 = 352, SON25 = 632, AYRIM = 668, Y26 = 706, SON26 = 936, ARA = 62;
+    var sira = 0;
+    function yol(d, sinif, from, gecikme) {
+      var p = svg('path', { d: d, pathLength: 1, 'class': 'h-hat ' + sinif, 'data-from': from });
+      p.style.setProperty('--d', gecikme + 's'); cizim.appendChild(p);
+    }
+    function yer(liste, bas, son) {
+      var n = liste.length, a = n > 1 ? Math.min(ARA, (son - bas) / (n - 1)) : 0;
+      return liste.map(function (d, i) { return Math.round(bas + i * a); });
+    }
+    var hatlar = HARITA.hatlar.map(function (h, hi) {
+      return { h: h, x: X[hi], y25: yer(h.d25, Y25, SON25), y26: yer(h.d26, Y26, SON26) };
+    });
+
+    /* Hatlar */
+    hatlar.forEach(function (H, hi) {
+      var alt = H.y26[H.y26.length - 1];
+      if (H.h.yeni) {
+        var sag = X[3] + 60;
+        yol('M' + sag + ' ' + (UST + KALIN / 2) + ' H' + (H.x - 26) + ' Q' + H.x + ' ' + (UST + KALIN / 2) + ' ' + H.x + ' ' + (UST + KALIN / 2 + 26) + ' V' + alt, 'h26', 1, 0.5);
+      } else {
+        var orta = H.y25.length ? H.y25[H.y25.length - 1] : UST + KALIN;
+        yol('M' + H.x + ' ' + (UST + KALIN - 4) + ' V' + orta, 'h25', 0, hi * 0.08);
+        yol('M' + H.x + ' ' + orta + ' V' + alt, 'h26', 1, hi * 0.1);
+      }
+    });
+
+    /* Kapsül Servisleri: bütün hatların çıktığı üst çubuk */
+    cizim.appendChild(svg('rect', { x: X[0] - 60, y: UST, width: X[3] - X[0] + 120, height: KALIN, rx: KALIN / 2, 'class': 'h-kapsul', 'data-from': 0 }));
+    var ke = html('div', 'h-kapsul-ad yatay', HARITA.kapsul.ad);
+    ke.style.left = ((X[0] + X[3]) / 2) + 'px'; ke.style.top = (UST + KALIN / 2) + 'px'; ke.dataset.from = 0;
+    etiketler.appendChild(ke);
+
+    function durak(H, d, y, yeni, i) {
+      var from = yeni ? 1 : 0, gecikme = yeni ? 0.35 + i * 0.14 : 0.25 + i * 0.07, r = d.buyuk ? 14 : 10;
+      var sinif = 'h-durak ' + (yeni ? 'd26 ' + d.durum : 'd25 ' + (d.kayit ? 'kayitli' : '')) + (d.buyuk ? ' buyuk' : '') + (d.rutin ? ' rutin' : '');
+      if (!yeni && d.kayit) {
+        var halka = svg('circle', { cx: H.x, cy: y, r: 17, 'class': 'h-halka', 'data-from': 2 });
+        halka.style.setProperty('--d', (0.1 + (sira % 14) * 0.06) + 's'); cizim.appendChild(halka);
+      }
+      var c = d.rutin
+        ? svg('rect', { x: H.x - r, y: y - r, width: 2 * r, height: 2 * r, rx: 3, 'class': sinif, 'data-from': from })
+        : svg('circle', { cx: H.x, cy: y, r: r, 'class': sinif, 'data-from': from });
+      c.style.setProperty('--d', gecikme + 's'); cizim.appendChild(c); sira++;
+      var e = html('div', 'h-etiket dikey' + (yeni ? ' e26' : ' e25') + (d.buyuk ? ' buyuk' : ''));
+      e.style.left = H.x + 'px'; e.style.top = y + 'px'; e.dataset.from = from;
+      e.style.setProperty('--d', (gecikme + 0.1) + 's');
+      var ic = html('div', 'ic'); ic.appendChild(html('span', 'ad', d.ad));
+      if (d.not) { var n = html('span', 'not', d.not); if (!yeni) { n.dataset.from = 2; n.classList.add('sonradan'); } ic.appendChild(n); }
+      e.appendChild(ic); if (d.kimlik) e.id = 'durak-' + d.kimlik;
+      etiketler.appendChild(e);
+    }
+    hatlar.forEach(function (H) {
+      H.h.d25.forEach(function (d, i) { durak(H, d, H.y25[i], false, i); });
+      H.h.d26.forEach(function (d, i) { durak(H, d, H.y26[i], true, i); });
+      var ad = html('div', 'h-hat-ad dikey' + (H.h.yeni ? ' yeni' : ''));
+      ad.innerHTML = '<b>' + H.h.kod + '</b>' + H.h.ad;
+      ad.style.left = (H.x + 22) + 'px'; ad.style.top = (UST + KALIN + 14) + 'px';
+      ad.dataset.from = H.h.yeni ? 1 : 0;
+      etiketler.appendChild(ad);
+    });
+
+    /* 2026 | 2027 ayrımı */
+    var cz = svg('path', { d: 'M96 ' + AYRIM + ' H1824', 'class': 'h-ayrim-cizgi', 'data-from': 1 }); cizim.appendChild(cz);
+    [['2026', Y25, 0, ''], ['2027', Y26, 1, ' y26']].forEach(function (t) {
+      var y = html('span', 'h-yil dikey' + t[3], t[0]); y.style.top = (t[1] - 10) + 'px'; y.dataset.from = t[2]; etiketler.appendChild(y);
+    });
+    kap.appendChild(cizim); kap.appendChild(etiketler);
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll('[data-harita]'), function (kap) {
+    (kap.dataset.harita === 'dikey' ? cizDikey : ciz)(kap);
+  });
 
   /* ------------------------------------------------------------------------
      TEK HAT — bölüm açılışları. <div data-hat="B"></div>

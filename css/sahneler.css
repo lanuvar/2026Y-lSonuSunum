@@ -295,3 +295,16 @@
 #terminal .t-zaman { border-top-color: transparent; transition: border-color .5s linear; }
 #terminal.a1 .t-zaman { border-top-color: var(--murekkep); }
 #terminal .t-zaman { top: 620px; }
+
+/* ---------- Dikey harita (2. sahne): Kapsül Servisleri üstte, hatlar aşağı iner ---------- */
+.h-kapsul-ad.yatay { transform: translate(-50%, -50%); }
+.h-etiket.dikey .ic, .h-etiket.dikey.e26 .ic, .h-etiket.dikey.buyuk .ic { left: 24px; top: -11px; bottom: auto; width: 280px; align-items: flex-start; text-align: left; }
+.h-etiket.dikey .ad { font-size: 19px; line-height: 22px; white-space: nowrap; }
+.h-etiket.dikey.buyuk .ic { top: -13px; }
+.h-etiket.dikey.buyuk .ad { font-size: 23px; line-height: 26px; }
+.h-etiket.dikey .not { margin-top: 1px; }
+.h-hat-ad.dikey { transform: none; }
+.h-yil.dikey { position: absolute; left: var(--kenar); transform: none; opacity: 0; transition: opacity .4s linear; }
+.h-yil.dikey.on { opacity: 1; transition: opacity .5s linear .3s; }
+.h-ayrim-cizgi { fill: none; stroke: rgba(15,27,61,.22); stroke-width: 2; stroke-dasharray: 7 7; opacity: 0; transition: opacity .4s linear; }
+.h-ayrim-cizgi.on { opacity: 1; transition: opacity .5s linear .4s; }
