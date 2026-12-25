@@ -1,6 +1,6 @@
 # Konuşma notları — 2026 Yıl Sonu Değerlendirmesi
 
-Ekranda yalnızca başlıklar ve anahtar sözcükler var; anlatılacak ayrıntı burada. Her sahnenin yanında ayrılan süre ve o sahneye gelinmesi gereken dakika yazıyor. Toplam 23:30; soru için yaklaşık 6 dakika kalır. Sunum sırasında **T** sayacı açar, **O** sahne listesini.
+Ekranda yalnızca başlıklar ve anahtar sözcükler var; anlatılacak ayrıntı burada. Her sahnenin yanında ayrılan süre ve o sahneye gelinmesi gereken dakika yazıyor. Toplam 22:30; soru için yaklaşık 7 dakika kalır. Sunum sırasında **T** sayacı açar, **O** sahne listesini.
 
 Her sayının ne olduğu ve nereden alındığı `docs/sayilar.md` dosyasında; soru gelirse oradan cevap verilir.
 
@@ -53,72 +53,66 @@ Her sayının ne olduğu ve nereden alındığı `docs/sayilar.md` dosyasında; 
 - Küçük bir düzeltme için talebi iptal edip baştan açmak gerekiyordu; şimdi bekleyen talep düzeltilebiliyor.
 - Zaman çizgisi: Temmuz'da sıfırdan başladı · Eylül'de talep, başvuru, malzeme · 18 Ekim'de kullanıma açıldı · Kasım'da ön inceleme ve aşamalar · Aralık'ta kısmi teslimat ve satın alma.
 
-### 9 · Bir malzeme talebinin yolu — 1:00 (7:45)
-- Eskiden bir liste bütün satırlarıyla birlikte ilerliyordu; Terminal'de her ürün kendi yolunu izliyor.
-- Takım talebi açar → talep onaylanır (kısmi onay olabilir) → atölye stoku kontrol eder → stokta olan kutuya girer, olmayan satın almaya gider, reddedilenin sebebi kayıtta kalır.
-- Teslim iki adımlı: atölye kutuyu Milli Teknoloji'ye teslim eder, Milli Teknoloji takıma verir.
-- Kısmi teslimat ve kısmi satın alma da yapılabiliyor.
-
-### 10 · İnsan kaynakları: işe giriş ve ayrılış — 1:00 (8:45)
+### 9 · İnsan kaynakları: işe giriş ve ayrılış — 1:00 (7:45)
 - Yıl boyunca yaklaşık 200 CV incelendi, yaklaşık 160 ön görüşme yapıldı (Bilim Konya ve Kapsül).
 - 0: 2026'da 105 kişi işe girdi. Aylara göre: Ocak 15, Şubat 21, Mart 7, Nisan 1, Temmuz 6, Eylül 10, Ekim 19, Kasım 14, Aralık 12.
-- 1: Aynı dönemde 73 işten ayrılış oldu. En yoğun ay Ağustos (25); sonra Kasım (14) ve Ekim (9).
+- 1: Aynı dönemde 76 işten ayrılış oldu. En yoğun ay Ağustos (25); sonra Kasım (14) ve Ekim (9). Aralık'ta 3 ayrılış var.
 - *Soru gelirse:* İşe girişler işe giriş çizelgelerinden ve ofis kayıtlarından, ayrılışlar İK'nın işten ayrılanlar listesinden sayıldı. CV ve ön görüşme sayıları yıllık rapordan, yaklaşıktır.
 
-### 11 · İnsan kaynakları: bir personelin yolu — 1:00 (9:45)
+### 10 · İnsan kaynakları: bir personelin yolu — 1:00 (8:45)
 - İşe giriş bir kez yaşanır; ortadaki halka her ay yeniden döner.
 - Ön görüşme ve mülakat (yüz yüze ve çevrim içi) → işe giriş evrakı ve İSG → oryantasyon → Elkart ve karekod.
 - Her ay: puantaj, bordro imzası, izin ve rapor.
 - Ayrılışta çıkış evrakı ve Elkart iptali.
 
-### 12 · Hat C · Personel Uygulamaları — 0:30 (10:45)
+### 11 · Hat C · Personel Uygulamaları — 0:30 (9:45)
 - Personel Yönetim Portalı'na geçtik; mesai, geçiş, araç ve mülakat aynı hatta.
 - Yıl içinde Mesai Takip, Geçiş Takip, İSG Risk Analizi, İK Mülakat Değerlendirme ve Faaliyet Raporu Portalı eklendi.
 
-### 13 · İK'nın günlük araçları — 1:00 (11:15)
+### 12 · İK'nın günlük araçları — 1:00 (10:15)
 - Ekranlar yerel ortamdan, örnek veriyle.
 - 1: Kısmi zamanlı personel haftalık mesaisini kendisi planlıyor; haftalık toplam kendiliğinden hesaplanıyor.
 - 2: Aralık'ta eklendi: geçmiş haftalar kilitli.
 - 3: Mülakat paneli (Ekim): davet ve görüşme kaydı tek yerde.
 
-### 14 · Bir turnike geçişi, dört yerde iş görüyor — 0:45 (12:15) · *zaman yoksa atla*
+### 13 · Bir turnike geçişi, dört yerde iş görüyor — 0:45 (11:15) · *zaman yoksa atla*
 - Kaynak Geçiş360: turnike, karekod, Elkart.
 - Mesai Takip Portalı: iş ve mola ayrımı. Takım Kontrol Portalı: takımların giriş-çıkışı. Engineer Hub: atölye kullanımı. Kapsül Portal asistanı: mesai soruları.
 - Temmuz'da Geçiş360'ın altyapısı değişti; Mesai Takip ve Portal asistanı yeni kaynağa Temmuz'da, Engineer Hub Kasım'da geçti.
 
-### 15 · Faaliyet Raporu Portalı — 1:15 (13:00)
+### 14 · Faaliyet Raporu Portalı — 1:15 (12:00)
 - Raporlar artık e-postayla toplanmıyor. Mart'tan beri 9 birim, 51 kişi, 1.268 rapor kaydı.
 - 1: Personel gün gün yazıyor; gelecek ayın planı da aynı yerde.
 - 2: Yönetim hangi birimin gönderdiğini görüyor; bekleyene hatırlatma gidiyor.
 - 3: Yıl tek dosyaya iniyor. Bu sunumun kaynağı olan 57 sayfalık yıllık rapor buradan alındı. Son ekran canlı portaldan; adlar gizlendi.
 
-### 16 · Hat B · Malzeme, Satın Alma, Bütçe — 0:30 (14:15)
+### 15 · Hat B · Malzeme, Satın Alma, Bütçe — 0:30 (13:15)
 - Talepten bütçeye ve depoya uzanan hat.
 - Satın alma süreçleri artık Bütçe Yönetim Portalı'ndan kontrol ediliyor.
 
-### 17 · Satın Alma ve Talep Portalı — 1:00 (14:45)
+### 16 · Satın Alma ve Talep Portalı — 1:00 (13:45)
 - 2026'da 697 talep açıldı. Ekran yerel ortamdan, örnek veriyle.
 - 1: Her talep ayına göre numaralanıyor; aynı talep iki kez oluşmuyor.
 - 2: Her kalem ayrı izleniyor; yetkili talep sahibine not bırakabiliyor.
 - 3: Yönetici görünümü; geçmiş aylar kendiliğinden arşive alınıyor.
 
-### 18 · Aynı hatta dört portal daha — 1:15 (15:45)
+### 17 · Aynı hatta dört portal daha — 1:15 (14:45)
 - Ekranlar canlı uygulamalardan; takım adları gizlendi.
 - 1: Bütçe Yönetim Portalı: bütün satın alma süreçleri buradan kontrol ediliyor. 418 iş, 7.708 kalem.
 - 2: Stok Takip: emanet, iade, raf. 145 ana ürün, 1.030 alt ürün.
 - 3: Engineer Hub: 3D baskı talebi kendi sürecinde; stok takibi. 44 talep.
 - 4: NextLevel Talep: talep doğru takıma yazılıyor. 700 talep, 130 teslim.
 
-### 19 · Hat D · Web ve Topluluk — 0:30 (17:00)
+### 18 · Hat D · Web ve Topluluk — 0:30 (16:00)
 - Kapsül'ün dışarıya açılan yüzü: kurumsal web sitesi, yönetim paneli, mentör platformu, topluluk etkinlik talepleri.
 
-### 20 · Kurumsal web sitesi — 1:00 (17:30)
+### 19 · Kurumsal web sitesi — 1:00 (16:30)
 - Site yeniden kuruldu.
 - 1: Yeni ana sayfa; içerik panelden güncelleniyor.
 - 2: Her programın kendi sayfası ve başvuru girişi var: NextLevel, Engineer Hub, BistLab, Rota, Terminal Çağrı, Tadımlık Atölyeler, KAPSAM, Prototip Hızlandırma, Tarım İdeathonu.
 - 3: Etkinlik siteleri: Tarım İdeathonu ve Su Hackathonu.
 
-### 21 · KTP Yönetim Paneli — 1:15 (18:30)
+### 20 · KTP Yönetim Paneli — 1:15 (17:30)
 - Site ve başvurular tek panelden yönetiliyor. Ekranlar canlı panelden, kişi adları gizlendi; yalnızca form oluşturucu yerel ortamdan, örnek veriyle.
 - 1: Gösterge paneli: 22 etkinlik, 17 form, 147 iletişim mesajı tek ekranda.
 - 2: Yetki matrisi: 19 yönetici, 21 modül; yetki panelden veriliyor.
@@ -126,13 +120,13 @@ Her sayının ne olduğu ve nereden alındığı `docs/sayilar.md` dosyasında; 
 - 4: Form oluşturucu: yeni bir form için yazılımcı beklenmiyor.
 - 5: Form yanıtları: 10 form yayında, toplam 3.306 yanıt.
 
-### 22 · Mentör Platformu — 1:00 (19:45)
+### 21 · Mentör Platformu — 1:00 (18:45)
 - Haziran'dan beri yayında. Ekranlar yerel ortamdan, örnek veriyle.
 - 1: Takım, web sitesindeki formdan mentörlük ister.
 - 2: Yönetim mentör atar; aynı okuldan mentör atanamaz.
 - 3: Görüşme çevrim içi planlanır.
 
-### 23 · 2026'da portallarda dönen iş — 1:00 (20:45)
+### 22 · 2026'da portallarda dönen iş — 1:00 (19:45)
 - Tek tek okunmaz; öne çıkan üç dört sayı söylenir.
 - Terminal: 210 takım, 827 üye, 38 kurum; 168 talep, 409 ürün, onaylı harcama 4.094.133 ₺.
 - Satın Alma ve Talep: 697 talep. Bütçe Yönetim: 7.708 kalem, 418 iş, 5.567 teslim kaydı.
@@ -143,16 +137,16 @@ Her sayının ne olduğu ve nereden alındığı `docs/sayilar.md` dosyasında; 
 - Ayrıca: KTP Yönetim Paneli 3.306 form yanıtı ve 147 iletişim mesajı, Teknik Gezi 40 başvuru, Engineer Hub 44 talep.
 - *Soru gelirse:* Sayılar portalların veri tablolarından ve yönetim ekranlarından, 21 Aralık 2026 itibarıyla. 58.047 saatte mola düşülmedi.
 
-### 24 · Nereden başladık, nereye geldik — 1:30 (21:45)
+### 23 · Nereden başladık, nereye geldik — 1:30 (20:45)
 - Her ileri tuşunda bir sütun açılır: 2026'ya nasıl başladık, 2026'da ne yaptık, 2027'de ne kullanacağız.
 - Portal: Apps Script üzerinde 10 proje → kendi sunucumuza taşındı, Kapsül Kimlik ile tek hesap → 23 proje, tek sayfa.
 - Takımlar: Takım Yönetim Sistemi ve TYS Malzeme Portalı → Temmuz'da sıfırdan yazıldı, 18 Ekim'de kullanıma açıldı → Terminal: 210 takım, 827 üye, 38 kurum.
 - Satın alma: Satın Alma ve Talep Portalı → Bütçe Yönetim, Stok Takip, Engineer Hub ve NextLevel Talep kuruldu → satın alma süreçleri Bütçe Yönetim Portalı'ndan.
 - Personel: mesai planlama, fazla mesai ve araç takip portalları → Personel Yönetim Portalı'na geçildi; Mesai Takip, Geçiş Takip, İSG eklendi → personel kayıtları Personel Yönetim Portalı'nda.
-- İnsan kaynakları: işe alım, puantaj, bordro, izin rutinleri → yaklaşık 200 CV, 160 ön görüşme, 105 işe giriş, 73 ayrılış → mülakat ve değerlendirme İK Mülakat panelinde.
+- İnsan kaynakları: işe alım, puantaj, bordro, izin rutinleri → yaklaşık 200 CV, 160 ön görüşme, 105 işe giriş, 76 ayrılış → mülakat ve değerlendirme İK Mülakat panelinde.
 - Raporlama: e-posta ve kâğıt → Mart'ta Faaliyet Raporu Portalı, 1.268 rapor kaydı → 9 birim raporunu portaldan veriyor.
 - Web ve topluluk: önceki kurumsal site → site yeniden kuruldu, KTP Yönetim Paneli ve Mentör Platformu → içerik, form ve başvurular panelden.
 - Altyapı: Google Workspace üzerinde portallar → otomatik test, güvenlik incelemesi, panelden yetki → kendi sunucumuzda servisler.
 
-### 25 · Kapanış — 0:15 (23:15)
+### 24 · Kapanış — 0:15 (22:15)
 - Teşekkür. Kaynak: 2026 yıllık faaliyet raporu, Mart–Aralık.

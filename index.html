@@ -310,63 +310,10 @@
   </section>
 
   <!-- =====================================================================
-       MALZEME TALEBİNİN YOLU — hareketli akış (3 adım)
-       ===================================================================== -->
-  <section class="sahne" id="akis" data-sure="60" data-tema="koyu"
-           data-baslik="Bir malzeme talebinin yolu" data-bolum="Hat A · Terminal · Malzeme takibi">
-
-    <header class="a-ust">
-      <p class="ust-yazi rv" data-from="0">Terminal — Malzeme takibi</p>
-      <h2 class="baslik rv" data-from="0" style="--d:.1s">Liste değil, kalem ilerler.</h2>
-      <p class="a-giris rv" data-from="0" style="--d:.25s">Her ürün kendi yolunu izliyor.</p>
-    </header>
-
-    <svg class="a-cizim" viewBox="0 0 1920 1080" aria-hidden="true">
-      <path class="a-yol rv duz" data-from="0" pathLength="1" d="M200 540 H1720"/>
-      <path class="a-yol rv duz" data-from="0" pathLength="1" style="--d:.5s"
-            d="M900 540 H930 Q960 540 960 570 V700 Q960 730 990 730 H1310 Q1340 730 1340 700 V570 Q1340 540 1370 540 H1400"/>
-      <path class="a-yol teslim rv duz" data-from="2" pathLength="1" d="M900 540 H1720"/>
-      <g class="a-dugumler">
-        <circle class="rv duz" data-from="0" style="--d:.2s" cx="200"  cy="540" r="13"/>
-        <circle class="rv duz" data-from="0" style="--d:.3s" cx="540"  cy="540" r="13"/>
-        <circle class="rv duz" data-from="0" style="--d:.4s" cx="900"  cy="540" r="13"/>
-        <circle class="rv duz" data-from="0" style="--d:.8s" cx="1150" cy="730" r="13"/>
-        <circle class="rv duz" data-from="0" style="--d:.6s" cx="1400" cy="540" r="13"/>
-        <circle class="rv duz son" data-from="0" style="--d:.7s" cx="1720" cy="540" r="13"/>
-      </g>
-    </svg>
-
-    <div class="a-dugum rv duz" data-from="0" style="left:200px;top:540px;--d:.2s"><b>Takım</b><span>ürün talebi açar</span></div>
-    <div class="a-dugum rv duz" data-from="0" style="left:540px;top:540px;--d:.3s"><b>Talep onayı</b><span>işleme alındı · kısmi onay</span></div>
-    <div class="a-dugum rv duz" data-from="0" style="left:900px;top:540px;--d:.4s"><b>Atölye</b><span style="transform:translateX(-76px)">stok kontrolü · ret</span></div>
-    <div class="a-dugum alt rv duz" data-from="0" style="left:1150px;top:730px;--d:.8s"><b>Satın alma</b><span>yalnızca alınacaklar</span></div>
-    <div class="a-dugum rv duz" data-from="0" style="left:1400px;top:540px;--d:.6s"><b>Milli Teknoloji</b><span style="transform:translateX(84px)">kutuyu teslim alır</span></div>
-    <div class="a-dugum rv duz" data-from="0" style="left:1720px;top:540px;--d:.7s"><b>Takım</b><span>teslim</span></div>
-
-    <!-- Üç kalem, üç ayrı yol -->
-    <i class="jeton j1"></i>
-    <i class="jeton j2"></i>
-    <i class="jeton j3"></i>
-
-    <span class="a-adim rv duz" data-from="2" style="left:1150px;top:456px;--d:.5s">1 · atölye kutuyu teslim eder</span>
-    <span class="a-adim rv duz" data-from="2" style="left:1560px;top:456px;--d:.9s">2 · takıma verilir</span>
-
-    <ul class="a-aciklama">
-      <li class="rv" data-from="1" style="--d:.2s"><i class="jeton-ornek j1"></i><p><b>Stokta var</b>Kutuya girer</p></li>
-      <li class="rv" data-from="1" style="--d:1.5s"><i class="jeton-ornek j2"></i><p><b>Stokta yok</b>Satın almaya gider</p></li>
-      <li class="rv" data-from="1" style="--d:2.8s"><i class="jeton-ornek j3"></i><p><b>Reddedildi</b>Sebebi kayıtta</p></li>
-    </ul>
-
-    <p class="a-not rv" data-from="2" style="--d:.3s">
-      Kısmi teslimat ve kısmi satın alma da yapılabiliyor.
-    </p>
-  </section>
-
-  <!-- =====================================================================
        İNSAN KAYNAKLARI 1 — işe giriş ve işten ayrılış, aylara göre (2 adım)
        Sayılar 2026 işe giriş ve işten ayrılış çizelgelerinden sayıldı; her kişi bir kez.
        Eylül (10), Ekim (19) ve Aralık (12) işe girişleri ofisin bildirdiği sayılardır.
-       İşten ayrılışlar ofisin "İşten Ayrılanlar | İK" listesinden sayıldı (73 kayıt).
+       İşten ayrılışlar ofisin "İşten Ayrılanlar | İK" listesinden sayıldı (73 kayıt); Aralık'taki 3 ayrılış ofisin bildirimidir.
        CV ve ön görüşme sayıları yıllık raporun haftalık özetlerinden, yaklaşık.
        Bir ayı değiştirmek için hem --n değerini hem de çubuğun içindeki sayıyı güncelleyin.
        ===================================================================== -->
@@ -379,7 +326,7 @@
       <p><b><i>~</i>200</b>CV incelendi</p>
       <p><b><i>~</i>160</b>ön görüşme</p>
       <p class="vurgu"><b data-say="105">105</b>işe giriş</p>
-      <p class="rv duz" data-from="1"><b class="cik" data-say="73">73</b>işten ayrılış</p>
+      <p class="rv duz" data-from="1"><b class="cik" data-say="76">76</b>işten ayrılış</p>
       <span>CV ve görüşme: yıllık rapor, yaklaşık · giriş: çizelgeler ve ofis kayıtları · ayrılış: İK ayrılış listesi</span>
     </div>
 
@@ -396,7 +343,7 @@
       <li style="left:1320px"><span class="rv duz" data-from="0" style="--d:.35s">Eyl</span><i class="gir rv" data-from="0" style="--n:10;--d:0.85s"><b>10</b></i><i class="cik rv" data-from="1" style="--n:6;--d:0.40s"><b>6</b></i></li>
       <li style="left:1464px"><span class="rv duz" data-from="0" style="--d:.35s">Eki</span><i class="gir rv" data-from="0" style="--n:19;--d:0.90s"><b>19</b></i><i class="cik rv" data-from="1" style="--n:9;--d:0.45s"><b>9</b></i></li>
       <li style="left:1608px"><span class="rv duz" data-from="0" style="--d:.35s">Kas</span><i class="gir rv" data-from="0" style="--n:14;--d:0.95s"><b>14</b></i><i class="cik rv" data-from="1" style="--n:14;--d:0.50s"><b>14</b></i></li>
-      <li style="left:1752px"><span class="rv duz" data-from="0" style="--d:.35s">Ara</span><i class="gir rv" data-from="0" style="--n:12;--d:1.00s"><b>12</b></i></li>
+      <li style="left:1752px"><span class="rv duz" data-from="0" style="--d:.35s">Ara</span><i class="gir rv" data-from="0" style="--n:12;--d:1.00s"><b>12</b></i><i class="cik rv" data-from="1" style="--n:3;--d:0.55s"><b>3</b></i></li>
     </ol>
     <p class="ig-lejant rv duz" data-from="0" style="--d:.9s"><i class="gir"></i>işe giriş<span class="rv duz" data-from="1"><i class="cik"></i>işten ayrılış</span></p>
   </section>
@@ -851,7 +798,7 @@
       <div class="uc-satir rv" data-from="0" style="--d:0.54s">
         <span class="konu">İnsan kaynakları</span>
         <span class="c1">İşe alım, puantaj, bordro, izin: rutin sorumluluklar</span>
-        <span class="c2 rv sol" data-from="1" style="--d:0.24s">Yaklaşık 200 CV, 160 ön görüşme; 105 işe giriş, 73 ayrılış</span>
+        <span class="c2 rv sol" data-from="1" style="--d:0.24s">Yaklaşık 200 CV, 160 ön görüşme; 105 işe giriş, 76 ayrılış</span>
         <span class="c3 rv sol" data-from="2" style="--d:0.24s">Mülakat ve değerlendirme İK Mülakat panelinde</span>
       </div>
       <div class="uc-satir rv" data-from="0" style="--d:0.60s">

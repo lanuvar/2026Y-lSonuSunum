@@ -1,6 +1,6 @@
 # Sunumdaki sayılar ve kaynakları
 
-Bu dosya, 2026 Yıl Sonu Değerlendirmesi sunumunda geçen her sayının ne anlama geldiğini ve nereden alındığını sahne sahne listeler. Durum tarihi: 22 Aralık 2026.
+Bu dosya, 2026 Yıl Sonu Değerlendirmesi sunumunda geçen her sayının ne anlama geldiğini ve nereden alındığını sahne sahne listeler. Durum tarihi: 25 Aralık 2026.
 
 Sayfa numarası, bölüm sırası ve adım numarası gibi düzen sayıları (ör. notların başındaki 1, 2, 3) listeye alınmadı. Yıl ve dönem adları (2026, 2027) da veri değildir.
 
@@ -22,12 +22,12 @@ Sayfa numarası, bölüm sırası ve adım numarası gibi düzen sayıları (ör
 Sunumu kullanmadan önce bu maddelerin bilinmesi gerekir.
 
 - **Harita ve Portal sayıları (2. sahne):** Sahnedeki iki sayı (10 ve 23) Kapsül Portal'daki proje sayılarıdır. Haritanın kendisi Portal dışındaki uygulamaları ve rutin sorumlulukları da gösterir; haritadaki durak sayısı bu sayılarla aynı değildir.
-- **Eylül 10, Ekim 19 ve Aralık 12 işe giriş (10. sahne):** Sayılar ofisin bildirimidir. Çizelgelerde Eylül ve Ekim için giriş dosyası yoktur; Aralık için çizelgelerde 15 kişi görünür, ofis 12 olarak düzeltmiştir.
-- **73 işten ayrılış (10. sahne):** Ayrılış listesindeki kayıt sayısıdır; kişi sayısı 72'dir. Bir kişi listede iki ayrı tarihle (Şubat ve Temmuz) yer alır ve iki ayrılış olarak sayılmıştır.
-- **~200 CV ve ~160 ön görüşme (10. sahne):** Yıllık raporun haftalık özetlerinden toplanmış yaklaşık değerlerdir.
-- **58.047 saat (23. sahne):** Mola düşülmemiştir; saati eksik 311 kayıt toplamda yoktur.
-- **329 sürüş kaydı (23. sahne):** Tablodaki satır sayısıdır; kayıtların hepsinin 2026'ya ait olduğu doğrulanmadı.
-- **Personel Yönetim Portalı:** 12. ve 24. sahnede bu adla geçer. 2. sahnedeki haritada ve 5. sahnedeki yıl başı listesinde aynı uygulama yıl başındaki adıyla (Personel Bilgi Sistemi) durur.
+- **Eylül 10, Ekim 19 ve Aralık 12 işe giriş (9. sahne):** Sayılar ofisin bildirimidir. Çizelgelerde Eylül ve Ekim için giriş dosyası yoktur; Aralık için çizelgelerde 15 kişi görünür, ofis 12 olarak düzeltmiştir.
+- **76 işten ayrılış (9. sahne):** 73'ü ayrılış listesindeki kayıt sayısıdır (72 kişi); Aralık'taki 3 ayrılış listede yoktur, ofisin bildirimidir. Bir kişi listede iki ayrı tarihle (Şubat ve Temmuz) yer alır ve iki ayrılış olarak sayılmıştır.
+- **~200 CV ve ~160 ön görüşme (9. sahne):** Yıllık raporun haftalık özetlerinden toplanmış yaklaşık değerlerdir.
+- **58.047 saat (22. sahne):** Mola düşülmemiştir; saati eksik 311 kayıt toplamda yoktur.
+- **329 sürüş kaydı (22. sahne):** Tablodaki satır sayısıdır; kayıtların hepsinin 2026'ya ait olduğu doğrulanmadı.
+- **Personel Yönetim Portalı:** 12. ve 23. sahnede bu adla geçer. 2. sahnedeki haritada ve 5. sahnedeki yıl başı listesinde aynı uygulama yıl başındaki adıyla (Personel Bilgi Sistemi) durur.
 
 ## Sahne sahne
 
@@ -68,14 +68,14 @@ Sunumu kullanmadan önce bu maddelerin bilinmesi gerekir.
 
 Temmuz (sıfırdan başlangıç), 18 Ekim (kullanıma açılış) ve Aralık (kısmi teslimat ve satın alma) tarihleri yıllık rapordan ve ofisin bildiriminden alındı.
 
-### 10. sahne — İşe giriş ve işten ayrılış
+### 9. sahne — İşe giriş ve işten ayrılış
 
 | Sayı | Ne | Kaynak |
 |---|---|---|
 | ~200 | Yıl boyunca incelenen CV (Bilim Konya ve Kapsül) | Yıllık rapor, yaklaşık |
 | ~160 | Yıl boyunca yapılan ön görüşme | Yıllık rapor, yaklaşık |
 | 105 | 2026'da işe giren kişi: çizelgelerden 64 + Eylül, Ekim ve Aralık için bildirilen 41 | Çizelgeler ve ofis |
-| 73 | 2026'da işten ayrılış kaydı | Ayrılış listesi |
+| 76 | 2026'da işten ayrılış: listedeki 73 kayıt + Aralık için bildirilen 3 | Ayrılış listesi ve ofis |
 
 Aylara göre:
 
@@ -92,19 +92,19 @@ Aylara göre:
 | Eylül | 10 | Ofis | 6 | Ayrılış listesi |
 | Ekim | 19 | Ofis | 9 | Ayrılış listesi |
 | Kasım | 14 | Çizelgeler | 14 | Ayrılış listesi |
-| Aralık | 12 | Ofis | – | Ayrılış listesi |
+| Aralık | 12 | Ofis | 3 | Ofis |
 
 Sayım yöntemi: İşe girişlerde her kişi kimlik numarasına göre bir kez sayıldı; aynı listenin kopyaları ve güncellenmiş sürümleri tek sayıldı. Hem 15 Ocak hem 5 Mart giriş kaydı olan bir kişi bir kez, Mart'ta sayıldı. İşten ayrılışlar ayrılış listesindeki "İşten Çıkış Tarihi" sütununa göre aylara dağıtıldı.
 
-### 12. sahne — Hat C açılışı
+### 11. sahne — Hat C açılışı
 
 Durak açıklamalarındaki tarihler (Mart, Temmuz, Ekim) yıllık rapordan alındı.
 
-### 14. sahne — Bir turnike geçişi
+### 13. sahne — Bir turnike geçişi
 
 Temmuz (Geçiş360 altyapı değişikliği) ve Kasım (Engineer Hub'ın geçişi) tarihleri yıllık rapordan alındı.
 
-### 15. sahne — Faaliyet Raporu Portalı
+### 14. sahne — Faaliyet Raporu Portalı
 
 | Sayı | Ne | Kaynak |
 |---|---|---|
@@ -114,7 +114,7 @@ Temmuz (Geçiş360 altyapı değişikliği) ve Kasım (Engineer Hub'ın geçişi
 | 1.268 | Rapor kaydı (satır) | Veri tablosu |
 | 57 | Yıllık raporun sayfa sayısı | Yıllık rapor PDF'i |
 
-### 17. sahne — Satın Alma ve Talep Portalı
+### 16. sahne — Satın Alma ve Talep Portalı
 
 | Sayı | Ne | Kaynak |
 |---|---|---|
@@ -122,7 +122,7 @@ Temmuz (Geçiş360 altyapı değişikliği) ve Kasım (Engineer Hub'ın geçişi
 
 Toplamın dökümü: ilk çeyrek 116, Nisan 88, Mayıs 61, Haziran 61, Temmuz 72, Ağustos 64, Eylül 42, Ekim 29, Kasım 132, Aralık 32.
 
-### 18. sahne — Bütçe, Stok, Engineer Hub, NextLevel
+### 17. sahne — Bütçe, Stok, Engineer Hub, NextLevel
 
 | Sayı | Ne | Kaynak |
 |---|---|---|
@@ -134,7 +134,7 @@ Toplamın dökümü: ilk çeyrek 116, Nisan 88, Mayıs 61, Haziran 61, Temmuz 72
 | 700 | NextLevel talebi | Canlı ekran (NextLevel yönetim paneli) |
 | 130 | Teslim edilen NextLevel talebi | Canlı ekran |
 
-### 21. sahne — KTP Yönetim Paneli
+### 20. sahne — KTP Yönetim Paneli
 
 | Sayı | Ne | Kaynak |
 |---|---|---|
@@ -146,11 +146,11 @@ Toplamın dökümü: ilk çeyrek 116, Nisan 88, Mayıs 61, Haziran 61, Temmuz 72
 | 19 | Yönetici hesabı | Canlı ekran (yetki matrisi) |
 | 21 | Yetki verilebilen modül | Canlı ekran (yetki matrisi) |
 
-### 22. sahne — Mentör Platformu
+### 21. sahne — Mentör Platformu
 
 Haziran (yayına alınış) tarihi yıllık rapordan alındı.
 
-### 23. sahne — Portallarda dönen iş
+### 22. sahne — Portallarda dönen iş
 
 | Sayı | Ne | Kaynak |
 |---|---|---|
@@ -158,12 +158,12 @@ Haziran (yayına alınış) tarihi yıllık rapordan alındı.
 | 168 | Terminal'deki malzeme talebi | Canlı ekran |
 | 409 | Bu taleplerdeki ürün | Canlı ekran |
 | 4.094.133 ₺ | Terminal'de onaylı harcama | Canlı ekran |
-| 697 | Satın Alma ve Talep Portalı talebi | Veri tablosu (17. sahne ile aynı) |
-| 7.708 / 418 | Bütçe Yönetim: kalem, iş | Veri tablosu (18. sahne ile aynı) |
+| 697 | Satın Alma ve Talep Portalı talebi | Veri tablosu (16. sahne ile aynı) |
+| 7.708 / 418 | Bütçe Yönetim: kalem, iş | Veri tablosu (17. sahne ile aynı) |
 | 5.567 | Bütçe Yönetim teslim kaydı | Veri tablosu ("Teslimler" sayfası) |
-| 700 / 130 | NextLevel: talep, teslim | Canlı ekran (18. sahne ile aynı) |
-| 1.030 / 145 | Stok Takip: alt ürün, ana ürün | Ofis (18. sahne ile aynı) |
-| 1.268 / 9 / 51 | Faaliyet Raporu: kayıt, birim, kişi | Veri tablosu (15. sahne ile aynı) |
+| 700 / 130 | NextLevel: talep, teslim | Canlı ekran (17. sahne ile aynı) |
+| 1.030 / 145 | Stok Takip: alt ürün, ana ürün | Ofis (17. sahne ile aynı) |
+| 1.268 / 9 / 51 | Faaliyet Raporu: kayıt, birim, kişi | Veri tablosu (14. sahne ile aynı) |
 | 8.949 | Mesai Planlama mesai kaydı | Veri tablosu ("VeriGirisleri" sayfası) |
 | 121 | Mesai kaydı olan personel | Veri tablosu |
 | 58.047 saat | Giriş ve çıkış saati dolu 8.638 kaydın toplam süresi | Veri tablosundan hesap |
@@ -174,13 +174,13 @@ Haziran (yayına alınış) tarihi yıllık rapordan alındı.
 | 33 | Gönderimlerdeki ayrı konu | Veri tablosu |
 | 329 | Araç Takip sürüş kaydı | Veri tablosu |
 | 68 | Eklem Topluluk Destek etkinlik başvurusu | Veri tablosu |
-| 3.306 / 147 | KTP Yönetim Paneli: form yanıtı, iletişim mesajı | Canlı ekran (21. sahne ile aynı) |
+| 3.306 / 147 | KTP Yönetim Paneli: form yanıtı, iletişim mesajı | Canlı ekran (20. sahne ile aynı) |
 | 40 | Teknik Gezi başvurusu | Canlı ekran (panelin başvuru ayarları) |
-| 44 | Engineer Hub talebi | Canlı ekran (18. sahne ile aynı) |
+| 44 | Engineer Hub talebi | Canlı ekran (17. sahne ile aynı) |
 
 Ek bilgi: Dinamik Mail tablosunda toplam 10.831 gönderim denemesi vardır; 2.570'i başarısızdır ve sunumda sayılmamıştır. Fazla mesai taleplerinin 167'si bekliyor durumundadır.
 
-### 24. sahne — 2026'dan 2027'ye özet
+### 23. sahne — 2026'dan 2027'ye özet
 
 Bu sahnede yeni sayı yoktur; hepsi önceki sahnelerden tekrar edilir.
 
@@ -189,5 +189,5 @@ Bu sahnede yeni sayı yoktur; hepsi önceki sahnelerden tekrar edilir.
 | 10 → 23 | Portal'daki proje | 5 |
 | 18 Ekim | Terminal'in kullanıma açılışı | 7 |
 | 210 / 827 / 38 | Terminal: takım, üye, kurum | 7 |
-| ~200 / ~160 / 105 / 73 | CV, ön görüşme, işe giriş, işten ayrılış | 10 |
-| 1.268 / 9 | Faaliyet raporu kaydı, birim | 15 |
+| ~200 / ~160 / 105 / 76 | CV, ön görüşme, işe giriş, işten ayrılış | 9 |
+| 1.268 / 9 | Faaliyet raporu kaydı, birim | 14 |
