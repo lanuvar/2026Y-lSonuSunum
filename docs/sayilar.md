@@ -21,7 +21,7 @@ Sayfa numarası, bölüm sırası ve adım numarası gibi düzen sayıları (ör
 
 Sunumu kullanmadan önce bu maddelerin bilinmesi gerekir.
 
-- **Harita ve Portal sayıları (2. sahne):** Sahnedeki iki sayı (10 ve 23) Kapsül Portal'daki proje sayılarıdır. Haritanın kendisi Portal dışındaki uygulamaları ve rutin sorumlulukları da gösterir; haritadaki durak sayısı bu sayılarla aynı değildir.
+- **Harita (2. sahne):** Portal içindeki projeler 5. sahnedeki Portal listesinden, Portal dışındaki dört servis ofisin bildiriminden alındı. Portal ekranındaki 23 projenin ikisi ("Kapsül Terminal", "Web Sitesi Admin Paneli") Portal dışındaki servislere açılan girişlerdir; haritada hem Portal hattında hem Portal dışı sütunda görünürler.
 - **Eylül 10, Ekim 19 ve Aralık 12 işe giriş (9. sahne):** Sayılar ofisin bildirimidir. Çizelgelerde Eylül ve Ekim için giriş dosyası yoktur; Aralık için çizelgelerde 15 kişi görünür, ofis 12 olarak düzeltmiştir.
 - **76 işten ayrılış (9. sahne):** 73'ü ayrılış listesindeki kayıt sayısıdır (72 kişi); Aralık'taki 3 ayrılış listede yoktur, ofisin bildirimidir. Bir kişi listede iki ayrı tarihle (Şubat ve Temmuz) yer alır ve iki ayrılış olarak sayılmıştır.
 - **~200 CV ve ~160 ön görüşme (9. sahne):** Yıllık raporun haftalık özetlerinden toplanmış yaklaşık değerlerdir.
@@ -33,10 +33,18 @@ Sunumu kullanmadan önce bu maddelerin bilinmesi gerekir.
 
 ### 2. sahne — Uygulama haritası
 
+Bu sahnedeki sayılar elle yazılmaz; haritadaki duraklardan (`js/harita.js`, DIKEY listesi) otomatik sayılır.
+
 | Sayı | Ne | Kaynak |
 |---|---|---|
-| 10 | 2026 başında Kapsül Portal'daki proje | 2025 sunumu (5. sahne ile aynı) |
-| 23 | 2027'ye girerken Kapsül Portal'daki proje | Portal'ın 17 Aralık 2026 tarihli ekranı (5. sahne ile aynı) |
+| 10 | 2026 başında Kapsül Portal'daki proje (Portal hatlarındaki lacivert duraklar) | 2025 sunumu (5. sahne ile aynı) |
+| 15 | 2026'da Portal'a eklenen proje (Portal hatlarındaki amber duraklar) | Portal'ın 17 Aralık 2026 tarihli ekranı |
+| 23 | Bugün Kapsül Portal'daki proje: yıl başındaki 10'dan süren 8 + eklenen 15 | Portal'ın 17 Aralık 2026 tarihli ekranı (5. sahne ile aynı) |
+| 4 | Portal dışında, kendi sunucusunda çalışan servis: Terminal Yönetim Sistemi, Yeni Kurumsal Web Sitesi, KTP Yönetim Paneli, Kapsül Kimlik | Ofis |
+
+Yıl başındaki 10 projeden bugün Portal'da ayrı proje olarak bulunmayan ikisi: Takım Randevu Mail, Takım Değerlendirme ve Mail.
+
+Portal dışı sütunun 2026 başı bölümündeki duraklar (Takım Yönetim Sistemi, TYS Mobil Uygulama, QR ve Turnike Geçişleri, Mesai Giriş–Çıkış (Kiosk), Kurumsal Web Sitesi, Su Hackathonu Sitesi) 2025 sunumundan alındı; sayılara dahil değildir.
 
 ### 5. sahne — Kapsül Portal
 

@@ -57,21 +57,26 @@
       </div>
     </header>
 
-    <!-- Sayılar Kapsül Portal sahnesiyle (5. sahne) aynıdır: yıl başında 10 proje, bugün 23. -->
+    <!-- Sayılar haritadaki duraklardan otomatik sayılır (js/harita.js, DIKEY listesi); buradaki rakamlar yalnızca yedektir. -->
     <ul class="h-sayilar">
-      <li class="rv" data-from="0" data-until="0" style="--d:.5s"><b>10</b><span>proje · 2026 başında<br>Kapsül Portal’da</span></li>
+      <li class="rv" data-from="0" data-until="0" style="--d:.5s"><b data-sayi="basi">10</b><span>proje · 2026 başında<br>Kapsül Portal’da</span></li>
     </ul>
     <ul class="h-sayilar">
-      <li class="rv yeni" data-from="1" style="--d:.9s"><b>23</b><span>proje · 2027’ye girerken<br>Kapsül Portal’da</span></li>
+      <li class="rv yeni" data-from="1" data-until="1" style="--d:.9s"><b data-sayi="eklenen">15</b><span>proje · 2026’da<br>Portal’a eklendi</span></li>
+      <li class="rv" data-from="1" data-until="1" style="--d:1s"><b data-sayi="bugun">23</b><span>proje · bugün<br>Kapsül Portal’da</span></li>
+    </ul>
+    <ul class="h-sayilar">
+      <li class="rv" data-from="2" style="--d:.5s"><b data-sayi="bugun">23</b><span>proje · bugün<br>Kapsül Portal’da</span></li>
+      <li class="rv yeni" data-from="2" style="--d:.6s"><b data-sayi="disarida">4</b><span>servis · Portal dışında<br>kendi sunucusunda</span></li>
     </ul>
 
     <div class="harita" data-harita="dikey"></div>
 
     <ul class="h-aciklama rv duz" data-from="0" style="--d:.8s">
-      <li><i class="n d25"></i>2026 başındaki uygulama</li>
+      <li><i class="n d25"></i>2026 başında vardı</li>
       <li><i class="n d25 kare"></i>rutin sorumluluk</li>
-      <li class="rv duz" data-from="1"><i class="n d26"></i>2026’da kuruldu</li>
-      <li class="rv duz" data-from="2"><i class="n halka"></i>2026’da geliştirildi</li>
+      <li class="rv duz" data-from="1"><i class="n d26"></i>2026’da eklendi</li>
+      <li class="rv duz" data-from="2"><i class="n halka"></i>sürüyor, 2026’da geliştirildi</li>
     </ul>
   </section>
 

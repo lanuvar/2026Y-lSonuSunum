@@ -4,7 +4,7 @@ const path=require('path');const fs=require('fs');
 const {chromium}=require(path.join(process.argv[2],'node_modules/playwright'));
 const KOK=path.resolve(__dirname,'../..');
 // sahne kimliği -> alınacak adım ('son' = son adım)
-const SAHNE={acilis:0,harita:1,tez:'son','portal-sayi':'son','hat-a':'son',terminal:'son','ik-yil':'son','ik-dongu':'son',
+const SAHNE={acilis:0,harita:'son',tez:'son','portal-sayi':'son','hat-a':'son',terminal:'son','ik-yil':'son','ik-dongu':'son',
   'hat-c':'son',gecis:'son','hat-b':'son','hat-d':'son',sayilar:'son',durum:'son',kapanis:0};
 (async()=>{const out=process.argv[3];fs.mkdirSync(out,{recursive:true});
 const b=await chromium.launch();const p=await b.newPage({viewport:{width:1920,height:1080},deviceScaleFactor:1.5});

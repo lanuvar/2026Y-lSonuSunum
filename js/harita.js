@@ -188,79 +188,137 @@
 
   /* ------------------------------------------------------------------------
      DİKEY HARİTA — 2. sahne. <div data-harita="dikey"></div>
-     Üstte Kapsül Servisleri; her hat ondan aşağı iner. Üst bölüm 2026 başındaki
-     uygulamalar, kesikli çizginin altı 2026'da kurulanlar. Durakların yeri
-     listedeki sıradan hesaplanır (yukarıdaki x değerleri burada kullanılmaz).
+     En üstte Kapsül Servisleri. Altında iki grup: Kapsül Portal'ın içindeki
+     projeler (A–D hatları) ve Portal'ın dışında, kendi sunucusunda çalışanlar.
+     Her hatta önce 2026 başındakiler (lacivert), kesikli çizginin altında
+     2026'da eklenenler (amber) yer alır.
+
+     İÇERİĞİ DEĞİŞTİRMEK İÇİN yalnızca aşağıdaki DIKEY listesini düzenleyin.
+     Sahnedeki sayılar bu listeden sayılır (elle yazılmaz):
+       basi    = Portal hatlarındaki "basi" durakları            (2026 başında Portal'daki proje)
+       eklenen = Portal hatlarındaki "eklenen" durakları         (2026'da Portal'a eklenen)
+       bugun   = basi (yok olanlar hariç) + eklenen              (bugün Portal'daki proje)
+       disarida= Portal dışı gruptaki "eklenen" durakları        (kendi sunucusundaki servis)
+     Durak alanları:
+       not   : 3. adımda adın altında beliren kısa açıklama (eklenenlerde hep görünür)
+       rutin : uygulama değil rutin sorumluluk (kare)
+       yok   : 2026 başında vardı, bugün ayrı bir proje olarak yok (3. adımda soluklaşır)
+       halka : false ise 3. adımda "sürüyor / geliştirildi" halkası çizilmez
+       buyuk : durak ve adı büyük çizilir
      ------------------------------------------------------------------------ */
+  var DIKEY = [
+    { kod: 'A', ad: 'Takımlar', portal: true,
+      basi: [
+        { ad: 'TYS Malzeme', not: '→ Kapsül Terminal' },
+        { ad: 'MT Doküman Gönderim' },
+        { ad: 'Takım Randevu Mail', yok: true, not: 'bugün Portal’da yok' },
+        { ad: 'Takım Değerlendirme ve Mail', yok: true, not: 'bugün Portal’da yok' }
+      ],
+      eklenen: [ { ad: 'Takım Kontrol' } ] },
+    { kod: 'B', ad: 'Malzeme · Satın Alma', portal: true,
+      basi: [ { ad: 'Satın Alma ve Talep', not: '→ Satın Alma ve Organizasyon' } ],
+      eklenen: [ { ad: 'Bütçe Yönetimi' }, { ad: 'Stok' }, { ad: 'Engineer Hub' }, { ad: 'NextLevel' } ] },
+    { kod: 'C', ad: 'Personel', portal: true,
+      basi: [
+        { ad: 'Personel Bilgi Sistemi', not: '→ Personel Yönetim' },
+        { ad: 'Kısmi Zamanlı Mesai Planlama' },
+        { ad: 'Tam Zamanlı Fazla Mesai Talep' },
+        { ad: 'Araç Takip' }
+      ],
+      eklenen: [ { ad: 'Kapsül Mesai Takip' }, { ad: 'Geçiş Takip' }, { ad: 'İSG Risk Analizi' },
+                 { ad: 'Mülakat Otomasyon' }, { ad: 'Personel Kayıt' }, { ad: 'Faaliyet Raporu' } ] },
+    { kod: 'D', ad: 'Web · Topluluk', portal: true,
+      basi: [ { ad: 'Topluluk Etkinlik Talep', not: '→ Eklem Topluluk Destek' } ],
+      eklenen: [ { ad: 'Web Sitesi Admin Paneli', not: '↗ KTP Yönetim Paneli’ne açılır' }, { ad: 'Teknik Gezi' },
+                 { ad: 'Mentör Havuzu' }, { ad: 'Dinamik Mail Gönderim' } ] },
+    { kod: 'E', ad: 'Kendi sunucusunda', portal: false,
+      basi: [
+        { ad: 'Takım Yönetim Sistemi', rutin: true, not: '↻ Terminal olarak yeniden yazıldı' },
+        { ad: 'TYS Mobil Uygulama', rutin: true },
+        { ad: 'QR ve Turnike Geçişleri', rutin: true },
+        { ad: 'Mesai Giriş–Çıkış (Kiosk)', rutin: true, halka: false },
+        { ad: 'Kurumsal Web Sitesi', rutin: true, not: '↻ yeniden kuruldu' },
+        { ad: 'Su Hackathonu Sitesi' }
+      ],
+      eklenen: [ { ad: 'Terminal Yönetim Sistemi', buyuk: true, kimlik: 'terminal' }, { ad: 'Yeni Kurumsal Web Sitesi' },
+                 { ad: 'KTP Yönetim Paneli' }, { ad: 'Kapsül Kimlik' } ] }
+  ];
+  (function () {
+    var S = { basi: 0, eklenen: 0, bugun: 0, disarida: 0 };
+    DIKEY.forEach(function (h) {
+      if (h.portal) {
+        S.basi += h.basi.length; S.eklenen += h.eklenen.length;
+        S.bugun += h.eklenen.length + h.basi.filter(function (d) { return !d.yok; }).length;
+      } else S.disarida += h.eklenen.length;
+    });
+    HARITA.dikey = DIKEY; HARITA.sayi = S;
+    Array.prototype.forEach.call(document.querySelectorAll('[data-sayi]'), function (el) {
+      if (S[el.dataset.sayi] !== undefined) el.textContent = S[el.dataset.sayi];
+    });
+  })();
+
   function cizDikey(kap) {
     var cizim = svg('svg', { viewBox: '0 0 1920 1080', 'class': 'h-cizim', 'aria-hidden': 'true' });
     var etiketler = html('div', 'h-etiketler dikey');
-    var X = [230, 560, 890, 1220, 1550];            /* hatların yatay yeri */
-    var UST = 254, KALIN = 38;                        /* Kapsül Servisleri çubuğu */
-    var Y25 = 352, SON25 = 632, AYRIM = 668, Y26 = 706, SON26 = 936, ARA = 62;
+    var X = [200, 505, 810, 1115, 1500];
+    var UST = 232, KALIN = 36, ALT = 296, ALTK = 32;       /* Kapsül Servisleri ve alt grup çubukları */
+    var Y25 = 392, AYRIM = 664, Y26 = 698, ARA = 48;
+    var PSOL = 150, PSAG = 1390, DSOL = 1450, DSAG = 1824;
     var sira = 0;
     function yol(d, sinif, from, gecikme) {
       var p = svg('path', { d: d, pathLength: 1, 'class': 'h-hat ' + sinif, 'data-from': from });
       p.style.setProperty('--d', gecikme + 's'); cizim.appendChild(p);
     }
-    function yer(liste, bas, son) {
-      var n = liste.length, a = n > 1 ? Math.min(ARA, (son - bas) / (n - 1)) : 0;
-      return liste.map(function (d, i) { return Math.round(bas + i * a); });
+    function yazi(sinif, metin, x, y) {
+      var e = html('div', sinif, metin); e.style.left = x + 'px'; e.style.top = y + 'px'; e.dataset.from = 0; etiketler.appendChild(e);
     }
-    var hatlar = HARITA.hatlar.map(function (h, hi) {
-      return { h: h, x: X[hi], y25: yer(h.d25, Y25, SON25), y26: yer(h.d26, Y26, SON26) };
-    });
-
+    /* Üst çubuktan gruplara inen bağlantılar */
+    yol('M' + ((PSOL + PSAG) / 2) + ' ' + (UST + KALIN - 4) + ' V' + (ALT + 4), 'h25', 0, 0.05);
+    yol('M' + ((DSOL + DSAG) / 2) + ' ' + (UST + KALIN - 4) + ' V' + (ALT + 4), 'h25', 0, 0.05);
     /* Hatlar */
-    hatlar.forEach(function (H, hi) {
-      var alt = H.y26[H.y26.length - 1];
-      if (H.h.yeni) {
-        var sag = X[3] + 60;
-        yol('M' + sag + ' ' + (UST + KALIN / 2) + ' H' + (H.x - 26) + ' Q' + H.x + ' ' + (UST + KALIN / 2) + ' ' + H.x + ' ' + (UST + KALIN / 2 + 26) + ' V' + alt, 'h26', 1, 0.5);
-      } else {
-        var orta = H.y25.length ? H.y25[H.y25.length - 1] : UST + KALIN;
-        yol('M' + H.x + ' ' + (UST + KALIN - 4) + ' V' + orta, 'h25', 0, hi * 0.08);
-        yol('M' + H.x + ' ' + orta + ' V' + alt, 'h26', 1, hi * 0.1);
-      }
+    DIKEY.forEach(function (h, hi) {
+      var x = X[hi], orta = Y25 + (h.basi.length - 1) * ARA, alt = Y26 + (h.eklenen.length - 1) * ARA;
+      yol('M' + x + ' ' + (ALT + ALTK - 4) + ' V' + orta, 'h25', 0, hi * 0.08);
+      yol('M' + x + ' ' + orta + ' V' + alt, 'h26', 1, hi * 0.1);
     });
+    /* Çubuklar */
+    cizim.appendChild(svg('rect', { x: PSOL, y: UST, width: DSAG - PSOL, height: KALIN, rx: KALIN / 2, 'class': 'h-kapsul', 'data-from': 0 }));
+    cizim.appendChild(svg('rect', { x: PSOL, y: ALT, width: PSAG - PSOL, height: ALTK, rx: ALTK / 2, 'class': 'h-kapsul alt', 'data-from': 0 }));
+    cizim.appendChild(svg('rect', { x: DSOL + 1.5, y: ALT + 1.5, width: DSAG - DSOL - 3, height: ALTK - 3, rx: ALTK / 2, 'class': 'h-kapsul dis', 'data-from': 0 }));
+    yazi('h-kapsul-ad yatay', HARITA.kapsul.ad, (PSOL + DSAG) / 2, UST + KALIN / 2);
+    yazi('h-kapsul-ad yatay alt', 'Kapsül Portal', (PSOL + PSAG) / 2, ALT + ALTK / 2);
+    yazi('h-kapsul-ad yatay dis', 'Portal dışında', (DSOL + DSAG) / 2, ALT + ALTK / 2);
 
-    /* Kapsül Servisleri: bütün hatların çıktığı üst çubuk */
-    cizim.appendChild(svg('rect', { x: X[0] - 60, y: UST, width: X[3] - X[0] + 120, height: KALIN, rx: KALIN / 2, 'class': 'h-kapsul', 'data-from': 0 }));
-    var ke = html('div', 'h-kapsul-ad yatay', HARITA.kapsul.ad);
-    ke.style.left = ((X[0] + X[3]) / 2) + 'px'; ke.style.top = (UST + KALIN / 2) + 'px'; ke.dataset.from = 0;
-    etiketler.appendChild(ke);
-
-    function durak(H, d, y, yeni, i) {
-      var from = yeni ? 1 : 0, gecikme = yeni ? 0.35 + i * 0.14 : 0.25 + i * 0.07, r = d.buyuk ? 14 : 10;
-      var sinif = 'h-durak ' + (yeni ? 'd26 ' + d.durum : 'd25 ' + (d.kayit ? 'kayitli' : '')) + (d.buyuk ? ' buyuk' : '') + (d.rutin ? ' rutin' : '');
-      if (!yeni && d.kayit) {
-        var halka = svg('circle', { cx: H.x, cy: y, r: 17, 'class': 'h-halka', 'data-from': 2 });
+    function durak(x, d, y, yeni, i) {
+      var from = yeni ? 1 : 0, gecikme = yeni ? 0.35 + i * 0.12 : 0.25 + i * 0.07, r = d.buyuk ? 13 : 9;
+      var surer = !yeni && !d.yok && d.halka !== false;
+      var sinif = 'h-durak ' + (yeni ? 'd26 yayinda' : 'd25' + (surer ? ' kayitli' : '')) + (d.buyuk ? ' buyuk' : '') + (d.rutin ? ' rutin' : '') + (d.yok ? ' yok' : '');
+      if (surer) {
+        var halka = svg('circle', { cx: x, cy: y, r: 16, 'class': 'h-halka', 'data-from': 2 });
         halka.style.setProperty('--d', (0.1 + (sira % 14) * 0.06) + 's'); cizim.appendChild(halka);
       }
       var c = d.rutin
-        ? svg('rect', { x: H.x - r, y: y - r, width: 2 * r, height: 2 * r, rx: 3, 'class': sinif, 'data-from': from })
-        : svg('circle', { cx: H.x, cy: y, r: r, 'class': sinif, 'data-from': from });
+        ? svg('rect', { x: x - r, y: y - r, width: 2 * r, height: 2 * r, rx: 3, 'class': sinif, 'data-from': from })
+        : svg('circle', { cx: x, cy: y, r: r, 'class': sinif, 'data-from': from });
       c.style.setProperty('--d', gecikme + 's'); cizim.appendChild(c); sira++;
-      var e = html('div', 'h-etiket dikey' + (yeni ? ' e26' : ' e25') + (d.buyuk ? ' buyuk' : ''));
-      e.style.left = H.x + 'px'; e.style.top = y + 'px'; e.dataset.from = from;
+      var e = html('div', 'h-etiket dikey' + (yeni ? ' e26' : ' e25') + (d.buyuk ? ' buyuk' : '') + (d.yok ? ' yok' : ''));
+      e.style.left = x + 'px'; e.style.top = y + 'px'; e.dataset.from = from;
       e.style.setProperty('--d', (gecikme + 0.1) + 's');
       var ic = html('div', 'ic'); ic.appendChild(html('span', 'ad', d.ad));
       if (d.not) { var n = html('span', 'not', d.not); if (!yeni) { n.dataset.from = 2; n.classList.add('sonradan'); } ic.appendChild(n); }
       e.appendChild(ic); if (d.kimlik) e.id = 'durak-' + d.kimlik;
       etiketler.appendChild(e);
     }
-    hatlar.forEach(function (H) {
-      H.h.d25.forEach(function (d, i) { durak(H, d, H.y25[i], false, i); });
-      H.h.d26.forEach(function (d, i) { durak(H, d, H.y26[i], true, i); });
-      var ad = html('div', 'h-hat-ad dikey' + (H.h.yeni ? ' yeni' : ''));
-      ad.innerHTML = '<b>' + H.h.kod + '</b>' + H.h.ad;
-      ad.style.left = (H.x + 22) + 'px'; ad.style.top = (UST + KALIN + 14) + 'px';
-      ad.dataset.from = H.h.yeni ? 1 : 0;
+    DIKEY.forEach(function (h, hi) {
+      h.basi.forEach(function (d, i) { durak(X[hi], d, Y25 + i * ARA, false, i); });
+      h.eklenen.forEach(function (d, i) { durak(X[hi], d, Y26 + i * ARA, true, i); });
+      var ad = html('div', 'h-hat-ad dikey');
+      ad.innerHTML = (h.portal ? '<b>' + h.kod + '</b>' : '') + h.ad;
+      ad.style.left = (X[hi] + 20) + 'px'; ad.style.top = (ALT + ALTK + 12) + 'px'; ad.dataset.from = 0;
       etiketler.appendChild(ad);
     });
-
     /* 2026 | 2027 ayrımı */
-    var cz = svg('path', { d: 'M96 ' + AYRIM + ' H1824', 'class': 'h-ayrim-cizgi', 'data-from': 1 }); cizim.appendChild(cz);
+    cizim.appendChild(svg('path', { d: 'M96 ' + AYRIM + ' H1824', 'class': 'h-ayrim-cizgi', 'data-from': 1 }));
     [['2026', Y25, 0, ''], ['2027', Y26, 1, ' y26']].forEach(function (t) {
       var y = html('span', 'h-yil dikey' + t[3], t[0]); y.style.top = (t[1] - 10) + 'px'; y.dataset.from = t[2]; etiketler.appendChild(y);
     });

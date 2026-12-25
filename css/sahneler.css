@@ -308,3 +308,14 @@
 .h-yil.dikey.on { opacity: 1; transition: opacity .5s linear .3s; }
 .h-ayrim-cizgi { fill: none; stroke: rgba(15,27,61,.22); stroke-width: 2; stroke-dasharray: 7 7; opacity: 0; transition: opacity .4s linear; }
 .h-ayrim-cizgi.on { opacity: 1; transition: opacity .5s linear .4s; }
+
+/* Dikey harita: alt grup çubukları ve soluk duraklar */
+.h-kapsul.alt { fill: var(--lacivert); }
+.h-kapsul.dis { fill: var(--kagit); stroke: var(--lacivert); stroke-width: 3; }
+.h-kapsul-ad.yatay.alt { font-size: 13px; }
+.h-kapsul-ad.yatay.dis { font-size: 13px; color: var(--lacivert); }
+.h-etiket.dikey .ad { font-size: 18.5px; }
+.h-etiket.dikey .not, .h-etiket.dikey.e26 .not { text-transform: none; letter-spacing: .02em; font-size: 12px; white-space: nowrap; }
+#harita.a2 .h-durak.d25.yok { stroke: var(--gri); }
+#harita.a2 .h-etiket.dikey.yok .ad { color: var(--gri); }
+#harita.a2 .h-etiket.dikey.yok .not { color: var(--soluk); }
