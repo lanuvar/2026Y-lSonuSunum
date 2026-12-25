@@ -323,7 +323,7 @@
 /* Dikey harita: her uygulama bir kart */
 .h-kart {
   position: absolute; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center;
-  padding: 0 34px 0 13px; background: #fff; border: 1px solid rgba(15,27,61,.14); border-left: 6px solid var(--lacivert); border-radius: 4px;
+  padding: 0 9px 0 12px; background: #fff; border: 1px solid rgba(15,27,61,.14); border-left: 6px solid var(--lacivert); border-radius: 4px;
   opacity: 0; transform: translateY(8px); transition: opacity .2s linear, transform .2s linear, box-shadow .4s linear, border-color .4s linear;
 }
 .h-kart.on { opacity: 1; transform: none; transition: opacity .45s linear var(--d, 0s), transform .6s var(--yumusak) var(--d, 0s), box-shadow .4s linear, border-color .4s linear; }
@@ -343,3 +343,15 @@
 #harita .h-aciklama .n { width: 22px; height: 16px; border-radius: 3px; background: #fff; border: 1px solid rgba(15,27,61,.2); border-left: 6px solid var(--lacivert); box-shadow: none; margin: 0; }
 #harita .h-aciklama .n.d26 { border-left-color: var(--amber); background: #fff; }
 #harita .h-aciklama .n.halka { background: #fff; border: 2px solid var(--amber); border-left: 6px solid var(--lacivert); box-shadow: none; }
+
+/* Dikey harita: başlık kartları ve bağlantı çizgileri */
+.h-ust-kart {
+  position: absolute; box-sizing: border-box; display: flex; align-items: center; justify-content: center; border-radius: 4px;
+  font-family: var(--f-mono); font-weight: 500; font-size: 14px; letter-spacing: .22em; text-transform: uppercase;
+  opacity: 0; transition: opacity .2s linear;
+}
+.h-ust-kart.on { opacity: 1; transition: opacity .5s linear .1s; }
+.h-ust-kart.ana { background: var(--lacivert); color: #fff; }
+.h-ust-kart.grup { background: #fff; color: var(--lacivert); border: 1px solid rgba(15,27,61,.14); border-top: 6px solid var(--lacivert); font-size: 13px; }
+.h-hat.ince { stroke-width: 3; stroke-linecap: butt; }
+.h-kart.rutin { padding-right: 56px; }
