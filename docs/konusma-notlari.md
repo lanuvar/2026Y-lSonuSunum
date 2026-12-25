@@ -69,7 +69,7 @@ Her sayının ne olduğu ve nereden alındığı `docs/sayilar.md` dosyasında; 
 - Personel Yönetim Portalı'na geçtik; mesai, geçiş, araç ve mülakat aynı hatta.
 - Yıl içinde Mesai Takip, Geçiş Takip, İSG Risk Analizi, İK Mülakat Değerlendirme ve Faaliyet Raporu Portalı eklendi.
 
-### 12 · İK'nın günlük araçları — 1:00 (10:15)
+### 12 · İK araçları — 1:00 (10:15)
 - Ekranlar yerel ortamdan, örnek veriyle.
 - 1: Kısmi zamanlı personel haftalık mesaisini kendisi planlıyor; haftalık toplam kendiliğinden hesaplanıyor.
 - 2: Aralık'ta eklendi: geçmiş haftalar kilitli.
