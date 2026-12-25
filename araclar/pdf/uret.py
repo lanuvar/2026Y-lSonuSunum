@@ -112,7 +112,7 @@ def web_sayfasi():
             % (ust, bas, pencere('assets/screenshots/web-ana-sayfa.png', 'Kapsül Teknoloji Platformu · kurumsal site', '', (1600, 1000)), nt, minik, kay))
 
 OZEL = {'portal-ekran': portal_sayfasi, 'ik-araclar': ik_araclar, 'web': web_sayfasi}
-EKRAN = ['terminal-ekran', 'faaliyet', 'satinalma', 'dort', 'panel', 'mentor']
+EKRAN = ['kimlik', 'terminal-ekran', 'faaliyet', 'satinalma', 'dort', 'panel', 'mentor']
 sayfalar = []
 for i, P in enumerate(plan):
     id_ = P['id']; koyu = P.get('tema') == 'koyu'
